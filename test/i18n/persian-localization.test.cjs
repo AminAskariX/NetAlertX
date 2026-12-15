@@ -10,7 +10,8 @@ const plugins = [
   'ui_settings', 'set_password', 'nmap_scan', 'arp_scan', 'avahi_scan',
   'internet_ip', 'website_monitor', 'maintenance', 'dhcp_leases',
   'nslookup_scan', 'pihole_scan', 'unifi_import', 'csv_backup',
-  '_publisher_ntfy', '_publisher_email', 'internet_speedtest'
+  '_publisher_ntfy', '_publisher_email', 'internet_speedtest',
+  'wake_on_lan', '_publisher_telegram', '_publisher_webhook', '_publisher_apprise', 'vendor_update'
 ];
 
 const tokens = value => (value.match(/<[^>]*>|&(?:#\d+|[a-zA-Z]+);|_[A-Z]+_|%(?:\d+\$)?[sdif]|\{\{[^}]+\}\}/g) || [])
