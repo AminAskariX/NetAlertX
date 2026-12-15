@@ -25,11 +25,19 @@
     {
       "language_code": "en_us",
       "string": "ICMP (Status check)"
+    },
+    {
+      "language_code": "fa_fa",
+      "string": "ICMP (بررسی وضعیت)"
     }
   ],
   "icon": [
     {
       "language_code": "en_us",
+      "string": "<i class=\"fa-solid fa-search\"></i>"
+    },
+    {
+      "language_code": "fa_fa",
       "string": "<i class=\"fa-solid fa-search\"></i>"
     }
   ],
@@ -37,6 +45,10 @@
     {
       "language_code": "en_us",
       "string": "A plugin to check the status of the device."
+    },
+    {
+      "language_code": "fa_fa",
+      "string": "افزونه‌ای برای بررسی وضعیت دستگاه."
     }
   ],
   "params": [
@@ -79,12 +91,20 @@
         {
           "language_code": "en_us",
           "string": "When to run"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "زمان اجرا"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "Enable a regular scan of your devices with PING to determine their status. If you select <code>schedule</code> the interval from below is applied, for which the recommendation is to <a href=\"https://docs.netalertx.com/NOTIFICATIONS\" target=\"_blank\">align all scan schedules</a> otherwise false down reports will be generated."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "پویش دوره‌ای دستگاه‌ها با PING را برای تعیین وضعیت آن‌ها فعال کنید. در صورت انتخاب <code>schedule</code> فاصله زمانی زیر اعمال می‌شود. توصیه می‌شود <a href=\"https://docs.netalertx.com/NOTIFICATIONS\" target=\"_blank\">زمان‌بندی همه پویش‌ها را هماهنگ کنید</a>؛ در غیر این صورت گزارش‌های اشتباه قطع اتصال ایجاد می‌شوند."
         }
       ]
     },
@@ -116,12 +136,20 @@
         {
           "language_code": "en_us",
           "string": "Mode"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "حالت"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "Selects the ICMP engine to use. <code>ping</code> checks devices individually, works even with an empty ARP/neighbor cache, but is slower on large networks. <code>fping</code> scans IP ranges in parallel and is much faster, but depends on the system neighbor cache, which can delay MAC resolution. For most networks, <code>fping</code> is recommended, unless precise and timely offline/online detection is needed. Default <code>ICMP_ARGS</code> work with both engines."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "موتور ICMP مورد استفاده را تعیین می‌کند. <code>ping</code> دستگاه‌ها را جداگانه بررسی می‌کند و حتی با حافظه نهان خالی ARP یا همسایه‌ها کار می‌کند، اما در شبکه‌های بزرگ کندتر است. <code>fping</code> بازه‌های IP را به‌صورت موازی پویش می‌کند و سریع‌تر است، ولی به حافظه نهان همسایه‌های سیستم وابسته است که ممکن است شناسایی MAC را به تأخیر بیندازد. برای بیشتر شبکه‌ها <code>fping</code> توصیه می‌شود، مگر اینکه تشخیص دقیق و به‌موقع آنلاین یا آفلاین بودن لازم باشد. مقادیر پیش‌فرض <code>ICMP_ARGS</code> با هر دو موتور سازگارند."
         }
       ]
     },
@@ -151,12 +179,20 @@
         {
           "language_code": "en_us",
           "string": "Command"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "فرمان"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "Command to run. This can not be changed"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "فرمان قابل اجرا؛ قابل تغییر نیست."
         }
       ]
     },
@@ -182,12 +218,20 @@
         {
           "language_code": "en_us",
           "string": "Command arguments"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "آرگومان‌های فرمان"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "Arguments passed to the underlying <code>ping</code> or <code>fping</code> command. The default values (<code>-i 0.5 -c 3</code>) are compatible with both modes and work well in most environments. Modify with care, and consult the relevant manual pages if advanced tuning is required."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "آرگومان‌های ارسالی به فرمان زیربنایی <code>ping</code> یا <code>fping</code>. مقادیر پیش‌فرض (<code>-i 0.5 -c 3</code>) با هر دو حالت سازگارند و در بیشتر محیط‌ها عملکرد مناسبی دارند. با احتیاط تغییر دهید و برای تنظیمات پیشرفته به راهنمای فرمان مربوطه مراجعه کنید."
         }
       ]
     },
@@ -213,12 +257,20 @@
         {
           "language_code": "en_us",
           "string": "Inclusion REGEX"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "عبارت منظم انتخاب IP"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "REGEX to specify which IPs are included in the scan. Examples: <code>192.168.1.*|10.0.0.1|172.16.5.*</code> (specific IPs or ranges). Use <code>.*</code> to include all IPs."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "عبارت منظم برای تعیین IPهای مشمول پویش. نمونه: <code>192.168.1.*|10.0.0.1|172.16.5.*</code> (نشانی‌ها یا بازه‌های مشخص). برای شامل شدن همه IPها از <code>.*</code> استفاده کنید."
         }
       ]
     },
@@ -248,12 +300,20 @@
         {
           "language_code": "en_us",
           "string": "Fake MAC"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "MAC ساختگی"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "If enabled and the mode is set to <code>fping</code>, the plugin will also discover new devices not already in the database. Enabling this setting generates a fake MAC address from the IP address to track devices. This may cause inconsistencies if IPs change or devices are re-discovered with a different MAC. Static IPs are recommended. Device type and icon might not be detected correctly, and some plugins may fail if they rely on a valid MAC address. When unchecked, devices without a MAC address are skipped."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "در صورت فعال بودن و انتخاب حالت <code>fping</code>، افزونه دستگاه‌های جدیدی را که در پایگاه داده نیستند نیز شناسایی می‌کند. این تنظیم برای ردیابی دستگاه‌ها از نشانی IP یک MAC ساختگی ایجاد می‌کند. تغییر IP یا شناسایی مجدد با MAC متفاوت ممکن است موجب ناسازگاری شود. استفاده از IP ثابت توصیه می‌شود. ممکن است نوع و نماد دستگاه به‌درستی تشخیص داده نشوند و افزونه‌های وابسته به MAC معتبر دچار خطا شوند. در حالت غیرفعال، دستگاه‌های بدون MAC نادیده گرفته می‌شوند."
         }
       ]
     },
@@ -298,12 +358,20 @@
         {
           "language_code": "en_us",
           "string": "Schedule"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "زمان‌بندی"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "Only enabled if you select <code>schedule</code> in the <a href=\"#ICMP_RUN\"><code>ICMP_RUN</code> setting</a>. Make sure you enter the schedule in the correct cron-like format (e.g. validate at <a href=\"https://crontab.guru/\" target=\"_blank\">crontab.guru</a>). For example entering <code>0 4 * * *</code> will run the scan after 4 am in the <a onclick=\"toggleAllSettings()\" href=\"#TIMEZONE\"><code>TIMEZONE</code> you set above</a>. Will be run NEXT time the time passes."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "تنها در صورت انتخاب <code>schedule</code> در <a href=\"#ICMP_RUN\">تنظیم <code>ICMP_RUN</code></a> فعال است. زمان‌بندی را در قالب صحیح مشابه cron وارد کنید (برای نمونه در <a href=\"https://crontab.guru/\" target=\"_blank\">crontab.guru</a> اعتبارسنجی کنید). برای نمونه <code>0 4 * * *</code> پویش را پس از ساعت ۴ صبح در <a onclick=\"toggleAllSettings()\" href=\"#TIMEZONE\">منطقه زمانی <code>TIMEZONE</code> تعیین‌شده در بالا</a> اجرا می‌کند. اجرا در نوبت بعدی زمان‌بندی انجام می‌شود."
         }
       ]
     },
@@ -333,12 +401,20 @@
         {
           "language_code": "en_us",
           "string": "Run timeout"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "مهلت اجرا"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "Maximum time in seconds to wait for the script to finish. If this time is exceeded the script is aborted."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "حداکثر زمان انتظار برای پایان اسکریپت بر حسب ثانیه. در صورت عبور از این زمان، اجرای اسکریپت متوقف می‌شود."
         }
       ]
     },
@@ -375,12 +451,20 @@
         {
           "language_code": "en_us",
           "string": "Set always columns"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "ستون‌های قابل بازنویسی همیشگی"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "These columns are treated as authoritative and will overwrite existing values, including those set by other plugins, unless the current value was explicitly set by the user (<code>Source = USER</code> or <code>Source = LOCKED</code>)."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "این ستون‌ها منبع معتبر محسوب می‌شوند و مقادیر موجود، از جمله مقادیر تعیین‌شده توسط سایر افزونه‌ها را بازنویسی می‌کنند؛ مگر آنکه مقدار فعلی صراحتاً توسط کاربر تعیین شده باشد (<code>Source = USER</code> یا <code>Source = LOCKED</code>)."
         }
       ]
     },
@@ -416,12 +500,20 @@
         {
           "language_code": "en_us",
           "string": "Set empty columns"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "ستون‌های خالی قابل تکمیل"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "These columns are only overwritten if they are empty (<code>NULL</code> / empty string) or if their Source is set to <code>NEWDEV</code>"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "این ستون‌ها فقط هنگامی بازنویسی می‌شوند که خالی باشند (<code>NULL</code> یا رشته خالی) یا منبع آن‌ها روی <code>NEWDEV</code> تنظیم شده باشد."
         }
       ]
     }
@@ -441,6 +533,10 @@
         {
           "language_code": "en_us",
           "string": "Index"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "شاخص"
         }
       ]
     },
@@ -459,6 +555,10 @@
         {
           "language_code": "en_us",
           "string": "MAC (name)"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "MAC (نام)"
         }
       ]
     },
@@ -477,6 +577,10 @@
         {
           "language_code": "en_us",
           "string": "IP"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "IP"
         }
       ]
     },
@@ -494,6 +598,10 @@
         {
           "language_code": "en_us",
           "string": "Name"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "نام"
         }
       ]
     },
@@ -511,6 +619,10 @@
         {
           "language_code": "en_us",
           "string": "Output"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "خروجی"
         }
       ],
       "allow_raw_text": true
@@ -529,6 +641,10 @@
         {
           "language_code": "en_us",
           "string": "N/A"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "ناموجود"
         }
       ]
     },
@@ -546,6 +662,10 @@
         {
           "language_code": "en_us",
           "string": "N/A"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "ناموجود"
         }
       ]
     },
@@ -567,6 +687,10 @@
         {
           "language_code": "en_us",
           "string": "Scan method"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "روش پویش"
         }
       ]
     },
@@ -584,6 +708,10 @@
         {
           "language_code": "en_us",
           "string": "Created"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "ایجادشده"
         }
       ]
     },
@@ -601,6 +729,10 @@
         {
           "language_code": "en_us",
           "string": "Changed"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "تغییریافته"
         }
       ]
     },
@@ -635,6 +767,10 @@
         {
           "language_code": "en_us",
           "string": "Status"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "وضعیت"
         }
       ]
     }
