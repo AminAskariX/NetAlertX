@@ -22,6 +22,10 @@
       "string": "Services & Ports (NMAP)"
     },
     {
+      "language_code": "fa_fa",
+      "string": "سرویس‌ها و پورت‌ها (NMAP)"
+    },
+    {
       "language_code": "es_es",
       "string": "Servicios & Puertos (NMAP)"
     }
@@ -29,6 +33,10 @@
   "icon": [
     {
       "language_code": "en_us",
+      "string": "<i class=\"fa-solid fa-satellite-dish\"></i>"
+    },
+    {
+      "language_code": "fa_fa",
       "string": "<i class=\"fa-solid fa-satellite-dish\"></i>"
     },
     {
@@ -40,6 +48,10 @@
     {
       "language_code": "en_us",
       "string": "This plugin shows all services discovered by NMAP scans."
+    },
+    {
+      "language_code": "fa_fa",
+      "string": "این افزونه همه سرویس‌های شناسایی‌شده در پویش‌های NMAP را نمایش می‌دهد."
     },
     {
       "language_code": "es_es",
@@ -83,6 +95,10 @@
         {
           "language_code": "en_us",
           "string": "Index"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "شاخص"
         }
       ]
     },
@@ -98,6 +114,10 @@
         {
           "language_code": "en_us",
           "string": "N/A"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "ناموجود"
         }
       ]
     },
@@ -113,6 +133,10 @@
         {
           "language_code": "en_us",
           "string": "Device name"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "نام دستگاه"
         },
         {
           "language_code": "es_es",
@@ -134,6 +158,10 @@
           "string": "Port"
         },
         {
+          "language_code": "fa_fa",
+          "string": "پورت"
+        },
+        {
           "language_code": "es_es",
           "string": "Puerto"
         }
@@ -151,6 +179,10 @@
         {
           "language_code": "en_us",
           "string": "Created"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "ایجادشده"
         },
         {
           "language_code": "es_es",
@@ -172,6 +204,10 @@
           "string": "Changed"
         },
         {
+          "language_code": "fa_fa",
+          "string": "تغییریافته"
+        },
+        {
           "language_code": "es_es",
           "string": "Cambiado"
         }
@@ -191,6 +227,10 @@
           "string": "State"
         },
         {
+          "language_code": "fa_fa",
+          "string": "وضعیت"
+        },
+        {
           "language_code": "es_es",
           "string": "Estado"
         }
@@ -207,6 +247,10 @@
         {
           "language_code": "en_us",
           "string": "Service"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "سرویس"
         },
         {
           "language_code": "es_es",
@@ -233,6 +277,10 @@
           "string": "HTTP/s links"
         },
         {
+          "language_code": "fa_fa",
+          "string": "پیوندهای HTTP/S"
+        },
+        {
           "language_code": "es_es",
           "string": "Enlaces HTTP/s"
         }
@@ -250,6 +298,10 @@
         {
           "language_code": "en_us",
           "string": "N/A"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "ناموجود"
         },
         {
           "language_code": "es_es",
@@ -271,6 +323,10 @@
           "string": "Extra"
         },
         {
+          "language_code": "fa_fa",
+          "string": "اطلاعات اضافی"
+        },
+        {
           "language_code": "es_es",
           "string": "Extra"
         }
@@ -290,6 +346,10 @@
           "string": "User data"
         },
         {
+          "language_code": "fa_fa",
+          "string": "داده کاربر"
+        },
+        {
           "language_code": "es_es",
           "string": "Datos de usuario"
         }
@@ -306,6 +366,10 @@
       "name": [
         {
           "language_code": "en_us",
+          "string": "MAC"
+        },
+        {
+          "language_code": "fa_fa",
           "string": "MAC"
         },
         {
@@ -345,6 +409,10 @@
           "string": "Status"
         },
         {
+          "language_code": "fa_fa",
+          "string": "وضعیت"
+        },
+        {
           "language_code": "es_es",
           "string": "Estado"
         }
@@ -376,6 +444,10 @@
           "string": "When to run"
         },
         {
+          "language_code": "fa_fa",
+          "string": "زمان اجرا"
+        },
+        {
           "language_code": "es_es",
           "string": "Cuando ejecutar"
         }
@@ -384,6 +456,10 @@
         {
           "language_code": "en_us",
           "string": "Enable a regular Nmap scan on your network on all devices. The scheduling settings can be found below. If you select <code>once</code> Nmap is run only once on start for the time specified in <a href=\"#NMAP_TIMEOUT\"><code>NMAP_TIMEOUT</code> setting</a>."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "پویش دوره‌ای Nmap را برای همه دستگاه‌های شبکه فعال کنید. تنظیمات زمان‌بندی در پایین قرار دارند. اگر <code>once</code> را انتخاب کنید، Nmap تنها یک بار هنگام راه‌اندازی به مدت تعیین‌شده در <a href=\"#NMAP_TIMEOUT\">تنظیم <code>NMAP_TIMEOUT</code></a> اجرا می‌شود."
         },
         {
           "language_code": "es_es",
@@ -408,6 +484,10 @@
           "string": "SQL to run"
         },
         {
+          "language_code": "fa_fa",
+          "string": "SQL قابل اجرا"
+        },
+        {
           "language_code": "es_es",
           "string": "Consulta SQL"
         }
@@ -416,6 +496,10 @@
         {
           "language_code": "en_us",
           "string": "This calls the script responsible for executing the NMAP scan."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "این گزینه اسکریپت مسئول اجرای پویش NMAP را فراخوانی می‌کند."
         },
         {
           "language_code": "es_es",
@@ -440,6 +524,10 @@
           "string": "Arguments"
         },
         {
+          "language_code": "fa_fa",
+          "string": "آرگومان‌ها"
+        },
+        {
           "language_code": "es_es",
           "string": "Argumentos"
         }
@@ -448,6 +536,10 @@
         {
           "language_code": "en_us",
           "string": "Arguments used to run the Nmap scan. Be careful to specify <a href=\"https://linux.die.net/man/1/nmap\" target=\"_blank\">the arguments</a> correctly. For example <code>-p -10000</code> scans ports from 1 to 10000."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "آرگومان‌های اجرای پویش Nmap. دقت کنید <a href=\"https://linux.die.net/man/1/nmap\" target=\"_blank\">آرگومان‌ها</a> را درست تعیین کنید. برای نمونه <code>-p -10000</code> پورت‌های ۱ تا ۱۰۰۰۰ را پویش می‌کند."
         },
         {
           "language_code": "es_es",
@@ -495,6 +587,10 @@
           "string": "Schedule"
         },
         {
+          "language_code": "fa_fa",
+          "string": "زمان‌بندی"
+        },
+        {
           "language_code": "es_es",
           "string": "Schedule"
         }
@@ -503,6 +599,10 @@
         {
           "language_code": "en_us",
           "string": "Only enabled if you select <code>schedule</code> in the <a href=\"#NMAP_RUN\"><code>NMAP_RUN</code> setting</a>. Make sure you enter the schedule in the correct cron-like format."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "تنها در صورت انتخاب <code>schedule</code> در <a href=\"#NMAP_RUN\">تنظیم <code>NMAP_RUN</code></a> فعال است. زمان‌بندی را در قالب صحیح مشابه cron وارد کنید."
         },
         {
           "language_code": "es_es",
@@ -531,6 +631,10 @@
           "string": "Run timeout"
         },
         {
+          "language_code": "fa_fa",
+          "string": "مهلت اجرا"
+        },
+        {
           "language_code": "es_es",
           "string": "Tiempo límite de ejecución"
         }
@@ -539,6 +643,10 @@
         {
           "language_code": "en_us",
           "string": "Max run time per device in seconds."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "حداکثر مدت اجرا برای هر دستگاه بر حسب ثانیه."
         },
         {
           "language_code": "es_es",
@@ -572,6 +680,10 @@
           "string": "Watched"
         },
         {
+          "language_code": "fa_fa",
+          "string": "تحت نظارت"
+        },
+        {
           "language_code": "es_es",
           "string": "Visto"
         }
@@ -580,6 +692,10 @@
         {
           "language_code": "en_us",
           "string": "Send a notification if selected values change. Use <code>CTRL + Click</code> to select/deselect. <ul> <li><code>watchedValue1</code> is service type (e.g.: http, ssh)</li><li><code>watchedValue2</code> is Status (open or closed)</li><li><code>watchedValue3</code> unused </li><li><code>watchedValue4</code> unused </li></ul>"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "اگر مقادیر انتخاب‌شده تغییر کنند، اعلان ارسال می‌شود. برای انتخاب یا لغو انتخاب از <code>CTRL + Click</code> استفاده کنید. <ul> <li><code>watchedValue1</code> نوع سرویس است (مانند http، ssh)</li><li><code>watchedValue2</code> وضعیت (باز یا بسته) است</li><li><code>watchedValue3</code> استفاده نمی‌شود </li><li><code>watchedValue4</code> استفاده نمی‌شود </li></ul>"
         },
         {
           "language_code": "es_es",
@@ -608,6 +724,10 @@
           "string": "Report on"
         },
         {
+          "language_code": "fa_fa",
+          "string": "گزارش در وضعیت‌های"
+        },
+        {
           "language_code": "es_es",
           "string": "Informar sobre"
         }
@@ -616,6 +736,10 @@
         {
           "language_code": "en_us",
           "string": "Send a notification only on these statuses. <code>new</code> means a new unique (unique combination of PrimaryId and SecondaryId) object was discovered. <code>watched-changed</code> means that selected <code>watchedValueN</code> columns changed."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "فقط در این وضعیت‌ها اعلان ارسال کنید. <code>new</code> یعنی شیء یکتای جدیدی (ترکیب یکتای PrimaryId و SecondaryId) شناسایی شده است. <code>watched-changed</code> یعنی ستون‌های انتخاب‌شده <code>watchedValueN</code> تغییر کرده‌اند."
         },
         {
           "language_code": "es_es",
