@@ -11,7 +11,8 @@ const plugins = [
   'internet_ip', 'website_monitor', 'maintenance', 'dhcp_leases',
   'nslookup_scan', 'pihole_scan', 'unifi_import', 'csv_backup',
   '_publisher_ntfy', '_publisher_email', 'internet_speedtest',
-  'wake_on_lan', '_publisher_telegram', '_publisher_webhook', '_publisher_apprise', 'vendor_update'
+  'wake_on_lan', '_publisher_telegram', '_publisher_webhook', '_publisher_apprise', 'vendor_update',
+  'icmp_scan', 'dig_scan', 'ipneigh', '_publisher_mqtt', 'db_cleanup'
 ];
 
 const tokens = value => (value.match(/<[^>]*>|&(?:#\d+|[a-zA-Z]+);|_[A-Z]+_|%(?:\d+\$)?[sdif]|\{\{[^}]+\}\}/g) || [])
