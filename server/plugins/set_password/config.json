@@ -13,6 +13,10 @@
       "string": "Set password"
     },
     {
+      "language_code": "fa_fa",
+      "string": "تنظیم گذرواژه"
+    },
+    {
       "language_code": "es_es",
       "string": "Establecer contraseña"
     }
@@ -23,6 +27,10 @@
       "string": "A simple plugin to set the web ui password on app start."
     },
     {
+      "language_code": "fa_fa",
+      "string": "افزونه‌ای ساده برای تنظیم گذرواژه رابط وب هنگام راه‌اندازی برنامه."
+    },
+    {
       "language_code": "es_es",
       "string": "Un complemento simple para configurar la contraseña de la interfaz de usuario web al iniciar la aplicación."
     }
@@ -30,6 +38,10 @@
   "icon": [
     {
       "language_code": "en_us",
+      "string": "<i class=\"fa fa-lock\"></i>"
+    },
+    {
+      "language_code": "fa_fa",
       "string": "<i class=\"fa fa-lock\"></i>"
     },
     {
@@ -64,12 +76,20 @@
         {
           "language_code": "en_us",
           "string": "Enable login"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "فعال‌سازی ورود"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "When enabled a login dialog is displayed. If facing issues, you can always disable the login by setting <code>SETPWD_enable_password=False</code> in your <code>app.conf</code> file."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "در صورت فعال بودن، پنجره ورود نمایش داده می‌شود. در صورت بروز مشکل همیشه می‌توانید با تعیین <code>SETPWD_enable_password=False</code> در فایل <code>app.conf</code> ورود را غیرفعال کنید."
         }
       ]
     },
@@ -95,6 +115,10 @@
           "string": "Password"
         },
         {
+          "language_code": "fa_fa",
+          "string": "گذرواژه"
+        },
+        {
           "language_code": "es_es",
           "string": "Contraseña"
         }
@@ -103,6 +127,10 @@
         {
           "language_code": "en_us",
           "string": "The default password is <code>123456</code>."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "گذرواژه پیش‌فرض <code>123456</code> است."
         }
       ]
     }
