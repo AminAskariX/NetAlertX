@@ -124,7 +124,7 @@ function localizeTimestamp(input, dtfOptions) {
   // 1. Unix timestamps (10 or 13 digits)
   if (/^\d+$/.test(input)) {
     const ms = input.length === 10 ? parseInt(input, 10) * 1000 : parseInt(input, 10);
-    return new Intl.DateTimeFormat('default', {
+    return new Intl.DateTimeFormat(LOCALE, {
       timeZone: tz,
       ...options
     }).format(new Date(ms));
