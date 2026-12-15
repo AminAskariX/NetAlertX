@@ -12,6 +12,10 @@
       "string": "Services & Web monitor"
     },
     {
+      "language_code": "fa_fa",
+      "string": "پایش سرویس‌ها و وب"
+    },
+    {
       "language_code": "es_es",
       "string": "Monitor de sitio web"
     }
@@ -19,6 +23,10 @@
   "icon": [
     {
       "language_code": "en_us",
+      "string": "<i class=\"fa-solid fa-globe\"></i>"
+    },
+    {
+      "language_code": "fa_fa",
       "string": "<i class=\"fa-solid fa-globe\"></i>"
     },
     {
@@ -30,6 +38,10 @@
     {
       "language_code": "en_us",
       "string": "This plugin is to monitor status changes of services or websites."
+    },
+    {
+      "language_code": "fa_fa",
+      "string": "این افزونه برای پایش تغییرات وضعیت سرویس‌ها یا وب‌سایت‌ها است."
     },
     {
       "language_code": "es_es",
@@ -62,6 +74,10 @@
         {
           "language_code": "en_us",
           "string": "Index"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "شاخص"
         }
       ]
     },
@@ -77,6 +93,10 @@
         {
           "language_code": "en_us",
           "string": "N/A"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "ناموجود"
         },
         {
           "language_code": "es_es",
@@ -98,6 +118,10 @@
           "string": "Monitored URL"
         },
         {
+          "language_code": "fa_fa",
+          "string": "نشانی تحت نظارت"
+        },
+        {
           "language_code": "es_es",
           "string": "URL monitoreada"
         }
@@ -115,6 +139,10 @@
         {
           "language_code": "en_us",
           "string": "N/A"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "ناموجود"
         },
         {
           "language_code": "es_es",
@@ -136,6 +164,10 @@
           "string": "Created"
         },
         {
+          "language_code": "fa_fa",
+          "string": "ایجادشده"
+        },
+        {
           "language_code": "es_es",
           "string": "Creado"
         }
@@ -153,6 +185,10 @@
         {
           "language_code": "en_us",
           "string": "Changed"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "تغییریافته"
         },
         {
           "language_code": "es_es",
@@ -195,6 +231,10 @@
           "string": "Status code"
         },
         {
+          "language_code": "fa_fa",
+          "string": "کد وضعیت"
+        },
+        {
           "language_code": "es_es",
           "string": "Código de estado"
         }
@@ -212,6 +252,10 @@
         {
           "language_code": "en_us",
           "string": "Latency"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "تأخیر"
         },
         {
           "language_code": "es_es",
@@ -233,6 +277,10 @@
           "string": "N/A"
         },
         {
+          "language_code": "fa_fa",
+          "string": "ناموجود"
+        },
+        {
           "language_code": "es_es",
           "string": "N/A"
         }
@@ -252,6 +300,10 @@
           "string": "N/A"
         },
         {
+          "language_code": "fa_fa",
+          "string": "ناموجود"
+        },
+        {
           "language_code": "es_es",
           "string": "N/A"
         }
@@ -269,6 +321,10 @@
         {
           "language_code": "en_us",
           "string": "Comments"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "یادداشت‌ها"
         },
         {
           "language_code": "es_es",
@@ -307,6 +363,10 @@
           "string": "Status"
         },
         {
+          "language_code": "fa_fa",
+          "string": "وضعیت"
+        },
+        {
           "language_code": "es_es",
           "string": "Estado"
         }
@@ -324,6 +384,10 @@
         {
           "language_code": "en_us",
           "string": "Extra"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "اطلاعات اضافی"
         },
         {
           "language_code": "es_es",
@@ -357,6 +421,10 @@
           "string": "When to run"
         },
         {
+          "language_code": "fa_fa",
+          "string": "زمان اجرا"
+        },
+        {
           "language_code": "es_es",
           "string": "Cuando ejecuta"
         }
@@ -365,6 +433,10 @@
         {
           "language_code": "en_us",
           "string": "Enable a regular scan of your services. If you select <code>schedule</code> the scheduling settings from below are applied. If you select <code>once</code> the scan is run only once on start of the application (container) for the time specified in <a href=\"#WEBMON_RUN_TIMEOUT\"><code>WEBMON_RUN_TIMEOUT</code> setting</a>."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "پویش دوره‌ای سرویس‌ها را فعال کنید. در صورت انتخاب <code>schedule</code> تنظیمات زمان‌بندی زیر اعمال می‌شوند. اگر <code>once</code> را انتخاب کنید، پویش فقط یک بار هنگام راه‌اندازی برنامه (کانتینر) به مدت تعیین‌شده در <a href=\"#WEBMON_RUN_TIMEOUT\">تنظیم <code>WEBMON_RUN_TIMEOUT</code></a> اجرا می‌شود."
         },
         {
           "language_code": "es_es",
@@ -389,6 +461,10 @@
           "string": "Command"
         },
         {
+          "language_code": "fa_fa",
+          "string": "فرمان"
+        },
+        {
           "language_code": "es_es",
           "string": "Comando"
         }
@@ -397,6 +473,10 @@
         {
           "language_code": "en_us",
           "string": "Command to run"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "فرمان قابل اجرا"
         },
         {
           "language_code": "es_es",
@@ -444,6 +524,10 @@
           "string": "Schedule"
         },
         {
+          "language_code": "fa_fa",
+          "string": "زمان‌بندی"
+        },
+        {
           "language_code": "es_es",
           "string": "Schedule"
         }
@@ -452,6 +536,10 @@
         {
           "language_code": "en_us",
           "string": "Only enabled if you select <code>schedule</code> in the <a href=\"#WEBMON_RUN\"><code>WEBMON_RUN</code> setting</a>. Make sure you enter the schedule in the correct cron-like format (e.g. validate at <a href=\"https://crontab.guru/\" target=\"_blank\">crontab.guru</a>). For example entering <code>0 4 * * *</code> will run the scan after 4 am in the <a onclick=\"toggleAllSettings()\" href=\"#TIMEZONE\"><code>TIMEZONE</code> you set above</a>. Will be run NEXT time the time passes."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "تنها در صورت انتخاب <code>schedule</code> در <a href=\"#WEBMON_RUN\">تنظیم <code>WEBMON_RUN</code></a> فعال است. زمان‌بندی را در قالب صحیح مشابه cron وارد کنید (برای نمونه در <a href=\"https://crontab.guru/\" target=\"_blank\">crontab.guru</a> اعتبارسنجی کنید). برای نمونه <code>0 4 * * *</code> پویش را پس از ساعت ۴ صبح در <a onclick=\"toggleAllSettings()\" href=\"#TIMEZONE\">منطقه زمانی <code>TIMEZONE</code> تعیین‌شده در بالا</a> اجرا می‌کند. اجرا در نوبت بعدی زمان‌بندی انجام می‌شود."
         },
         {
           "language_code": "es_es",
@@ -476,6 +564,10 @@
           "string": "API endpoint (not implemented)"
         },
         {
+          "language_code": "fa_fa",
+          "string": "نقطه پایانی API (پیاده‌سازی نشده)"
+        },
+        {
           "language_code": "es_es",
           "string": "Punto de conexión de la API (no implementado)"
         }
@@ -484,6 +576,10 @@
         {
           "language_code": "en_us",
           "string": "You can specify a custom SQL query which will generate a JSON file and then expose it via the <a href=\"/api/plugin_website_monitor.json\" target=\"_blank\"><code>plugin_website_monitor.json</code> file endpoint</a>."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "می‌توانید یک پرس‌وجوی SQL سفارشی تعیین کنید که فایل JSON تولید کند و آن را از طریق <a href=\"/api/plugin_website_monitor.json\" target=\"_blank\">نقطه پایانی فایل <code>plugin_website_monitor.json</code></a> در دسترس قرار دهد."
         },
         {
           "language_code": "es_es",
@@ -512,6 +608,10 @@
           "string": "Run timeout"
         },
         {
+          "language_code": "fa_fa",
+          "string": "مهلت اجرا"
+        },
+        {
           "language_code": "es_es",
           "string": "Tiempo de espera de ejecución"
         },
@@ -524,6 +624,10 @@
         {
           "language_code": "en_us",
           "string": "Maximum time in seconds to wait for the script to finish. If this time is exceeded the script is aborted."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "حداکثر زمان انتظار برای پایان اسکریپت بر حسب ثانیه. در صورت عبور از این زمان، اجرای اسکریپت متوقف می‌شود."
         },
         {
           "language_code": "es_es",
@@ -557,6 +661,10 @@
           "string": "Watched"
         },
         {
+          "language_code": "fa_fa",
+          "string": "تحت نظارت"
+        },
+        {
           "language_code": "es_es",
           "string": "Visto"
         }
@@ -565,6 +673,10 @@
         {
           "language_code": "en_us",
           "string": "Send a notification if selected values change. Use <code>CTRL + Click</code> to select/deselect. <ul> <li><code>watchedValue1</code> is response status code (e.g.: 200, 404)</li><li><code>watchedValue2</code> is Latency (not recommended)</li><li><code>watchedValue3</code> unused </li><li><code>watchedValue4</code> unused </li></ul>"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "در صورت تغییر مقادیر انتخاب‌شده اعلان ارسال کنید. برای انتخاب یا لغو انتخاب از <code>CTRL + Click</code> استفاده کنید. <ul> <li><code>watchedValue1</code> کد وضعیت پاسخ است (مانند 200 و 404)</li><li><code>watchedValue2</code> تأخیر است (توصیه نمی‌شود)</li><li><code>watchedValue3</code> کاربرد ندارد </li><li><code>watchedValue4</code> کاربرد ندارد </li></ul>"
         },
         {
           "language_code": "es_es",
@@ -598,6 +710,10 @@
           "string": "Report on"
         },
         {
+          "language_code": "fa_fa",
+          "string": "گزارش در وضعیت‌های"
+        },
+        {
           "language_code": "es_es",
           "string": "Informar sobre"
         }
@@ -606,6 +722,10 @@
         {
           "language_code": "en_us",
           "string": "Send a notification only on these statuses. <code>new</code> means a new unique (unique combination of objectPrimaryId and objectSecondaryId) object was discovered. <code>watched-changed</code> means that selected <code>watchedValueN</code> columns changed."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "فقط در این وضعیت‌ها اعلان ارسال کنید. <code>new</code> یعنی شیء یکتای جدیدی (ترکیب یکتای objectPrimaryId و objectSecondaryId) شناسایی شده است. <code>watched-changed</code> یعنی ستون‌های انتخاب‌شده <code>watchedValueN</code> تغییر کرده‌اند."
         },
         {
           "language_code": "es_es",
@@ -682,6 +802,10 @@
           "string": "Arguments"
         },
         {
+          "language_code": "fa_fa",
+          "string": "آرگومان‌ها"
+        },
+        {
           "language_code": "es_es",
           "string": "Argumentos"
         }
@@ -690,6 +814,10 @@
         {
           "language_code": "en_us",
           "string": "Services to watch. Enter full URL, e.g. <code>https://google.com</code>. The values from this setting will be used to replace the <code>{urls}</code> wildcard in the <code>WEBMON_CMD</code> setting."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "سرویس‌های تحت نظارت. نشانی کامل را وارد کنید؛ مانند <code>https://google.com</code>. مقادیر این تنظیم جایگزین نشانگر <code>{urls}</code> در تنظیم <code>WEBMON_CMD</code> می‌شوند."
         },
         {
           "language_code": "es_es",
