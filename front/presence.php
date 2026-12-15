@@ -269,7 +269,7 @@ function initializeCalendar () {
     slotWidth         : '1px',
 
     resourceOrder     : '-favorite,title',
-    locale            : '<?= lang('Presence_CalHead_lang');?>',
+    locale            : '<?= $pia_lang_selected === "fa_fa" ? "fa" : lang('Presence_CalHead_lang');?>',
 
     //schedulerLicenseKey: 'CC-Attribution-NonCommercial-NoDerivatives',
     schedulerLicenseKey: 'GPL-My-Project-Is-Open-Source',
