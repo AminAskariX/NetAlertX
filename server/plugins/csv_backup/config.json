@@ -16,6 +16,10 @@
       "string": "CSV backup"
     },
     {
+      "language_code": "fa_fa",
+      "string": "پشتیبان‌گیری CSV"
+    },
+    {
       "language_code": "es_es",
       "string": "Backup CSV"
     },
@@ -28,12 +32,20 @@
     {
       "language_code": "en_us",
       "string": "<i class=\"fa-solid fa-save\"></i>"
+    },
+    {
+      "language_code": "fa_fa",
+      "string": "<i class=\"fa-solid fa-save\"></i>"
     }
   ],
   "description": [
     {
       "language_code": "en_us",
       "string": "A plugin to auto-generate devices.csv backups."
+    },
+    {
+      "language_code": "fa_fa",
+      "string": "افزونه‌ای برای ایجاد خودکار نسخه پشتیبان devices.csv."
     },
     {
       "language_code": "es_es",
@@ -90,6 +102,10 @@
           "string": "When to run"
         },
         {
+          "language_code": "fa_fa",
+          "string": "زمان اجرا"
+        },
+        {
           "language_code": "es_es",
           "string": "Cuándo ejecutar"
         },
@@ -102,6 +118,10 @@
         {
           "language_code": "en_us",
           "string": "When the backup should be created. A daily or weekly <code>SCHEDULE</code> is a good option."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "زمان ایجاد نسخه پشتیبان؛ <code>SCHEDULE</code> روزانه یا هفتگی گزینه مناسبی است."
         },
         {
           "language_code": "es_es",
@@ -141,6 +161,10 @@
           "string": "Command"
         },
         {
+          "language_code": "fa_fa",
+          "string": "فرمان"
+        },
+        {
           "language_code": "es_es",
           "string": "Comando"
         },
@@ -153,6 +177,10 @@
         {
           "language_code": "en_us",
           "string": "Command to run. This can not be changed"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "فرمان قابل اجرا؛ قابل تغییر نیست."
         },
         {
           "language_code": "es_es",
@@ -207,6 +235,10 @@
           "string": "Schedule"
         },
         {
+          "language_code": "fa_fa",
+          "string": "زمان‌بندی"
+        },
+        {
           "language_code": "es_es",
           "string": "Schedule"
         },
@@ -219,6 +251,10 @@
         {
           "language_code": "en_us",
           "string": "Only enabled if you select <code>schedule</code> in the <a href=\"#CSVBCKP_RUN\"><code>CSVBCKP_RUN</code> setting</a>. Make sure you enter the schedule in the correct cron-like format (e.g. validate at <a href=\"https://crontab.guru/\" target=\"_blank\">crontab.guru</a>). For example entering <code>0 4 * * *</code> will run the scan after 4 am in the <a onclick=\"toggleAllSettings()\" href=\"#TIMEZONE\"><code>TIMEZONE</code> you set above</a>. Will be run NEXT time the time passes."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "تنها در صورت انتخاب <code>schedule</code> در <a href=\"#CSVBCKP_RUN\">تنظیم <code>CSVBCKP_RUN</code></a> فعال است. زمان‌بندی را در قالب صحیح مشابه cron وارد کنید (برای نمونه در <a href=\"https://crontab.guru/\" target=\"_blank\">crontab.guru</a> اعتبارسنجی کنید). برای نمونه <code>0 4 * * *</code> پویش را پس از ساعت ۴ صبح در <a onclick=\"toggleAllSettings()\" href=\"#TIMEZONE\">منطقه زمانی <code>TIMEZONE</code> تعیین‌شده در بالا</a> اجرا می‌کند. اجرا در نوبت بعدی زمان‌بندی انجام می‌شود."
         },
         {
           "language_code": "es_es",
@@ -258,6 +294,10 @@
           "string": "Run timeout"
         },
         {
+          "language_code": "fa_fa",
+          "string": "مهلت اجرا"
+        },
+        {
           "language_code": "es_es",
           "string": "Tiempo límite de ejecución"
         },
@@ -270,6 +310,10 @@
         {
           "language_code": "en_us",
           "string": "Maximum time in seconds to wait for the script to finish. If this time is exceeded the script is aborted."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "حداکثر زمان انتظار برای پایان اسکریپت بر حسب ثانیه. در صورت عبور از این زمان، اجرای اسکریپت متوقف می‌شود."
         },
         {
           "language_code": "es_es",
@@ -309,6 +353,10 @@
           "string": "Overwrite file"
         },
         {
+          "language_code": "fa_fa",
+          "string": "بازنویسی فایل"
+        },
+        {
           "language_code": "es_es",
           "string": "Sobrescribir archivo"
         },
@@ -321,6 +369,10 @@
         {
           "language_code": "en_us",
           "string": "If the <code>devices.csv</code> file should be always overwritten. If disabled, the date and time is added to the name."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "تعیین کنید آیا فایل <code>devices.csv</code> همیشه بازنویسی شود. در صورت غیرفعال بودن، تاریخ و زمان به نام فایل افزوده می‌شود."
         },
         {
           "language_code": "es_es",
@@ -356,6 +408,10 @@
           "string": "File location"
         },
         {
+          "language_code": "fa_fa",
+          "string": "محل فایل"
+        },
+        {
           "language_code": "es_es",
           "string": "Ubicación del archivo"
         },
@@ -368,6 +424,10 @@
         {
           "language_code": "en_us",
           "string": "Where the <code>devices.csv</code> file should be saved. For example <code>/data/config</code>."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "مسیر ذخیره فایل <code>devices.csv</code>؛ برای نمونه <code>/data/config</code>."
         },
         {
           "language_code": "es_es",
