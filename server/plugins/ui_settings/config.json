@@ -10,17 +10,29 @@
     {
       "language_code": "en_us",
       "string": "UI Settings"
+    },
+    {
+      "language_code": "fa_fa",
+      "string": "تنظیمات رابط کاربری"
     }
   ],
   "description": [
     {
       "language_code": "en_us",
       "string": "Plugin to adjust UI settings."
+    },
+    {
+      "language_code": "fa_fa",
+      "string": "افزونه تنظیم رابط کاربری."
     }
   ],
   "icon": [
     {
       "language_code": "en_us",
+      "string": "<i class=\"fa fa-paint-roller\"></i>"
+    },
+    {
+      "language_code": "fa_fa",
       "string": "<i class=\"fa fa-paint-roller\"></i>"
     }
   ],
@@ -45,12 +57,20 @@
         {
           "language_code": "en_us",
           "string": "Locale"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "قالب منطقه‌ای"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "The locale used to format dates that are displayed in the UI."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "قالب منطقه‌ای برای نمایش تاریخ‌ها در رابط کاربری. برای نمایش هجری شمسی از fa-IR-u-ca-persian و برای نمایش میلادی با زبان فارسی از fa-IR-u-ca-gregory استفاده کنید."
         }
       ]
     },
@@ -487,12 +507,20 @@
         {
           "language_code": "en_us",
           "string": "Device Columns"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "ستون‌های دستگاه"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "Columns and their order that are shown on the Devices page. Drag and drop to order the columns, click <code>x</code> to remove columns. You can also click into the field to selectivelly add fields. The <code>Name</code> and <code>Status</code> fields are required."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "ستون‌ها و ترتیب نمایش آن‌ها در صفحه دستگاه‌ها. برای تغییر ترتیب، ستون‌ها را بکشید و رها کنید؛ برای حذف ستون روی <code>x</code> کلیک کنید. همچنین می‌توانید برای افزودن انتخابی فیلدها داخل کادر کلیک کنید. فیلدهای <code>Name</code> و <code>Status</code> الزامی هستند."
         }
       ]
     },
@@ -566,12 +594,20 @@
         {
           "language_code": "en_us",
           "string": "Column Filters"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "فیلترهای ستون"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "Column filters that should be displayed in the main Devices screen. Drag and drop to change the order. Remove all to hide the Filters section."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "فیلترهای ستون که باید در صفحه اصلی دستگاه‌ها نمایش داده شوند. برای تغییر ترتیب بکشید و رها کنید. برای پنهان کردن بخش فیلترها همه را حذف کنید."
         }
       ]
     },
@@ -611,12 +647,20 @@
         {
           "language_code": "en_us",
           "string": "Tiles to Show"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "کارت‌های قابل نمایش"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "Which tiles to show on the top of the Devices page."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "کارت‌هایی که در بالای صفحه دستگاه‌ها نمایش داده می‌شوند."
         }
       ]
     },
@@ -648,12 +692,20 @@
         {
           "language_code": "en_us",
           "string": "Relationships to hide"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "روابط قابل پنهان‌سازی"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "Specifies which device relationships to their parent node should be hidden from the devices lists. Devices with a matching <code>devParentRelType</code> will be excluded from most lists."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "تعیین می‌کند کدام روابط دستگاه‌ها با گره والد در فهرست دستگاه‌ها پنهان شوند. دستگاه‌هایی با <code>devParentRelType</code> مطابق از بیشتر فهرست‌ها حذف می‌شوند."
         }
       ]
     },
@@ -676,12 +728,20 @@
         {
           "language_code": "en_us",
           "string": "Hide empty tiles"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "پنهان کردن کارت‌های خالی"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "Hide Tiles in the Devices pages with zero results."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "کارت‌های دارای صفر نتیجه را در صفحات دستگاه‌ها پنهان کنید."
         }
       ]
     },
@@ -704,12 +764,20 @@
         {
           "language_code": "en_us",
           "string": "Theme"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "پوسته"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "UI theme to use. System will auto switch between Light and Dark."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "پوسته رابط کاربری. گزینه سیستم به‌طور خودکار بین حالت روشن و تیره جابه‌جا می‌شود."
         }
       ]
     },
@@ -732,12 +800,20 @@
         {
           "language_code": "en_us",
           "string": "Order by in Network"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "مرتب‌سازی در شبکه"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "Based on which value should the network topology view be ordered."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "نمای توپولوژی شبکه بر اساس کدام مقدار مرتب شود."
         }
       ]
     },
@@ -760,12 +836,20 @@
         {
           "language_code": "en_us",
           "string": "Wait for settings reload"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "انتظار برای بارگیری مجدد تنظیمات"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "When enabled, the UI blocks after saving settings until the backend finishes reloading. When disabled (default), the UI returns immediately for most changes and only waits when plugin configuration changes."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "در صورت فعال بودن، پس از ذخیره تنظیمات رابط کاربری تا پایان بارگیری مجدد سرور مسدود می‌شود. در حالت غیرفعال (پیش‌فرض)، رابط برای بیشتر تغییرات بلافاصله در دسترس قرار می‌گیرد و فقط هنگام تغییر پیکربندی افزونه‌ها منتظر می‌ماند."
         }
       ]
     }
