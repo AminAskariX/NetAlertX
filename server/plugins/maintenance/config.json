@@ -10,11 +10,19 @@
     {
       "language_code": "en_us",
       "string": "Maintenance"
+    },
+    {
+      "language_code": "fa_fa",
+      "string": "نگهداری"
     }
   ],
   "icon": [
     {
       "language_code": "en_us",
+      "string": "<i class=\"fa-solid fa-wrench\"></i>"
+    },
+    {
+      "language_code": "fa_fa",
       "string": "<i class=\"fa-solid fa-wrench\"></i>"
     }
   ],
@@ -22,6 +30,10 @@
     {
       "language_code": "en_us",
       "string": "A plugin for maintenance tasks."
+    },
+    {
+      "language_code": "fa_fa",
+      "string": "افزونه‌ای برای انجام عملیات نگهداری."
     }
   ],
   "params": [],
@@ -50,6 +62,10 @@
           "string": "When to run"
         },
         {
+          "language_code": "fa_fa",
+          "string": "زمان اجرا"
+        },
+        {
           "language_code": "es_es",
           "string": "Cuándo ejecutar"
         },
@@ -62,6 +78,10 @@
         {
           "language_code": "en_us",
           "string": "When the maintenance tasks should run. A daily or weekly <code>SCHEDULE</code> is a good option."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "زمان اجرای عملیات نگهداری؛ <code>SCHEDULE</code> روزانه یا هفتگی گزینه مناسبی است."
         }
       ]
     },
@@ -86,6 +106,10 @@
           "string": "Command"
         },
         {
+          "language_code": "fa_fa",
+          "string": "فرمان"
+        },
+        {
           "language_code": "es_es",
           "string": "Comando"
         },
@@ -98,6 +122,10 @@
         {
           "language_code": "en_us",
           "string": "Command to run. This can not be changed"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "فرمان قابل اجرا؛ قابل تغییر نیست."
         },
         {
           "language_code": "es_es",
@@ -149,6 +177,10 @@
           "string": "Schedule"
         },
         {
+          "language_code": "fa_fa",
+          "string": "زمان‌بندی"
+        },
+        {
           "language_code": "es_es",
           "string": "Schedule"
         },
@@ -161,6 +193,10 @@
         {
           "language_code": "en_us",
           "string": "Only enabled if you select <code>schedule</code> in the <a href=\"#MAINT_RUN\"><code>MAINT_RUN</code> setting</a>. Make sure you enter the schedule in the correct cron-like format (e.g. validate at <a href=\"https://crontab.guru/\" target=\"_blank\">crontab.guru</a>). For example entering <code>0 4 * * *</code> will run the scan after 4 am in the <a onclick=\"toggleAllSettings()\" href=\"#TIMEZONE\"><code>TIMEZONE</code> you set above</a>. Will be run NEXT time the time passes."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "تنها در صورت انتخاب <code>schedule</code> در <a href=\"#MAINT_RUN\">تنظیم <code>MAINT_RUN</code></a> فعال است. زمان‌بندی را در قالب صحیح مشابه cron وارد کنید (برای نمونه در <a href=\"https://crontab.guru/\" target=\"_blank\">crontab.guru</a> اعتبارسنجی کنید). برای نمونه <code>0 4 * * *</code> پویش را پس از ساعت ۴ صبح در <a onclick=\"toggleAllSettings()\" href=\"#TIMEZONE\">منطقه زمانی <code>TIMEZONE</code> تعیین‌شده در بالا</a> اجرا می‌کند. اجرا در نوبت بعدی زمان‌بندی انجام می‌شود."
         },
         {
           "language_code": "es_es",
@@ -193,6 +229,10 @@
           "string": "Run timeout"
         },
         {
+          "language_code": "fa_fa",
+          "string": "مهلت اجرا"
+        },
+        {
           "language_code": "es_es",
           "string": "Tiempo límite de ejecución"
         },
@@ -205,6 +245,10 @@
         {
           "language_code": "en_us",
           "string": "Maximum time in seconds to wait for the script to finish. If this time is exceeded the script is aborted."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "حداکثر زمان انتظار برای پایان اسکریپت بر حسب ثانیه. در صورت عبور از این زمان، اجرای اسکریپت متوقف می‌شود."
         },
         {
           "language_code": "es_es",
@@ -235,12 +279,20 @@
         {
           "language_code": "en_us",
           "string": "Log length"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "تعداد رکوردهای گزارش"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "How many log entries to keep. When <code>LOG_LEVEL</code> is set to <code>debug</code>, the application generates about 10,000 log entries per hour. Choose a value that covers the expected bug occurrence window. For example, <code>1000000</code> lines (~50 MB) is typically sufficient for issues that occur every 3 days. Set to <code>0</code> to disable log purging. Larger log files increase memory usage, so reduce the value after debugging is complete."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "تعداد رکوردهای گزارش قابل نگهداری. هنگامی که <code>LOG_LEVEL</code> روی <code>debug</code> تنظیم شود، برنامه حدود ۱۰٬۰۰۰ رکورد در ساعت تولید می‌کند. مقداری انتخاب کنید که بازه احتمالی وقوع خطا را پوشش دهد. برای نمونه <code>1000000</code> خط (حدود ۵۰ مگابایت) معمولاً برای مشکلاتی که هر سه روز رخ می‌دهند کافی است. برای غیرفعال کردن پاک‌سازی گزارش مقدار <code>0</code> را تعیین کنید. فایل‌های گزارش بزرگ‌تر مصرف حافظه را افزایش می‌دهند؛ پس از اشکال‌زدایی مقدار را کاهش دهید."
         }
       ]
     },
@@ -263,12 +315,20 @@
         {
           "language_code": "en_us",
           "string": "Notifications history"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "تاریخچه اعلان‌ها"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "How many latest in-app Notification entries to keep. Set to <code>0</code> to disable purging."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "تعداد آخرین اعلان‌های درون برنامه که باید نگهداری شوند. برای غیرفعال کردن پاک‌سازی مقدار <code>0</code> را تعیین کنید."
         }
       ]
     },
@@ -291,12 +351,20 @@
         {
           "language_code": "en_us",
           "string": "Performance history retention (days)"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "مدت نگهداری تاریخچه عملکرد (روز)"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "How many days of NetAlertX's own CPU/RAM/IO/scan-duration history to keep (System Info -> Performance tab). Set to <code>0</code> to disable collection entirely - history cannot be backfilled once enabled, so collection starts from whenever this is turned on."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "تعداد روزهای نگهداری تاریخچه CPU، RAM، I/O و مدت پویش خود NetAlertX (اطلاعات سیستم ← عملکرد). برای غیرفعال کردن کامل گردآوری مقدار <code>0</code> را تعیین کنید. داده‌های گذشته قابل بازیابی نیستند؛ گردآوری از زمان فعال‌سازی آغاز می‌شود."
         }
       ]
     }
