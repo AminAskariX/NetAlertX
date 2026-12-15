@@ -23,6 +23,10 @@
       "string": "Arp-Scan (Network scan)"
     },
     {
+      "language_code": "fa_fa",
+      "string": "Arp-Scan (پویش شبکه)"
+    },
+    {
       "language_code": "es_es",
       "string": "Arp-Scan (Escaneo de red)"
     },
@@ -34,6 +38,10 @@
   "icon": [
     {
       "language_code": "en_us",
+      "string": "<i class=\"fa-solid fa-search\"></i>"
+    },
+    {
+      "language_code": "fa_fa",
       "string": "<i class=\"fa-solid fa-search\"></i>"
     },
     {
@@ -49,6 +57,10 @@
     {
       "language_code": "en_us",
       "string": "This plugin is to execute an arp-scan on the local network"
+    },
+    {
+      "language_code": "fa_fa",
+      "string": "این افزونه برای اجرای پویش ARP در شبکه محلی است."
     },
     {
       "language_code": "es_es",
@@ -93,6 +105,10 @@
           "string": "When to run"
         },
         {
+          "language_code": "fa_fa",
+          "string": "زمان اجرا"
+        },
+        {
           "language_code": "es_es",
           "string": "Cuando ejecutar"
         },
@@ -105,6 +121,10 @@
         {
           "language_code": "en_us",
           "string": "Specify when your Network-discovery scan will run. Typical setting would be <code>schedule</code> and then you specify a cron-like schedule in the <a href=\"#ARPSCAN_RUN_SCHD\"><code>ARPSCAN_RUN_SCHD</code>setting</a>. ⚠ Use the same schedule if you have multiple <i class=\"fa-solid fa-magnifying-glass-plus\"></i> Device scanners enabled. <br/><br/> Depends on the <a onclick=\"toggleAllSettings()\" href=\"#SCAN_SUBNETS\"><code>SCAN_SUBNETS</code> setting</a>."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "زمان اجرای پویش شناسایی شبکه را تعیین کنید. معمولاً گزینه <code>schedule</code> انتخاب می‌شود و سپس زمان‌بندی مشابه cron در <a href=\"#ARPSCAN_RUN_SCHD\">تنظیم <code>ARPSCAN_RUN_SCHD</code></a> تعیین می‌شود. ⚠ اگر چند <i class=\"fa-solid fa-magnifying-glass-plus\"></i> پویشگر دستگاه فعال هستند، از زمان‌بندی یکسان استفاده کنید. <br/><br/> به <a onclick=\"toggleAllSettings()\" href=\"#SCAN_SUBNETS\">تنظیم <code>SCAN_SUBNETS</code></a> وابسته است."
         },
         {
           "language_code": "es_es",
@@ -137,6 +157,10 @@
           "string": "Command"
         },
         {
+          "language_code": "fa_fa",
+          "string": "فرمان"
+        },
+        {
           "language_code": "es_es",
           "string": "Comando"
         },
@@ -149,6 +173,10 @@
         {
           "language_code": "en_us",
           "string": "Command to run. This should not be changed"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "فرمان قابل اجرا؛ نباید تغییر کند."
         },
         {
           "language_code": "es_es",
@@ -181,6 +209,10 @@
           "string": "Run timeout"
         },
         {
+          "language_code": "fa_fa",
+          "string": "مهلت اجرا"
+        },
+        {
           "language_code": "es_es",
           "string": "Tiempo límite de ejecución"
         },
@@ -193,6 +225,10 @@
         {
           "language_code": "en_us",
           "string": "Maximum time in seconds to wait for the script to finish. If this time is exceeded the script is aborted."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "حداکثر زمان انتظار برای پایان اسکریپت بر حسب ثانیه. در صورت عبور از این زمان، اجرای اسکریپت متوقف می‌شود."
         },
         {
           "language_code": "es_es",
@@ -244,6 +280,10 @@
           "string": "Schedule"
         },
         {
+          "language_code": "fa_fa",
+          "string": "زمان‌بندی"
+        },
+        {
           "language_code": "es_es",
           "string": "Schedule"
         },
@@ -256,6 +296,10 @@
         {
           "language_code": "en_us",
           "string": "Only enabled if you select <code>schedule</code> in the <a href=\"#ARPSCAN_RUN\"><code>ARPSCAN_RUN</code> setting</a>. Make sure you enter the schedule in the correct cron-like format (e.g. validate at <a href=\"https://crontab.guru/\" target=\"_blank\">crontab.guru</a>). For example entering <code>*/3 * * * *</code> will run the scan every 3 minutes. Will be run NEXT time the time passes. <br/> It's recommended to use the same schedule interval for all plugins responsible for discovering new devices."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "تنها در صورت انتخاب <code>schedule</code> در <a href=\"#ARPSCAN_RUN\">تنظیم <code>ARPSCAN_RUN</code></a> فعال است. زمان‌بندی را در قالب صحیح مشابه cron وارد کنید (برای نمونه در <a href=\"https://crontab.guru/\" target=\"_blank\">crontab.guru</a> اعتبارسنجی کنید). برای نمونه <code>*/3 * * * *</code> پویش را هر ۳ دقیقه اجرا می‌کند. اجرا در نوبت بعدی زمان‌بندی انجام می‌شود. <br/> توصیه می‌شود برای همه افزونه‌های شناسایی دستگاه جدید از فاصله زمانی یکسان استفاده کنید."
         },
         {
           "language_code": "es_es",
@@ -289,12 +333,20 @@
         {
           "language_code": "en_us",
           "string": "Set always columns"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "ستون‌های قابل بازنویسی همیشگی"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "These columns are treated as authoritative and will overwrite existing values, including those set by other plugins, unless the current value was explicitly set by the user (<code>Source = USER</code> or <code>Source = LOCKED</code>)."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "این ستون‌ها منبع معتبر محسوب می‌شوند و مقادیر موجود، از جمله مقادیر تعیین‌شده توسط سایر افزونه‌ها را بازنویسی می‌کنند؛ مگر آنکه مقدار فعلی صراحتاً توسط کاربر تعیین شده باشد (<code>Source = USER</code> یا <code>Source = LOCKED</code>)."
         }
       ]
     },
@@ -322,12 +374,20 @@
         {
           "language_code": "en_us",
           "string": "Set empty columns"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "ستون‌های خالی قابل تکمیل"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "These columns are only overwritten if they are empty (<code>NULL</code> / empty string) or if their Source is set to <code>NEWDEV</code>"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "این ستون‌ها فقط هنگامی بازنویسی می‌شوند که خالی باشند (<code>NULL</code> یا رشته خالی) یا منبع آن‌ها روی <code>NEWDEV</code> تنظیم شده باشد."
         }
       ]
     },
@@ -357,6 +417,10 @@
           "string": "Watched"
         },
         {
+          "language_code": "fa_fa",
+          "string": "تحت نظارت"
+        },
+        {
           "language_code": "es_es",
           "string": "Watched"
         },
@@ -369,6 +433,10 @@
         {
           "language_code": "en_us",
           "string": "Send a notification if selected values change. Use <code>CTRL + Click</code> to select/deselect. <ul> <li><code>watchedValue1</code> is IP</li><li><code>watchedValue2</code> is Vendor</li><li><code>watchedValue3</code> is Interface </li><li><code>watchedValue4</code> is N/A </li></ul>"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "در صورت تغییر مقادیر انتخاب‌شده اعلان ارسال کنید. برای انتخاب یا لغو انتخاب از <code>CTRL + Click</code> استفاده کنید. <ul> <li><code>watchedValue1</code> نشانی IP است</li><li><code>watchedValue2</code> سازنده است</li><li><code>watchedValue3</code> رابط شبکه است </li><li><code>watchedValue4</code> کاربرد ندارد </li></ul>"
         },
         {
           "language_code": "es_es",
@@ -406,6 +474,10 @@
           "string": "Report on"
         },
         {
+          "language_code": "fa_fa",
+          "string": "گزارش در وضعیت‌های"
+        },
+        {
           "language_code": "es_es",
           "string": "Informar sobre"
         },
@@ -418,6 +490,10 @@
         {
           "language_code": "en_us",
           "string": "When should notification be sent out."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "زمان ارسال اعلان را تعیین کنید."
         },
         {
           "language_code": "es_es",
@@ -444,12 +520,20 @@
         {
           "language_code": "en_us",
           "string": "Arguments"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "آرگومان‌ها"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "Arguments to run arps-scan with. Recommended and tested only with the setting: <br/> <code>sudo arp-scan --ignoredups --retry=6</code>."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "آرگومان‌های اجرای arp-scan. فقط با تنظیم زیر توصیه و آزمایش شده است: <br/> <code>sudo arp-scan --ignoredups --retry=6</code>."
         }
       ]
     },
@@ -472,12 +556,20 @@
         {
           "language_code": "en_us",
           "string": "Discovery duration"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "مدت شناسایی"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "If <code>DURATION</code> is not <code>0</code>, the scan runs repeatedly per interface for that many seconds. <strong>Important:</strong> <code>RUN_TIMEOUT</code> must be greater than <code>DURATION</code>, otherwise the scan will fail."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "اگر <code>DURATION</code> برابر <code>0</code> نباشد، پویش برای هر رابط به مدت تعیین‌شده بر حسب ثانیه تکرار می‌شود. <strong>مهم:</strong> <code>RUN_TIMEOUT</code> باید بیشتر از <code>DURATION</code> باشد؛ در غیر این صورت پویش ناموفق خواهد بود."
         }
       ]
     }
@@ -495,6 +587,10 @@
         {
           "language_code": "en_us",
           "string": "Index"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "شاخص"
         }
       ]
     },
@@ -511,6 +607,10 @@
         {
           "language_code": "en_us",
           "string": "MAC (name)"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "MAC (نام)"
         }
       ]
     },
@@ -526,6 +626,10 @@
       "name": [
         {
           "language_code": "en_us",
+          "string": "IP"
+        },
+        {
+          "language_code": "fa_fa",
           "string": "IP"
         }
       ]
@@ -543,6 +647,10 @@
         {
           "language_code": "en_us",
           "string": "Vendor"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "سازنده"
         },
         {
           "language_code": "es_es",
@@ -572,6 +680,10 @@
           "string": "Scan method"
         },
         {
+          "language_code": "fa_fa",
+          "string": "روش پویش"
+        },
+        {
           "language_code": "es_es",
           "string": "Método de escaneo"
         },
@@ -595,6 +707,10 @@
           "string": "Created"
         },
         {
+          "language_code": "fa_fa",
+          "string": "ایجادشده"
+        },
+        {
           "language_code": "es_es",
           "string": "Creado"
         },
@@ -616,6 +732,10 @@
         {
           "language_code": "en_us",
           "string": "Changed"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "تغییریافته"
         },
         {
           "language_code": "es_es",
@@ -656,6 +776,10 @@
         {
           "language_code": "en_us",
           "string": "Status"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "وضعیت"
         },
         {
           "language_code": "es_es",
