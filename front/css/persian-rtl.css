@@ -1,6 +1,16 @@
 /* Persian layout overrides. Keep the existing LTR layout for all other locales. */
 html[lang="fa"][dir="rtl"] body {
     text-align: start;
+    font-family: Vazirmatn, "Noto Sans Arabic", Tahoma, "DejaVu Sans", Arial, sans-serif;
+}
+
+/* Use installed Persian-capable fonts without remote requests or font downloads. */
+html[lang="fa"][dir="rtl"] :is(button, input, select, textarea) {
+    font-family: inherit;
+}
+
+html[lang="fa"][dir="rtl"] :is(pre, code, kbd, samp, .logs, .log-area textarea) {
+    font-family: "Courier New", monospace;
 }
 
 html[lang="fa"][dir="rtl"] .main-header .logo {
