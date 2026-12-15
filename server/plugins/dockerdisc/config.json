@@ -14,11 +14,19 @@
     {
       "language_code": "en_us",
       "string": "Docker discovery"
+    },
+    {
+      "language_code": "fa_fa",
+      "string": "شناسایی Docker"
     }
   ],
   "icon": [
     {
       "language_code": "en_us",
+      "string": "<i class=\"fa-brands fa-docker\"></i>"
+    },
+    {
+      "language_code": "fa_fa",
       "string": "<i class=\"fa-brands fa-docker\"></i>"
     }
   ],
@@ -26,6 +34,10 @@
     {
       "language_code": "en_us",
       "string": "Enriches known Docker hosts with their running containers."
+    },
+    {
+      "language_code": "fa_fa",
+      "string": "اطلاعات میزبان‌های شناخته‌شده Docker را با کانتینرهای در حال اجرای آن‌ها تکمیل می‌کند."
     }
   ],
   "params": [
@@ -53,6 +65,10 @@
         {
           "language_code": "en_us",
           "string": "Index"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "شاخص"
         }
       ]
     },
@@ -70,6 +86,10 @@
         {
           "language_code": "en_us",
           "string": "N/A"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "ناموجود"
         }
       ]
     },
@@ -88,6 +108,10 @@
         {
           "language_code": "en_us",
           "string": "Container host"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "میزبان کانتینر"
         }
       ]
     },
@@ -105,6 +129,10 @@
         {
           "language_code": "en_us",
           "string": "Container"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "کانتینر"
         }
       ]
     },
@@ -122,6 +150,10 @@
         {
           "language_code": "en_us",
           "string": "First seen"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "اولین مشاهده"
         }
       ]
     },
@@ -139,6 +171,10 @@
         {
           "language_code": "en_us",
           "string": "Changed"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "تغییریافته"
         }
       ]
     },
@@ -156,6 +192,10 @@
         {
           "language_code": "en_us",
           "string": "Image"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "ایمیج"
         }
       ]
     },
@@ -173,6 +213,10 @@
         {
           "language_code": "en_us",
           "string": "Compose Project / Service"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "پروژه / سرویس Compose"
         }
       ]
     },
@@ -190,6 +234,10 @@
         {
           "language_code": "en_us",
           "string": "Network Driver"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "درایور شبکه"
         }
       ]
     },
@@ -207,6 +255,10 @@
         {
           "language_code": "en_us",
           "string": "Container MAC"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "نشانی MAC کانتینر"
         }
       ]
     },
@@ -224,6 +276,10 @@
       "name": [
         {
           "language_code": "en_us",
+          "string": "IP"
+        },
+        {
+          "language_code": "fa_fa",
           "string": "IP"
         }
       ]
@@ -243,6 +299,10 @@
         {
           "language_code": "en_us",
           "string": "N/A"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "ناموجود"
         }
       ]
     },
@@ -261,6 +321,10 @@
         {
           "language_code": "en_us",
           "string": "N/A"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "ناموجود"
         }
       ]
     },
@@ -282,6 +346,10 @@
         {
           "language_code": "en_us",
           "string": "N/A"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "ناموجود"
         }
       ]
     },
@@ -299,6 +367,10 @@
         {
           "language_code": "en_us",
           "string": "Comments"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "یادداشت‌ها"
         }
       ]
     },
@@ -333,6 +405,10 @@
         {
           "language_code": "en_us",
           "string": "Status"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "وضعیت"
         }
       ]
     }
@@ -368,12 +444,20 @@
         {
           "language_code": "en_us",
           "string": "When to run"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "زمان اجرا"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "Enable a regular Docker discovery run. If you select <code>schedule</code> the scheduling settings from below are applied. If you select <code>once</code> the scan is run only once on start of the application (container) for the time specified in <a href=\"#DOCKERDISC_RUN_TIMEOUT\"><code>DOCKERDISC_RUN_TIMEOUT</code> setting</a>."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "شناسایی دوره‌ای Docker را فعال کنید. در صورت انتخاب <code>schedule</code> تنظیمات زمان‌بندی زیر اعمال می‌شوند. در صورت انتخاب <code>once</code> پویش تنها یک بار هنگام راه‌اندازی برنامه (کانتینر) به مدت تعیین‌شده در <a href=\"#DOCKERDISC_RUN_TIMEOUT\">تنظیم <code>DOCKERDISC_RUN_TIMEOUT</code></a> اجرا می‌شود."
         }
       ]
     },
@@ -403,12 +487,20 @@
         {
           "language_code": "en_us",
           "string": "Allow updating existing devices from this plugin's data"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "اجازه به‌روزرسانی دستگاه‌های موجود از داده‌های این افزونه"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "On by default. Turn off to make this run purely informational - no CurrentScan promotion at all, so a container's own already-existing device (found independently by ARP/Nmap) won't get its presence/IP/parent updated from this plugin either, regardless of <a href=\"#DOCKERDISC_CREATE_DEV\"><code>DOCKERDISC_CREATE_DEV</code></a>."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "به‌صورت پیش‌فرض فعال است. برای اجرای صرفاً اطلاع‌رسانی آن را غیرفعال کنید؛ در این صورت هیچ داده‌ای به CurrentScan منتقل نمی‌شود و وضعیت حضور، IP یا گره والد دستگاه موجود مربوط به کانتینر (که مستقلاً با ARP/Nmap شناسایی شده) نیز توسط این افزونه به‌روزرسانی نخواهد شد؛ صرف‌نظر از <a href=\"#DOCKERDISC_CREATE_DEV\"><code>DOCKERDISC_CREATE_DEV</code></a>."
         }
       ]
     },
@@ -438,12 +530,20 @@
         {
           "language_code": "en_us",
           "string": "Command"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "فرمان"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "Command to run"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "فرمان قابل اجرا"
         }
       ]
     },
@@ -488,12 +588,20 @@
         {
           "language_code": "en_us",
           "string": "Schedule"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "زمان‌بندی"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "Only enabled if you select <code>schedule</code> in the <a href=\"#DOCKERDISC_RUN\"><code>DOCKERDISC_RUN</code> setting</a>. Make sure you enter the schedule in the correct cron-like format (e.g. validate at <a href=\"https://crontab.guru/\" target=\"_blank\">crontab.guru</a>). For example entering <code>0 4 * * *</code> will run the scan after 4 am in the <a onclick=\"toggleAllSettings()\" href=\"#TIMEZONE\"><code>TIMEZONE</code> you set above</a>. Will be run NEXT time the time passes."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "تنها در صورت انتخاب <code>schedule</code> در <a href=\"#DOCKERDISC_RUN\">تنظیم <code>DOCKERDISC_RUN</code></a> فعال است. زمان‌بندی را در قالب صحیح مشابه cron وارد کنید (برای نمونه در <a href=\"https://crontab.guru/\" target=\"_blank\">crontab.guru</a> اعتبارسنجی کنید). برای نمونه <code>0 4 * * *</code> پویش را پس از ساعت ۴ صبح در <a onclick=\"toggleAllSettings()\" href=\"#TIMEZONE\">منطقه زمانی <code>TIMEZONE</code> تعیین‌شده در بالا</a> اجرا می‌کند. اجرا در نوبت بعدی زمان‌بندی انجام می‌شود."
         }
       ]
     },
@@ -523,12 +631,20 @@
         {
           "language_code": "en_us",
           "string": "Run timeout"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "مهلت اجرا"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "Maximum time in seconds to wait for the script to finish. If this time is exceeded the script is aborted."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "حداکثر زمان انتظار برای پایان اسکریپت بر حسب ثانیه. در صورت عبور از این زمان، اجرای اسکریپت متوقف می‌شود."
         }
       ]
     },
@@ -602,12 +718,20 @@
                       {
                         "language_code": "en_us",
                         "string": "Docker Socket Proxy URL"
+                      },
+                      {
+                        "language_code": "fa_fa",
+                        "string": "نشانی Docker Socket Proxy"
                       }
                     ],
                     "description": [
                       {
                         "language_code": "en_us",
                         "string": "Base URL for the read-only Docker Socket Proxy endpoint for this Docker host (requires the <code>CONTAINERS</code>, <code>INFO</code>, and <code>NETWORKS</code> permissions)."
+                      },
+                      {
+                        "language_code": "fa_fa",
+                        "string": "نشانی پایه نقطه پایانی Docker Socket Proxy فقط‌خواندنی این میزبان Docker (نیازمند مجوزهای <code>CONTAINERS</code>، <code>INFO</code> و <code>NETWORKS</code>)."
                       }
                     ]
                   },
@@ -640,12 +764,20 @@
                       {
                         "language_code": "en_us",
                         "string": "Docker Host MAC Address (Manual)"
+                      },
+                      {
+                        "language_code": "fa_fa",
+                        "string": "نشانی MAC میزبان Docker (دستی)"
                       }
                     ],
                     "description": [
                       {
                         "language_code": "en_us",
                         "string": "Manually configured physical MAC address of the Docker host. When set, it is used immediately - no Socket Proxy <code>/info</code> call is made. Leave blank to auto-detect the host via hostname matching instead. The host must already exist as a device in NetAlertX (found via ARP/Nmap) - this plugin never creates it."
+                      },
+                      {
+                        "language_code": "fa_fa",
+                        "string": "نشانی MAC فیزیکی میزبان Docker که به‌صورت دستی تنظیم می‌شود. در صورت تعیین، بلافاصله استفاده شده و درخواست <code>/info</code> به Socket Proxy ارسال نمی‌شود. برای تشخیص خودکار از طریق تطبیق نام میزبان، خالی بگذارید. میزبان باید از قبل به‌عنوان دستگاه در NetAlertX (از طریق ARP/Nmap) وجود داشته باشد؛ این افزونه آن را ایجاد نمی‌کند."
                       }
                     ]
                   }
@@ -710,12 +842,20 @@
         {
           "language_code": "en_us",
           "string": "Docker hosts"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "میزبان‌های Docker"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "One entry per Docker host to track. Each entry pairs a read-only Docker Socket Proxy URL with that host's device, matched either by a manually configured MAC (used immediately when set) or by auto-detected hostname. Every container found on a host is listed under that host's own Device Details -> Plugins -> DOCKERDISC tab - the host device must already exist in NetAlertX (via ARP/Nmap); this plugin never creates devices."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "برای هر میزبان Docker یک ورودی تعیین کنید. هر ورودی نشانی Docker Socket Proxy فقط‌خواندنی را به دستگاه میزبان مرتبط می‌کند؛ تطبیق از طریق MAC دستی (که در صورت تعیین فوراً استفاده می‌شود) یا نام میزبان تشخیص‌داده‌شده به‌صورت خودکار انجام می‌شود. کانتینرهای یافت‌شده در زبانه جزئیات دستگاه ← افزونه‌ها ← DOCKERDISC میزبان نمایش داده می‌شوند. دستگاه میزبان باید از قبل در NetAlertX (از طریق ARP/Nmap) وجود داشته باشد؛ این افزونه دستگاه میزبان ایجاد نمی‌کند."
         }
       ]
     },
@@ -745,12 +885,20 @@
         {
           "language_code": "en_us",
           "string": "Create/confirm devices for containers with a real MAC"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "ایجاد یا تأیید دستگاه برای کانتینرهای دارای MAC واقعی"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "When on, a container on a macvlan/ipvlan network (its own LAN-visible MAC) can create or confirm its own device entry, parented to its Docker host. Containers without their own MAC (bridge/overlay/etc.) never create a device either way."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "در صورت فعال بودن، کانتینری در شبکه macvlan/ipvlan (با MAC مستقل قابل مشاهده در LAN) می‌تواند رکورد دستگاه خود را ایجاد یا تأیید کند و به میزبان Docker به‌عنوان گره والد متصل شود. کانتینرهای بدون MAC مستقل (bridge، overlay و غیره) در هیچ حالتی دستگاه ایجاد نمی‌کنند."
         }
       ]
     },
@@ -786,12 +934,20 @@
         {
           "language_code": "en_us",
           "string": "Watched"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "تحت نظارت"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "Send a notification if selected values change. Use <code>CTRL + Click</code> to select/deselect. <ul><li><code>watchedValue1</code> is the container image</li><li><code>watchedValue2</code> is the Compose project/service</li><li><code>watchedValue3</code> is the network driver</li><li><code>watchedValue4</code> is the container's own MAC, when it has one</li></ul>"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "در صورت تغییر مقادیر انتخاب‌شده اعلان ارسال کنید. برای انتخاب یا لغو انتخاب از <code>CTRL + Click</code> استفاده کنید. <ul><li><code>watchedValue1</code> ایمیج کانتینر است</li><li><code>watchedValue2</code> پروژه یا سرویس Compose است</li><li><code>watchedValue3</code> درایور شبکه است</li><li><code>watchedValue4</code> MAC مستقل کانتینر است، در صورت وجود</li></ul>"
         }
       ]
     },
@@ -827,12 +983,20 @@
         {
           "language_code": "en_us",
           "string": "Report on"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "گزارش در وضعیت‌های"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "Send a notification only on these statuses. <code>new</code> means a new unique (unique combination of PrimaryId and SecondaryId) object was discovered. <code>watched-changed</code> means that selected <code>watchedValueN</code> columns changed."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "فقط در این وضعیت‌ها اعلان ارسال کنید. <code>new</code> یعنی شیء یکتای جدیدی (ترکیب یکتای PrimaryId و SecondaryId) شناسایی شده است. <code>watched-changed</code> یعنی ستون‌های انتخاب‌شده <code>watchedValueN</code> تغییر کرده‌اند."
         }
       ]
     }
