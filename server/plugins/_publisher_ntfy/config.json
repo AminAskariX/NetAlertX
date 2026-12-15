@@ -16,6 +16,10 @@
       "string": "NTFY publisher"
     },
     {
+      "language_code": "fa_fa",
+      "string": "درگاه ارسال NTFY"
+    },
+    {
       "language_code": "es_es",
       "string": "Habilitar NTFY"
     }
@@ -24,12 +28,20 @@
     {
       "language_code": "en_us",
       "string": "<i class=\"fa-solid fa-terminal\"></i>"
+    },
+    {
+      "language_code": "fa_fa",
+      "string": "<i class=\"fa-solid fa-terminal\"></i>"
     }
   ],
   "description": [
     {
       "language_code": "en_us",
       "string": "A plugin to publish a notification via the NTFY gateway."
+    },
+    {
+      "language_code": "fa_fa",
+      "string": "افزونه‌ای برای ارسال اعلان از طریق درگاه NTFY."
     }
   ],
   "params": [],
@@ -48,6 +60,10 @@
         {
           "language_code": "en_us",
           "string": "Index"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "شاخص"
         }
       ]
     },
@@ -65,6 +81,10 @@
         {
           "language_code": "en_us",
           "string": "N/A"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "ناموجود"
         },
         {
           "language_code": "es_es",
@@ -86,6 +106,10 @@
         {
           "language_code": "en_us",
           "string": "N/A"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "ناموجود"
         }
       ]
     },
@@ -103,6 +127,10 @@
         {
           "language_code": "en_us",
           "string": "Sent when"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "زمان ارسال"
         }
       ]
     },
@@ -125,6 +153,10 @@
         {
           "language_code": "en_us",
           "string": "Notification GUID"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "شناسه GUID اعلان"
         }
       ]
     },
@@ -142,6 +174,10 @@
         {
           "language_code": "en_us",
           "string": "Response"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "پاسخ"
         }
       ],
       "allow_raw_text": true
@@ -160,6 +196,10 @@
         {
           "language_code": "en_us",
           "string": "Response code"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "کد پاسخ"
         }
       ]
     },
@@ -177,6 +217,10 @@
         {
           "language_code": "en_us",
           "string": "Device"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "دستگاه"
         }
       ]
     },
@@ -194,6 +238,10 @@
         {
           "language_code": "en_us",
           "string": "Comments"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "یادداشت‌ها"
         },
         {
           "language_code": "es_es",
@@ -234,6 +282,10 @@
           "string": "Status"
         },
         {
+          "language_code": "fa_fa",
+          "string": "وضعیت"
+        },
+        {
           "language_code": "es_es",
           "string": "Estado"
         }
@@ -253,6 +305,10 @@
         {
           "language_code": "en_us",
           "string": "Extra"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "اطلاعات اضافی"
         },
         {
           "language_code": "es_es",
@@ -292,6 +348,10 @@
           "string": "When to run"
         },
         {
+          "language_code": "fa_fa",
+          "string": "زمان اجرا"
+        },
+        {
           "language_code": "es_es",
           "string": "Cuando ejecuta"
         }
@@ -300,6 +360,10 @@
         {
           "language_code": "en_us",
           "string": "Enable sending notifications via <a target=\"_blank\" href=\"https://ntfy.sh/\">NTFY</a>."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "ارسال اعلان از طریق <a target=\"_blank\" href=\"https://ntfy.sh/\">NTFY</a> را فعال کنید."
         },
         {
           "language_code": "es_es",
@@ -335,6 +399,10 @@
           "string": "Command"
         },
         {
+          "language_code": "fa_fa",
+          "string": "فرمان"
+        },
+        {
           "language_code": "es_es",
           "string": "Comando"
         }
@@ -343,6 +411,10 @@
         {
           "language_code": "en_us",
           "string": "Command to run"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "فرمان قابل اجرا"
         },
         {
           "language_code": "es_es",
@@ -378,6 +450,10 @@
           "string": "Run timeout"
         },
         {
+          "language_code": "fa_fa",
+          "string": "مهلت اجرا"
+        },
+        {
           "language_code": "es_es",
           "string": "Tiempo de espera de ejecución"
         },
@@ -390,6 +466,10 @@
         {
           "language_code": "en_us",
           "string": "Maximum time in seconds to wait for the script to finish. If this time is exceeded the script is aborted."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "حداکثر زمان انتظار برای پایان اسکریپت بر حسب ثانیه. در صورت عبور از این زمان، اجرای اسکریپت متوقف می‌شود."
         },
         {
           "language_code": "es_es",
@@ -421,6 +501,10 @@
           "string": "NTFY host URL"
         },
         {
+          "language_code": "fa_fa",
+          "string": "نشانی میزبان NTFY"
+        },
+        {
           "language_code": "es_es",
           "string": "URL del host NTFY"
         }
@@ -429,6 +513,10 @@
         {
           "language_code": "en_us",
           "string": "NTFY host URL starting with <code>http://</code> or <code>https://</code>. You can use the hosted instance on <a target=\"_blank\" href=\"https://ntfy.sh/\">https://ntfy.sh</a> by simply entering <code>https://ntfy.sh</code>."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "نشانی میزبان NTFY که با <code>http://</code> یا <code>https://</code> آغاز می‌شود. برای استفاده از سرویس میزبانی‌شده در <a target=\"_blank\" href=\"https://ntfy.sh/\">https://ntfy.sh</a> کافی است <code>https://ntfy.sh</code> را وارد کنید."
         },
         {
           "language_code": "es_es",
@@ -460,6 +548,10 @@
           "string": "NTFY topic"
         },
         {
+          "language_code": "fa_fa",
+          "string": "موضوع NTFY"
+        },
+        {
           "language_code": "es_es",
           "string": "Tema de NTFY"
         }
@@ -468,6 +560,10 @@
         {
           "language_code": "en_us",
           "string": "Your secret topic."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "موضوع محرمانه شما."
         },
         {
           "language_code": "es_es",
@@ -497,12 +593,20 @@
         {
           "language_code": "en_us",
           "string": "NTFY token"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "توکن NTFY"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "Enter a token if authentication is enabled for hosting an instance. If a token is provided, the username and password will be ignored."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "اگر احراز هویت برای نمونه میزبانی‌شده فعال است، توکن را وارد کنید. در صورت تعیین توکن، نام کاربری و گذرواژه نادیده گرفته می‌شوند."
         }
       ]
     },
@@ -530,6 +634,10 @@
           "string": "NTFY user"
         },
         {
+          "language_code": "fa_fa",
+          "string": "کاربر NTFY"
+        },
+        {
           "language_code": "es_es",
           "string": "Usuario de NTFY"
         }
@@ -538,6 +646,10 @@
         {
           "language_code": "en_us",
           "string": "Enter user if you need (host) an instance with enabled authetication."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "اگر از نمونه‌ای با احراز هویت فعال استفاده می‌کنید، نام کاربری را وارد کنید."
         },
         {
           "language_code": "es_es",
@@ -573,6 +685,10 @@
           "string": "NTFY password"
         },
         {
+          "language_code": "fa_fa",
+          "string": "گذرواژه NTFY"
+        },
+        {
           "language_code": "es_es",
           "string": "Contraseña de NTFY"
         }
@@ -581,6 +697,10 @@
         {
           "language_code": "en_us",
           "string": "Enter password if you need (host) an instance with enabled authetication."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "اگر از نمونه‌ای با احراز هویت فعال استفاده می‌کنید، گذرواژه را وارد کنید."
         },
         {
           "language_code": "es_es",
@@ -616,12 +736,20 @@
         {
           "language_code": "en_us",
           "string": "Message priority"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "اولویت پیام"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "All NTFY messages have a priority, which defines how urgently your phone notifies you. On Android, you can set custom notification sounds and vibration patterns on your phone to map to these priorities (see <a href=\"https://docs.ntfy.sh/subscribe/phone/\">Android config</a>)."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "همه پیام‌های NTFY دارای اولویت هستند که فوریت اعلان گوشی را تعیین می‌کند. در اندروید می‌توانید صداها و الگوهای لرزش سفارشی را برای این اولویت‌ها تنظیم کنید (به <a href=\"https://docs.ntfy.sh/subscribe/phone/\">تنظیمات اندروید</a> مراجعه کنید)."
         }
       ]
     },
@@ -651,12 +779,20 @@
         {
           "language_code": "en_us",
           "string": "Verify SSL"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "اعتبارسنجی SSL"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "Enable TLS support. Disable if you are using a self-signed certificate."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "پشتیبانی TLS را فعال کنید. در صورت استفاده از گواهی خودامضا، طبق توضیح افزونه می‌توانید آن را غیرفعال کنید."
         }
       ]
     },
@@ -686,12 +822,20 @@
         {
           "language_code": "en_us",
           "string": "URL query string"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "رشته پرس‌وجوی URL"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "Optional query string appended to the ntfy request URL (e.g. <code>p_token=tokenId.tokenValue</code>). Useful when ntfy is behind a reverse proxy or tunnel (Pangolin, Tailscale, ...) that authenticates via a query parameter. Note: values in the URL may be recorded in proxy/server access logs, so for secrets prefer the custom header below. Leave empty to disable."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "رشته پرس‌وجوی اختیاری که به نشانی درخواست ntfy افزوده می‌شود (مانند <code>p_token=tokenId.tokenValue</code>). زمانی مفید است که ntfy پشت پراکسی معکوس یا تونل (Pangolin، Tailscale و غیره) با احراز هویت مبتنی بر پارامتر پرس‌وجو قرار دارد. توجه: مقادیر URL ممکن است در گزارش دسترسی پراکسی یا سرور ثبت شوند؛ بنابراین برای اطلاعات محرمانه ترجیحاً از سرآیند سفارشی زیر استفاده کنید. برای غیرفعال کردن خالی بگذارید."
         }
       ]
     },
@@ -811,12 +955,20 @@
         {
           "language_code": "en_us",
           "string": "Custom headers"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "سرآیندهای سفارشی"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "Optional custom HTTP headers sent with the ntfy request, one entry per header in the format <code>Name: Value</code>, for example <code>P-Access-Token-Id: abc123</code>. Useful to authenticate through a reverse proxy or tunnel (Pangolin, Tailscale, ...) in front of ntfy, where more than one header may be required. Entries that are malformed, or whose name collides with a header the plugin already sets (such as <code>Authorization</code>), are skipped and logged. Leave empty to disable."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "سرآیندهای اختیاری HTTP که همراه درخواست ntfy ارسال می‌شوند؛ هر سرآیند در یک ورودی با قالب <code>Name: Value</code>، مانند <code>P-Access-Token-Id: abc123</code>. برای احراز هویت از طریق پراکسی معکوس یا تونل (Pangolin، Tailscale و غیره) در مقابل ntfy مفید است؛ ممکن است چند سرآیند لازم باشد. ورودی‌های نامعتبر یا دارای نام تکراری با سرآیند تنظیم‌شده توسط افزونه (مانند <code>Authorization</code>) نادیده گرفته و در گزارش ثبت می‌شوند. برای غیرفعال کردن خالی بگذارید."
         }
       ]
     }
