@@ -70,7 +70,7 @@ html[lang="fa"][dir="rtl"] .modal-header .close {
 }
 
 html[lang="fa"][dir="rtl"] .modal-footer {
-    text-align: start;
+    text-align: end;
 }
 
 html[lang="fa"][dir="rtl"] .login-box .has-feedback .form-control {
@@ -200,13 +200,13 @@ html[lang="fa"][dir="rtl"] .input-group-btn:last-child > .btn {
 }
 
 html[lang="fa"][dir="rtl"] .input-group-addon:first-child {
-    border-right: 1px solid;
-    border-left: 0;
+    border-right-width: 1px;
+    border-left-width: 0;
 }
 
 html[lang="fa"][dir="rtl"] .input-group-addon:last-child {
-    border-left: 1px solid;
-    border-right: 0;
+    border-left-width: 1px;
+    border-right-width: 0;
 }
 
 html[lang="fa"][dir="rtl"] .input-group .form-control:first-child {
