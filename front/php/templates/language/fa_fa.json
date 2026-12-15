@@ -1,5 +1,5 @@
 {
-    "API_CUSTOM_SQL_description": "می‌توانید یک پرس‌وجوی SQL سفارشی تعیین کنید که یک فایل JSON ایجاد کند و سپس آن را از طریق <a href=\"/php/server/query_json.php?file=table_custom_endpoint.json\" target=\"_blank\"><code>نقطه پایانی فایل table_custom_endpoint.json</code></a> در دسترس قرار دهد.",
+    "API_CUSTOM_SQL_description": "می‌توانید یک پرس‌وجوی SQL سفارشی تعیین کنید که یک فایل JSON ایجاد کند و سپس آن را از طریق <a href=\"/php/server/query_json.php?file=table_custom_endpoint.json\" target=\"_blank\">نقطه پایانی فایل <code>table_custom_endpoint.json</code></a> در دسترس قرار دهد.",
     "API_CUSTOM_SQL_name": "نقطه پایانی سفارشی",
     "API_TOKEN_description": "توکن API برای ارتباط امن. یک توکن تولید کنید یا مقداری وارد کنید. این توکن در سرآیند درخواست ارسال می‌شود و در افزونه <code>SYNC</code>، سرور GraphQL و سایر نقاط پایانی API کاربرد دارد. برای ایجاد یکپارچه‌سازی‌های سفارشی به <a href=\"https://docs.netalertx.com/API\" target=\"_blank\">مستندات API</a> مراجعه کنید.",
     "API_TOKEN_name": "توکن API",
