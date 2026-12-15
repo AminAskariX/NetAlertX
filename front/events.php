@@ -170,6 +170,7 @@ function initializeDatatable() {
       { targets: [0,5,6,7,8,10,11,12,13], visible: false },
       { targets: [7], orderData: [8] },
       { targets: [9], orderData: [10] },
+      { targets: [9, 13], className: 'nax-ltr-value' },
       // Use `render` (not `createdCell`) so encodeSpecialChars runs before
       // DataTables sets td.innerHTML, preventing devName XSS execution.
       // devName is null for a deleted device's still-shown historical event
@@ -186,7 +187,7 @@ function initializeDatatable() {
 
     language: {
       processing: '<table><td width="130px" align="middle"><?= lang("Events_Loading"); ?></td><td><i class="fa-solid fa-spinner fa-spin-pulse"></i></td></table>',
-      emptyTable: 'No data',
+      emptyTable: '<?= lang('Gen_No_Data'); ?>',
       lengthMenu: "<?= lang('Events_Tablelenght'); ?>",
       search:     "<?= lang('Events_Searchbox'); ?>: ",
       paginate:   { next: "<?= lang('Events_Table_nav_next'); ?>", previous: "<?= lang('Events_Table_nav_prev'); ?>" },
