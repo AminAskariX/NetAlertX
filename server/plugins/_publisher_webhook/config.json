@@ -16,6 +16,10 @@
       "string": "Webhook publisher"
     },
     {
+      "language_code": "fa_fa",
+      "string": "درگاه ارسال وب‌هوک"
+    },
+    {
       "language_code": "es_es",
       "string": "Habilitar Webhook"
     }
@@ -24,12 +28,20 @@
     {
       "language_code": "en_us",
       "string": "<i class=\"fa-solid fa-circle-nodes\"></i>"
+    },
+    {
+      "language_code": "fa_fa",
+      "string": "<i class=\"fa-solid fa-circle-nodes\"></i>"
     }
   ],
   "description": [
     {
       "language_code": "en_us",
       "string": "A plugin to publish a notification via Webhooks."
+    },
+    {
+      "language_code": "fa_fa",
+      "string": "افزونه‌ای برای ارسال اعلان از طریق وب‌هوک‌ها."
     }
   ],
   "params": [],
@@ -48,6 +60,10 @@
         {
           "language_code": "en_us",
           "string": "Index"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "شاخص"
         }
       ]
     },
@@ -65,6 +81,10 @@
         {
           "language_code": "en_us",
           "string": "N/A"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "ناموجود"
         },
         {
           "language_code": "es_es",
@@ -86,6 +106,10 @@
         {
           "language_code": "en_us",
           "string": "N/A"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "ناموجود"
         }
       ]
     },
@@ -103,6 +127,10 @@
         {
           "language_code": "en_us",
           "string": "Sent when"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "زمان ارسال"
         }
       ]
     },
@@ -125,6 +153,10 @@
         {
           "language_code": "en_us",
           "string": "Notification GUID"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "شناسه GUID اعلان"
         }
       ]
     },
@@ -142,6 +174,10 @@
         {
           "language_code": "en_us",
           "string": "Response (stdout)"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "پاسخ (stdout)"
         }
       ],
       "allow_raw_text": true
@@ -160,6 +196,10 @@
         {
           "language_code": "en_us",
           "string": "Response (stderr)"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "پاسخ (stderr)"
         }
       ],
       "allow_raw_text": true
@@ -178,6 +218,10 @@
         {
           "language_code": "en_us",
           "string": "Device"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "دستگاه"
         }
       ]
     },
@@ -195,6 +239,10 @@
         {
           "language_code": "en_us",
           "string": "Comments"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "یادداشت‌ها"
         },
         {
           "language_code": "es_es",
@@ -235,6 +283,10 @@
           "string": "Status"
         },
         {
+          "language_code": "fa_fa",
+          "string": "وضعیت"
+        },
+        {
           "language_code": "es_es",
           "string": "Estado"
         }
@@ -254,6 +306,10 @@
         {
           "language_code": "en_us",
           "string": "Extra"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "اطلاعات اضافی"
         },
         {
           "language_code": "es_es",
@@ -293,6 +349,10 @@
           "string": "When to run"
         },
         {
+          "language_code": "fa_fa",
+          "string": "زمان اجرا"
+        },
+        {
           "language_code": "es_es",
           "string": "Cuando ejecuta"
         }
@@ -301,6 +361,10 @@
         {
           "language_code": "en_us",
           "string": "Enable webhooks for notifications. Webhooks help you to connect to a lot of 3rd party tools, such as IFTTT, Zapier or <a href=\"https://n8n.io/\" target=\"_blank\">n8n</a> to name a few. Check out this simple <a href=\"https://docs.netalertx.com/WEBHOOK_N8N\" target=\"_blank\">n8n guide here</a> to get started. If enabled, configure related settings below."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "وب‌هوک‌ها را برای ارسال اعلان فعال کنید. وب‌هوک‌ها امکان اتصال به ابزارهای شخص ثالث مانند IFTTT، Zapier و <a href=\"https://n8n.io/\" target=\"_blank\">n8n</a> را فراهم می‌کنند. برای شروع، <a href=\"https://docs.netalertx.com/WEBHOOK_N8N\" target=\"_blank\">راهنمای ساده n8n</a> را مطالعه کنید. در صورت فعال بودن، تنظیمات مرتبط را در پایین پیکربندی کنید."
         },
         {
           "language_code": "es_es",
@@ -336,6 +400,10 @@
           "string": "Command"
         },
         {
+          "language_code": "fa_fa",
+          "string": "فرمان"
+        },
+        {
           "language_code": "es_es",
           "string": "Comando"
         }
@@ -344,6 +412,10 @@
         {
           "language_code": "en_us",
           "string": "Command to run"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "فرمان قابل اجرا"
         },
         {
           "language_code": "es_es",
@@ -379,6 +451,10 @@
           "string": "Run timeout"
         },
         {
+          "language_code": "fa_fa",
+          "string": "مهلت اجرا"
+        },
+        {
           "language_code": "es_es",
           "string": "Tiempo de espera de ejecución"
         },
@@ -391,6 +467,10 @@
         {
           "language_code": "en_us",
           "string": "Maximum time in seconds to wait for the script to finish. If this time is exceeded the script is aborted."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "حداکثر زمان انتظار برای پایان اسکریپت بر حسب ثانیه. در صورت عبور از این زمان، اجرای اسکریپت متوقف می‌شود."
         },
         {
           "language_code": "es_es",
@@ -422,6 +502,10 @@
           "string": "Target URL"
         },
         {
+          "language_code": "fa_fa",
+          "string": "نشانی مقصد"
+        },
+        {
           "language_code": "es_es",
           "string": "URL de destino"
         }
@@ -430,6 +514,10 @@
         {
           "language_code": "en_us",
           "string": "Target URL starting with <code>http://</code> or <code>https://</code>."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "نشانی مقصد که با <code>http://</code> یا <code>https://</code> آغاز می‌شود."
         },
         {
           "language_code": "es_es",
@@ -465,6 +553,10 @@
           "string": "Payload type"
         },
         {
+          "language_code": "fa_fa",
+          "string": "نوع محتوای ارسالی"
+        },
+        {
           "language_code": "es_es",
           "string": "Tipo de carga"
         }
@@ -473,6 +565,10 @@
         {
           "language_code": "en_us",
           "string": "The Webhook payload data format for the <code>body</code> > <code>attachments</code> > <code>text</code> attribute in the payload json. See an example of the payload <a target=\"_blank\" href=\"https://github.com/netalertx/NetAlertX/blob/main/front/report_templates/webhook_json_sample.json\">here</a>. (e.g.: for discord use <code>text</code>)"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "قالب داده وب‌هوک برای ویژگی <code>body</code> > <code>attachments</code> > <code>text</code> در محتوای JSON. نمونه محتوا را <a target=\"_blank\" href=\"https://github.com/netalertx/NetAlertX/blob/main/front/report_templates/webhook_json_sample.json\">اینجا</a> ببینید. (برای نمونه، در Discord از <code>text</code> استفاده کنید.)"
         },
         {
           "language_code": "es_es",
@@ -508,6 +604,10 @@
           "string": "Request method"
         },
         {
+          "language_code": "fa_fa",
+          "string": "روش درخواست"
+        },
+        {
           "language_code": "es_es",
           "string": "Método de solicitud"
         }
@@ -516,6 +616,10 @@
         {
           "language_code": "en_us",
           "string": "The HTTP request method to be used for the webhook call."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "روش درخواست HTTP برای فراخوانی وب‌هوک."
         },
         {
           "language_code": "es_es",
@@ -551,6 +655,10 @@
           "string": "Max payload size"
         },
         {
+          "language_code": "fa_fa",
+          "string": "حداکثر حجم محتوای پیام"
+        },
+        {
           "language_code": "es_es",
           "string": "Tamaño máximo de carga útil"
         }
@@ -559,6 +667,10 @@
         {
           "language_code": "en_us",
           "string": "The maximum size of the webhook payload as number of characters in the passed string. If above limit, it will be truncated and a <code>(text was truncated)</code> message is appended."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "حداکثر حجم محتوای وب‌هوک بر حسب تعداد نویسه‌های رشته ارسالی. در صورت عبور از حد مجاز، محتوا کوتاه شده و پیام <code>(text was truncated)</code> به انتهای آن افزوده می‌شود."
         },
         {
           "language_code": "es_es",
@@ -590,6 +702,10 @@
           "string": "HMAC Secret"
         },
         {
+          "language_code": "fa_fa",
+          "string": "کلید محرمانه HMAC"
+        },
+        {
           "language_code": "es_es",
           "string": ""
         }
@@ -598,6 +714,10 @@
         {
           "language_code": "en_us",
           "string": "When set, use this secret to generate the SHA256-HMAC hex digest value of the request body, which will be passed as the <code>X-Webhook-Signature</code> header to the request. You can find more information <a target=\"_blank\" href=\"https://docs.netalertx.com/WEBHOOK_SECRET\">here</a>."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "در صورت تعیین، این کلید محرمانه برای تولید مقدار هش شانزده‌شانزدهی SHA256-HMAC از بدنه درخواست استفاده می‌شود که در سرآیند <code>X-Webhook-Signature</code> همراه درخواست ارسال خواهد شد. اطلاعات بیشتر را <a target=\"_blank\" href=\"https://docs.netalertx.com/WEBHOOK_SECRET\">اینجا</a> بخوانید."
         }
       ]
     }
