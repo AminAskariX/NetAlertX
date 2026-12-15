@@ -27,6 +27,10 @@
       "string": "Internet check"
     },
     {
+      "language_code": "fa_fa",
+      "string": "بررسی اینترنت"
+    },
+    {
       "language_code": "en_us",
       "string": "Internet-Check"
     }
@@ -34,6 +38,10 @@
   "icon": [
     {
       "language_code": "en_us",
+      "string": "<i class=\"fa-solid fa-globe\"></i>"
+    },
+    {
+      "language_code": "fa_fa",
       "string": "<i class=\"fa-solid fa-globe\"></i>"
     },
     {
@@ -45,6 +53,10 @@
     {
       "language_code": "en_us",
       "string": "A plugin to check your internet connectivity and IP."
+    },
+    {
+      "language_code": "fa_fa",
+      "string": "افزونه‌ای برای بررسی اتصال اینترنت و نشانی IP."
     },
     {
       "language_code": "de_de",
@@ -97,6 +109,10 @@
           "string": "When to run"
         },
         {
+          "language_code": "fa_fa",
+          "string": "زمان اجرا"
+        },
+        {
           "language_code": "es_es",
           "string": "Cuándo ejecutar"
         },
@@ -109,6 +125,10 @@
         {
           "language_code": "en_us",
           "string": "When the plugin should run. An hourly or daily <code>SCHEDULE</code> is a good option."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "زمان اجرای افزونه؛ <code>SCHEDULE</code> ساعتی یا روزانه گزینه مناسبی است."
         },
         {
           "language_code": "de_de",
@@ -144,6 +164,10 @@
           "string": "Command"
         },
         {
+          "language_code": "fa_fa",
+          "string": "فرمان"
+        },
+        {
           "language_code": "es_es",
           "string": "Comando"
         },
@@ -156,6 +180,10 @@
         {
           "language_code": "en_us",
           "string": "Command to run. This can not be changed"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "فرمان قابل اجرا؛ قابل تغییر نیست."
         },
         {
           "language_code": "es_es",
@@ -191,6 +219,10 @@
           "string": "Internet IP discovery"
         },
         {
+          "language_code": "fa_fa",
+          "string": "شناسایی IP اینترنت"
+        },
+        {
           "language_code": "es_es",
           "string": "Descubrir de IP de Internet"
         },
@@ -203,6 +235,10 @@
         {
           "language_code": "en_us",
           "string": "Change the <a href=\"https://linux.die.net/man/1/dig\" target=\"_blank\">dig utility</a> arguments if you have issues resolving your Internet IP. Arguments are added at the end of the following command: <code>dig +short </code>. Tested with: <br/> <ul> <li><code>@ns1.google.com -t txt o-o.myaddr.l.google.com</code></li><li> <code>-4 myip.opendns.com @resolver1.opendns.com</code></li></ul>"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "اگر در یافتن IP اینترنت مشکل دارید، آرگومان‌های <a href=\"https://linux.die.net/man/1/dig\" target=\"_blank\">ابزار dig</a> را تغییر دهید. آرگومان‌ها در انتهای فرمان زیر افزوده می‌شوند: <code>dig +short </code>. موارد آزمایش‌شده: <br/> <ul> <li><code>@ns1.google.com -t txt o-o.myaddr.l.google.com</code></li><li> <code>-4 myip.opendns.com @resolver1.opendns.com</code></li></ul>"
         },
         {
           "language_code": "es_es",
@@ -257,6 +293,10 @@
           "string": "Schedule"
         },
         {
+          "language_code": "fa_fa",
+          "string": "زمان‌بندی"
+        },
+        {
           "language_code": "es_es",
           "string": "Schedule"
         },
@@ -269,6 +309,10 @@
         {
           "language_code": "en_us",
           "string": "Only enabled if you select <code>schedule</code> in the <a href=\"#INTRNT_RUN\"><code>INTRNT_RUN</code> setting</a>. Make sure you enter the schedule in the correct cron-like format (e.g. validate at <a href=\"https://crontab.guru/\" target=\"_blank\">crontab.guru</a>). For example entering <code>0 4 * * *</code> will run the scan after 4 am in the <a onclick=\"toggleAllSettings()\" href=\"#TIMEZONE\"><code>TIMEZONE</code> you set above</a>. Will be run NEXT time the time passes. It's recommended to use the same schedule interval for all plugins responsible for discovering new devices."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "تنها در صورت انتخاب <code>schedule</code> در <a href=\"#INTRNT_RUN\">تنظیم <code>INTRNT_RUN</code></a> فعال است. زمان‌بندی را در قالب صحیح مشابه cron وارد کنید (برای نمونه در <a href=\"https://crontab.guru/\" target=\"_blank\">crontab.guru</a> اعتبارسنجی کنید). برای نمونه <code>0 4 * * *</code> پویش را پس از ساعت ۴ صبح در <a onclick=\"toggleAllSettings()\" href=\"#TIMEZONE\">منطقه زمانی <code>TIMEZONE</code> تعیین‌شده در بالا</a> اجرا می‌کند. اجرا در نوبت بعدی زمان‌بندی انجام می‌شود. توصیه می‌شود برای همه افزونه‌های شناسایی دستگاه جدید از فاصله زمانی یکسان استفاده کنید."
         },
         {
           "language_code": "es_es",
@@ -308,6 +352,10 @@
           "string": "Run timeout"
         },
         {
+          "language_code": "fa_fa",
+          "string": "مهلت اجرا"
+        },
+        {
           "language_code": "es_es",
           "string": "Tiempo límite de ejecución"
         },
@@ -320,6 +368,10 @@
         {
           "language_code": "en_us",
           "string": "Maximum time in seconds to wait for the script to finish. If this time is exceeded the script is aborted."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "حداکثر زمان انتظار برای پایان اسکریپت بر حسب ثانیه. در صورت عبور از این زمان، اجرای اسکریپت متوقف می‌شود."
         },
         {
           "language_code": "es_es",
@@ -357,12 +409,20 @@
         {
           "language_code": "en_us",
           "string": "Retries"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "تلاش مجدد"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "Number of retries before Internet is marked as unreachable. Exponential backoff strategy is used between tries (1s - 1st retry, 2s - 2nd retry, etc)."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "تعداد تلاش‌های مجدد پیش از علامت‌گذاری اینترنت به‌عنوان غیرقابل دسترس. فاصله بین تلاش‌ها به‌صورت نمایی افزایش می‌یابد (تلاش اول ۱ ثانیه، تلاش دوم ۲ ثانیه و غیره)."
         }
       ]
     },
@@ -402,6 +462,10 @@
           "string": "Watched"
         },
         {
+          "language_code": "fa_fa",
+          "string": "تحت نظارت"
+        },
+        {
           "language_code": "es_es",
           "string": "Visto"
         },
@@ -414,6 +478,10 @@
         {
           "language_code": "en_us",
           "string": "Send a notification if selected values change. Use <code>CTRL + Click</code> to select/deselect. <ul> <li><code>watchedValue1</code> is Previous IP (not recommended)</li><li><code>watchedValue2</code> unused</li><li><code>watchedValue3</code> unused </li><li><code>watchedValue4</code> type </li></ul>"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "در صورت تغییر مقادیر انتخاب‌شده اعلان ارسال کنید. برای انتخاب یا لغو انتخاب از <code>CTRL + Click</code> استفاده کنید. <ul> <li><code>watchedValue1</code> نشانی IP قبلی است (توصیه نمی‌شود)</li><li><code>watchedValue2</code> کاربرد ندارد</li><li><code>watchedValue3</code> کاربرد ندارد </li><li><code>watchedValue4</code> نوع است </li></ul>"
         },
         {
           "language_code": "de_de",
@@ -458,6 +526,10 @@
           "string": "Report on"
         },
         {
+          "language_code": "fa_fa",
+          "string": "گزارش در وضعیت‌های"
+        },
+        {
           "language_code": "es_es",
           "string": "Informar sobre"
         },
@@ -470,6 +542,10 @@
         {
           "language_code": "en_us",
           "string": "Send a notification only on these statuses. <code>new</code> means a new unique (unique combination of PrimaryId and SecondaryId) object was discovered. <code>watched-changed</code> means that selected <code>watchedValueN</code> columns changed."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "فقط در این وضعیت‌ها اعلان ارسال کنید. <code>new</code> یعنی شیء یکتای جدیدی (ترکیب یکتای PrimaryId و SecondaryId) شناسایی شده است. <code>watched-changed</code> یعنی ستون‌های انتخاب‌شده <code>watchedValueN</code> تغییر کرده‌اند."
         },
         {
           "language_code": "es_es",
@@ -514,12 +590,20 @@
         {
           "language_code": "en_us",
           "string": "Set always columns"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "ستون‌های قابل بازنویسی همیشگی"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "These columns are treated as authoritative and will overwrite existing values, including those set by other plugins, unless the current value was explicitly set by the user (<code>Source = USER</code> or <code>Source = LOCKED</code>)."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "این ستون‌ها منبع معتبر محسوب می‌شوند و مقادیر موجود، از جمله مقادیر تعیین‌شده توسط سایر افزونه‌ها را بازنویسی می‌کنند؛ مگر آنکه مقدار فعلی صراحتاً توسط کاربر تعیین شده باشد (<code>Source = USER</code> یا <code>Source = LOCKED</code>)."
         }
       ]
     },
@@ -555,12 +639,20 @@
         {
           "language_code": "en_us",
           "string": "Set empty columns"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "ستون‌های خالی قابل تکمیل"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "These columns are only overwritten if they are empty (<code>NULL</code> / empty string) or if their Source is set to <code>NEWDEV</code>"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "این ستون‌ها فقط هنگامی بازنویسی می‌شوند که خالی باشند (<code>NULL</code> یا رشته خالی) یا منبع آن‌ها روی <code>NEWDEV</code> تنظیم شده باشد."
         }
       ]
     }
@@ -580,6 +672,10 @@
         {
           "language_code": "en_us",
           "string": "Index"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "شاخص"
         }
       ]
     },
@@ -598,6 +694,10 @@
         {
           "language_code": "en_us",
           "string": "MAC (name)"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "MAC (نام)"
         },
         {
           "language_code": "es_es",
@@ -626,6 +726,10 @@
           "string": "IP"
         },
         {
+          "language_code": "fa_fa",
+          "string": "IP"
+        },
+        {
           "language_code": "es_es",
           "string": "IP"
         },
@@ -651,6 +755,10 @@
           "string": "Extra"
         },
         {
+          "language_code": "fa_fa",
+          "string": "اطلاعات اضافی"
+        },
+        {
           "language_code": "de_de",
           "string": "Extra"
         }
@@ -670,6 +778,10 @@
         {
           "language_code": "en_us",
           "string": "Response"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "پاسخ"
         }
       ],
       "allow_raw_text": true
@@ -688,6 +800,10 @@
         {
           "language_code": "en_us",
           "string": "Retries needed"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "تلاش‌های مجدد موردنیاز"
         }
       ]
     },
@@ -706,6 +822,10 @@
         {
           "language_code": "en_us",
           "string": "Type"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "نوع"
         }
       ]
     },
@@ -727,6 +847,10 @@
         {
           "language_code": "en_us",
           "string": "Scan method"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "روش پویش"
         },
         {
           "language_code": "es_es",
@@ -754,6 +878,10 @@
           "string": "Created"
         },
         {
+          "language_code": "fa_fa",
+          "string": "ایجادشده"
+        },
+        {
           "language_code": "es_es",
           "string": "Creado"
         },
@@ -778,6 +906,10 @@
         {
           "language_code": "en_us",
           "string": "Changed"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "تغییریافته"
         },
         {
           "language_code": "es_es",
@@ -820,6 +952,10 @@
         {
           "language_code": "en_us",
           "string": "Status"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "وضعیت"
         },
         {
           "language_code": "es_es",
