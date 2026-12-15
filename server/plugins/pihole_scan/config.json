@@ -24,6 +24,10 @@
       "string": "PiHole (Device sync)"
     },
     {
+      "language_code": "fa_fa",
+      "string": "Pi-hole (همگام‌سازی دستگاه‌ها)"
+    },
+    {
       "language_code": "es_es",
       "string": "PiHole (Sincronización de dispositivos)"
     }
@@ -31,6 +35,10 @@
   "icon": [
     {
       "language_code": "en_us",
+      "string": "<i class=\"fa-solid fa-search\"></i>"
+    },
+    {
+      "language_code": "fa_fa",
       "string": "<i class=\"fa-solid fa-search\"></i>"
     },
     {
@@ -42,6 +50,10 @@
     {
       "language_code": "en_us",
       "string": "This plugin syncs devices from the PiHole database"
+    },
+    {
+      "language_code": "fa_fa",
+      "string": "این افزونه دستگاه‌ها را از پایگاه داده Pi-hole همگام می‌کند."
     },
     {
       "language_code": "es_es",
@@ -82,6 +94,10 @@
           "string": "When to run"
         },
         {
+          "language_code": "fa_fa",
+          "string": "زمان اجرا"
+        },
+        {
           "language_code": "es_es",
           "string": "Cuando ejecutar"
         }
@@ -90,6 +106,10 @@
         {
           "language_code": "en_us",
           "string": "Specify when your PiHole device import from the PiHole database will run. The typical setting would be <code>schedule</code> and then you specify a cron-like schedule in the <a href=\"#PIHOLE_RUN_SCHD\"><code>PIHOLE_RUN_SCHD</code>setting</a>. If enabled, you must map the pihole db into your container to the <code>:/etc/pihole/pihole-FTL.db</code> mount path as specified in the <code>DB_PATH</code> setting. ⚠ Use the same schedule if you have multiple <i class=\"fa-solid fa-magnifying-glass-plus\"></i> Device scanners enabled."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "زمان ورود دستگاه‌ها از پایگاه داده Pi-hole را تعیین کنید. معمولاً <code>schedule</code> انتخاب و زمان‌بندی مشابه cron در <a href=\"#PIHOLE_RUN_SCHD\">تنظیم <code>PIHOLE_RUN_SCHD</code></a> مشخص می‌شود. در صورت فعال بودن، پایگاه داده Pi-hole را به مسیر اتصال <code>:/etc/pihole/pihole-FTL.db</code> درون کانتینر مطابق تنظیم <code>DB_PATH</code> نگاشت کنید. ⚠ اگر چند <i class=\"fa-solid fa-magnifying-glass-plus\"></i> پویشگر دستگاه فعال هستند، از زمان‌بندی یکسان استفاده کنید."
         },
         {
           "language_code": "es_es",
@@ -114,6 +134,10 @@
           "string": "SQL to run"
         },
         {
+          "language_code": "fa_fa",
+          "string": "SQL قابل اجرا"
+        },
+        {
           "language_code": "es_es",
           "string": "Consulta SQL"
         }
@@ -122,6 +146,10 @@
         {
           "language_code": "en_us",
           "string": "This SQL query is used to populate the coresponding UI tables under the Plugins section. This particular one selects data from a mapped PiHole SQLite database and maps it to the corresponding Plugin columns."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "این پرس‌وجوی SQL برای پر کردن جدول‌های مربوط به بخش افزونه‌ها استفاده می‌شود. داده‌ها از پایگاه داده SQLite نگاشت‌شده Pi-hole انتخاب و به ستون‌های متناظر افزونه نگاشت می‌شوند."
         },
         {
           "language_code": "es_es",
@@ -146,6 +174,10 @@
           "string": "DB Path"
         },
         {
+          "language_code": "fa_fa",
+          "string": "مسیر پایگاه داده"
+        },
+        {
           "language_code": "es_es",
           "string": "Ruta de la base de datos"
         }
@@ -154,6 +186,10 @@
         {
           "language_code": "en_us",
           "string": "Required setting for the <code>sqlite-db-query</code> plugin type. Is used to mount an external SQLite database and execute the SQL query stored in the <code>CMD</code> setting."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "تنظیم الزامی برای نوع افزونه <code>sqlite-db-query</code>. برای اتصال پایگاه داده SQLite خارجی و اجرای پرس‌وجوی SQL ذخیره‌شده در تنظیم <code>CMD</code> استفاده می‌شود."
         },
         {
           "language_code": "es_es",
@@ -201,6 +237,10 @@
           "string": "Schedule"
         },
         {
+          "language_code": "fa_fa",
+          "string": "زمان‌بندی"
+        },
+        {
           "language_code": "es_es",
           "string": "Programar"
         }
@@ -209,6 +249,10 @@
         {
           "language_code": "en_us",
           "string": "Only enabled if you select <code>schedule</code> in the <a href=\"#PIHOLE_RUN\"><code>PIHOLE_RUN</code> setting</a>. Make sure you enter the schedule in the correct cron-like format (e.g. validate at <a href=\"https://crontab.guru/\" target=\"_blank\">crontab.guru</a>). For example entering <code>*/30 * * * *</code> will run the scan every 30 minutes. Will be run NEXT time the time passes. <br/> It's recommended to use the same schedule interval for all plugins responsible for discovering new devices."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "تنها در صورت انتخاب <code>schedule</code> در <a href=\"#PIHOLE_RUN\">تنظیم <code>PIHOLE_RUN</code></a> فعال است. زمان‌بندی را در قالب صحیح مشابه cron وارد کنید (برای نمونه در <a href=\"https://crontab.guru/\" target=\"_blank\">crontab.guru</a> اعتبارسنجی کنید). برای نمونه <code>*/30 * * * *</code> پویش را هر ۳۰ دقیقه اجرا می‌کند. اجرا در نوبت بعدی زمان‌بندی انجام می‌شود. <br/> توصیه می‌شود برای همه افزونه‌های شناسایی دستگاه جدید از فاصله زمانی یکسان استفاده کنید."
         },
         {
           "language_code": "es_es",
@@ -241,12 +285,20 @@
         {
           "language_code": "en_us",
           "string": "Set empty columns"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "ستون‌های خالی قابل تکمیل"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "These columns are only overwritten if they are empty (<code>NULL</code> / empty string) or if their Source is set to <code>NEWDEV</code>"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "این ستون‌ها فقط هنگامی بازنویسی می‌شوند که خالی باشند (<code>NULL</code> یا رشته خالی) یا منبع آن‌ها روی <code>NEWDEV</code> تنظیم شده باشد."
         }
       ]
     },
@@ -274,12 +326,20 @@
         {
           "language_code": "en_us",
           "string": "Set always columns"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "ستون‌های قابل بازنویسی همیشگی"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "These columns are treated as authoritative and will overwrite existing values, including those set by other plugins, unless the current value was explicitly set by the user (<code>Source = USER</code> or <code>Source = LOCKED</code>)."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "این ستون‌ها منبع معتبر محسوب می‌شوند و مقادیر موجود، از جمله مقادیر تعیین‌شده توسط سایر افزونه‌ها را بازنویسی می‌کنند؛ مگر آنکه مقدار فعلی صراحتاً توسط کاربر تعیین شده باشد (<code>Source = USER</code> یا <code>Source = LOCKED</code>)."
         }
       ]
     },
@@ -309,6 +369,10 @@
           "string": "Watched"
         },
         {
+          "language_code": "fa_fa",
+          "string": "تحت نظارت"
+        },
+        {
           "language_code": "es_es",
           "string": "Visto"
         }
@@ -317,6 +381,10 @@
         {
           "language_code": "en_us",
           "string": "Send a notification if selected values change. Use <code>CTRL + Click</code> to select/deselect. <ul> <li><code>watchedValue1</code> is IP</li><li><code>watchedValue2</code> is Last Query</li><li><code>watchedValue3</code> is Name </li><li><code>watchedValue4</code> is N/A </li></ul>"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "در صورت تغییر مقادیر انتخاب‌شده اعلان ارسال کنید. برای انتخاب یا لغو انتخاب از <code>CTRL + Click</code> استفاده کنید. <ul> <li><code>watchedValue1</code> IP است</li><li><code>watchedValue2</code> آخرین پرس‌وجو است</li><li><code>watchedValue3</code> نام است</li><li><code>watchedValue4</code> ناموجود است</li></ul>"
         },
         {
           "language_code": "es_es",
@@ -350,6 +418,10 @@
           "string": "Report on"
         },
         {
+          "language_code": "fa_fa",
+          "string": "گزارش در وضعیت‌های"
+        },
+        {
           "language_code": "es_es",
           "string": "Informar sobre"
         }
@@ -358,6 +430,10 @@
         {
           "language_code": "en_us",
           "string": "When should notification be sent out."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "زمان ارسال اعلان را تعیین کنید."
         },
         {
           "language_code": "es_es",
@@ -380,6 +456,10 @@
         {
           "language_code": "en_us",
           "string": "Index"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "شاخص"
         }
       ]
     },
@@ -395,6 +475,10 @@
       "name": [
         {
           "language_code": "en_us",
+          "string": "MAC"
+        },
+        {
+          "language_code": "fa_fa",
           "string": "MAC"
         },
         {
@@ -415,6 +499,10 @@
         {
           "language_code": "en_us",
           "string": "N/A"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "ناموجود"
         }
       ]
     },
@@ -431,6 +519,10 @@
         {
           "language_code": "en_us",
           "string": "Link to device"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "پیوند دستگاه"
         },
         {
           "language_code": "es_es",
@@ -451,6 +543,10 @@
         {
           "language_code": "en_us",
           "string": "Last Query"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "آخرین پرس‌وجو"
         }
       ]
     },
@@ -467,6 +563,10 @@
         {
           "language_code": "en_us",
           "string": "Name"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "نام"
         }
       ]
     },
@@ -483,6 +583,10 @@
         {
           "language_code": "en_us",
           "string": "Vendor"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "سازنده"
         }
       ]
     },
@@ -504,6 +608,10 @@
           "string": "Scan method"
         },
         {
+          "language_code": "fa_fa",
+          "string": "روش پویش"
+        },
+        {
           "language_code": "es_es",
           "string": "Método de escaneo"
         }
@@ -523,6 +631,10 @@
           "string": "Created"
         },
         {
+          "language_code": "fa_fa",
+          "string": "ایجادشده"
+        },
+        {
           "language_code": "es_es",
           "string": "Creado"
         }
@@ -540,6 +652,10 @@
         {
           "language_code": "en_us",
           "string": "Changed"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "تغییریافته"
         },
         {
           "language_code": "es_es",
