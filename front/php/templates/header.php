@@ -16,7 +16,7 @@
 ?>
 
 <!DOCTYPE html>
-<html>
+<html<?php if ($pia_lang_selected === "fa_fa") { echo ' lang="fa" dir="rtl"'; } ?>>
 
 <!-- ----------------------------------------------------------------------- -->
 <head>
@@ -79,6 +79,9 @@
 
   <!-- NetAlertX CSS -->
   <link rel="stylesheet" href="css/app.css">
+  <?php if ($pia_lang_selected === "fa_fa"): ?>
+  <link rel="stylesheet" href="css/persian-rtl.css">
+  <?php endif; ?>
 
 
   <!-- Google Font -->
