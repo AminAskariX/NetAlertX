@@ -70,7 +70,7 @@ html[lang="fa"][dir="rtl"] .modal-header .close {
 }
 
 html[lang="fa"][dir="rtl"] .modal-footer {
-    text-align: end;
+    text-align: start;
 }
 
 html[lang="fa"][dir="rtl"] .login-box .has-feedback .form-control {
@@ -150,4 +150,103 @@ html[lang="fa"][dir="rtl"] :is(pre, code, kbd, samp, .logs, .log-area textarea,
     html[lang="fa"][dir="rtl"] .sidebar-open .main-footer {
         transform: translateX(-150px);
     }
+}
+
+/* Mirror Bootstrap controls without globally flipping technical widgets. */
+html[lang="fa"][dir="rtl"] .main-header .navbar-custom-menu .navbar-nav > li {
+    float: right;
+}
+
+html[lang="fa"][dir="rtl"] :is(#back-button, #next-button) {
+    transform: scaleX(-1);
+}
+
+html[lang="fa"][dir="rtl"] .main-header .navbar-custom-menu > .navbar-nav > li > .dropdown-menu {
+    right: auto;
+    left: 0;
+}
+
+html[lang="fa"][dir="rtl"] .modal-footer > .pull-left {
+    float: right !important;
+}
+
+html[lang="fa"][dir="rtl"] .modal-footer .btn + .btn {
+    margin-left: 0;
+    margin-right: 5px;
+}
+
+html[lang="fa"][dir="rtl"] .form-horizontal .control-label {
+    text-align: start;
+}
+
+html[lang="fa"][dir="rtl"] :is(.checkbox, .radio) label {
+    padding-left: 0;
+    padding-right: 20px;
+}
+
+html[lang="fa"][dir="rtl"] :is(.checkbox input[type="checkbox"], .radio input[type="radio"]) {
+    margin-left: 0;
+    margin-right: -20px;
+}
+
+html[lang="fa"][dir="rtl"] .input-group-addon:first-child,
+html[lang="fa"][dir="rtl"] .input-group-btn:first-child > .btn {
+    border-radius: 0 4px 4px 0;
+}
+
+html[lang="fa"][dir="rtl"] .input-group-addon:last-child,
+html[lang="fa"][dir="rtl"] .input-group-btn:last-child > .btn {
+    border-radius: 4px 0 0 4px;
+}
+
+html[lang="fa"][dir="rtl"] .input-group-addon:first-child {
+    border-right: 1px solid;
+    border-left: 0;
+}
+
+html[lang="fa"][dir="rtl"] .input-group-addon:last-child {
+    border-left: 1px solid;
+    border-right: 0;
+}
+
+html[lang="fa"][dir="rtl"] .input-group .form-control:first-child {
+    border-radius: 0 4px 4px 0;
+}
+
+html[lang="fa"][dir="rtl"] .input-group .form-control:last-child {
+    border-radius: 4px 0 0 4px;
+}
+
+html[lang="fa"][dir="rtl"] .table th {
+    text-align: start;
+}
+
+html[lang="fa"][dir="rtl"] div.dataTables_wrapper div.dataTables_filter {
+    text-align: end;
+}
+
+html[lang="fa"][dir="rtl"] div.dataTables_wrapper div.dataTables_filter input {
+    margin-left: 0;
+    margin-right: 0.5em;
+}
+
+html[lang="fa"][dir="rtl"] div.dataTables_wrapper div.dataTables_paginate {
+    text-align: end;
+}
+
+html[lang="fa"][dir="rtl"] .pagination > li:first-child > :is(a, span) {
+    border-radius: 0 4px 4px 0;
+}
+
+html[lang="fa"][dir="rtl"] .pagination > li:last-child > :is(a, span) {
+    border-radius: 4px 0 0 4px;
+}
+
+/* Network diagrams retain their original coordinate system and drag direction. */
+html[lang="fa"][dir="rtl"] #networkTree {
+    direction: ltr;
+}
+
+html[lang="fa"][dir="rtl"] #networkTree .netNodeText {
+    unicode-bidi: plaintext;
 }
