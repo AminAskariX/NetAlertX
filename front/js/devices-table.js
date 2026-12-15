@@ -363,6 +363,8 @@ function initializeDatatable (status) {
 
     'columnDefs'   : [
       {visible:   false,         targets: tableColumnHide },
+      // Preserve the reading order of network identifiers in RTL layouts.
+      {className: 'nax-ltr-value', targets: [mapIndx(COL.devLastIP), mapIndx(COL.devMac), mapIndx(COL.devParentMAC), mapIndx(COL.devFQDN), mapIndx(COL.devPrimaryIPv4), mapIndx(COL.devPrimaryIPv6)] },
       {className: 'text-center', targets: [mapIndx(COL.devFavorite), mapIndx(COL.devIsRandomMac), mapIndx(COL.devStatus), mapIndx(COL.devParentChildrenCount), mapIndx(COL.devParentPort)] },
       {className: 'iconColumn text-center',  targets: [mapIndx(COL.devIcon)]},
       {width:     '80px',        targets: [mapIndx(COL.devFirstConnection), mapIndx(COL.devLastConnection), mapIndx(COL.devParentChildrenCount), mapIndx(COL.devFQDN)] },
