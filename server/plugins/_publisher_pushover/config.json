@@ -16,6 +16,10 @@
       "string": "Pushover publisher"
     },
     {
+      "language_code": "fa_fa",
+      "string": "درگاه ارسال Pushover"
+    },
+    {
       "language_code": "es_es",
       "string": "Habilitar Pushover"
     }
@@ -24,12 +28,20 @@
     {
       "language_code": "en_us",
       "string": "<i class=\"fa-solid fa-bell\"></i>"
+    },
+    {
+      "language_code": "fa_fa",
+      "string": "<i class=\"fa-solid fa-bell\"></i>"
     }
   ],
   "description": [
     {
       "language_code": "en_us",
       "string": "A plugin to publish a notification via the pushover.net"
+    },
+    {
+      "language_code": "fa_fa",
+      "string": "افزونه‌ای برای ارسال اعلان از طریق pushover.net."
     }
   ],
   "params": [],
@@ -48,6 +60,10 @@
         {
           "language_code": "en_us",
           "string": "Index"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "شاخص"
         }
       ]
     },
@@ -65,6 +81,10 @@
         {
           "language_code": "en_us",
           "string": "N/A"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "ناموجود"
         },
         {
           "language_code": "es_es",
@@ -86,6 +106,10 @@
         {
           "language_code": "en_us",
           "string": "N/A"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "ناموجود"
         }
       ]
     },
@@ -103,6 +127,10 @@
         {
           "language_code": "en_us",
           "string": "Sent when"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "زمان ارسال"
         }
       ]
     },
@@ -125,6 +153,10 @@
         {
           "language_code": "en_us",
           "string": "Notification GUID"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "شناسه GUID اعلان"
         }
       ]
     },
@@ -142,6 +174,10 @@
         {
           "language_code": "en_us",
           "string": "Response"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "پاسخ"
         }
       ],
       "allow_raw_text": true
@@ -160,6 +196,10 @@
         {
           "language_code": "en_us",
           "string": "Response code"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "کد پاسخ"
         }
       ]
     },
@@ -177,6 +217,10 @@
         {
           "language_code": "en_us",
           "string": "Device"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "دستگاه"
         }
       ]
     },
@@ -194,6 +238,10 @@
         {
           "language_code": "en_us",
           "string": "Comments"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "یادداشت‌ها"
         },
         {
           "language_code": "es_es",
@@ -234,6 +282,10 @@
           "string": "Status"
         },
         {
+          "language_code": "fa_fa",
+          "string": "وضعیت"
+        },
+        {
           "language_code": "es_es",
           "string": "Estado"
         }
@@ -253,6 +305,10 @@
         {
           "language_code": "en_us",
           "string": "Extra"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "اطلاعات اضافی"
         },
         {
           "language_code": "es_es",
@@ -292,6 +348,10 @@
           "string": "When to run"
         },
         {
+          "language_code": "fa_fa",
+          "string": "زمان اجرا"
+        },
+        {
           "language_code": "es_es",
           "string": "Cuando ejecuta"
         }
@@ -300,6 +360,10 @@
         {
           "language_code": "en_us",
           "string": "Enable sending notifications via <a target=\"_blank\" href=\"https://www.pushover.net/\">Pushover</a>."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "ارسال اعلان از طریق <a target=\"_blank\" href=\"https://www.pushover.net/\">Pushover</a> را فعال کنید."
         },
         {
           "language_code": "es_es",
@@ -335,6 +399,10 @@
           "string": "Command"
         },
         {
+          "language_code": "fa_fa",
+          "string": "فرمان"
+        },
+        {
           "language_code": "es_es",
           "string": "Comando"
         }
@@ -343,6 +411,10 @@
         {
           "language_code": "en_us",
           "string": "Command to run"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "فرمان قابل اجرا"
         },
         {
           "language_code": "es_es",
@@ -378,6 +450,10 @@
           "string": "Run timeout"
         },
         {
+          "language_code": "fa_fa",
+          "string": "مهلت اجرا"
+        },
+        {
           "language_code": "es_es",
           "string": "Tiempo de espera de ejecución"
         },
@@ -390,6 +466,10 @@
         {
           "language_code": "en_us",
           "string": "Maximum time in seconds to wait for the script to finish. If this time is exceeded the script is aborted."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "حداکثر زمان انتظار برای پایان اسکریپت بر حسب ثانیه. در صورت عبور از این زمان، اجرای اسکریپت متوقف می‌شود."
         }
       ]
     },
@@ -415,12 +495,20 @@
         {
           "language_code": "en_us",
           "string": "Pushover USER key"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "کلید کاربر Pushover"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "Your secret Pushsafer USER key."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "کلید محرمانه کاربر Pushover."
         }
       ]
     },
@@ -446,12 +534,20 @@
         {
           "language_code": "en_us",
           "string": "Pushover APP Token"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "توکن برنامه Pushover"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "Your Pushover APP Token."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "توکن برنامه Pushover شما."
         }
       ]
     },
@@ -477,12 +573,20 @@
         {
           "language_code": "en_us",
           "string": "Pushover Device name"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "نام دستگاه Pushover"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "(Optional) When specifying a device name, notifications will be exclusively sent to the device."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "(اختیاری) در صورت تعیین نام دستگاه، اعلان‌ها فقط به همان دستگاه ارسال می‌شوند."
         }
       ]
     }
