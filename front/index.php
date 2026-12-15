@@ -273,7 +273,7 @@ if ($nax_Password === '8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923
 ?>
 
 <!DOCTYPE html>
-<html>
+<html<?php if ($pia_lang_selected === "fa_fa") { echo ' lang="fa" dir="rtl"'; } ?>>
 <head>
   <meta charset="utf-8">
   <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
@@ -300,6 +300,9 @@ if ($nax_Password === '8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923
   
   <!-- NetAlertX CSS -->
   <link rel="stylesheet" href="css/app.css">
+  <?php if ($pia_lang_selected === "fa_fa"): ?>
+  <link rel="stylesheet" href="css/persian-rtl.css">
+  <?php endif; ?>
 </head>
 <body class="hold-transition login-page col-sm-12 col-sx-12">
 <div class="login-box login-custom">
