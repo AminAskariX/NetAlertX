@@ -14,11 +14,19 @@
     {
       "language_code": "en_us",
       "string": "Telegram publisher"
+    },
+    {
+      "language_code": "fa_fa",
+      "string": "درگاه ارسال تلگرام"
     }
   ],
   "icon": [
     {
       "language_code": "en_us",
+      "string": "<i class=\"fa-solid fa-bullhorn\"></i>"
+    },
+    {
+      "language_code": "fa_fa",
       "string": "<i class=\"fa-solid fa-bullhorn\"></i>"
     }
   ],
@@ -26,6 +34,10 @@
     {
       "language_code": "en_us",
       "string": "A plugin to publish a notification via Telegram."
+    },
+    {
+      "language_code": "fa_fa",
+      "string": "افزونه‌ای برای ارسال اعلان از طریق تلگرام."
     }
   ],
   "params": [],
@@ -44,6 +56,10 @@
         {
           "language_code": "en_us",
           "string": "Index"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "شاخص"
         }
       ]
     },
@@ -61,6 +77,10 @@
         {
           "language_code": "en_us",
           "string": "N/A"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "ناموجود"
         },
         {
           "language_code": "es_es",
@@ -82,6 +102,10 @@
         {
           "language_code": "en_us",
           "string": "N/A"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "ناموجود"
         }
       ]
     },
@@ -99,6 +123,10 @@
         {
           "language_code": "en_us",
           "string": "N/A"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "ناموجود"
         },
         {
           "language_code": "es_es",
@@ -120,6 +148,10 @@
         {
           "language_code": "en_us",
           "string": "Sent when"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "زمان ارسال"
         }
       ]
     },
@@ -137,6 +169,10 @@
         {
           "language_code": "en_us",
           "string": "Changed"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "تغییریافته"
         },
         {
           "language_code": "es_es",
@@ -163,6 +199,10 @@
         {
           "language_code": "en_us",
           "string": "Notification GUID"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "شناسه GUID اعلان"
         }
       ]
     },
@@ -180,6 +220,10 @@
         {
           "language_code": "en_us",
           "string": "Result"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "نتیجه"
         }
       ],
       "allow_raw_text": true
@@ -198,6 +242,10 @@
         {
           "language_code": "en_us",
           "string": "N/A"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "ناموجود"
         },
         {
           "language_code": "es_es",
@@ -221,6 +269,10 @@
           "string": "N/A"
         },
         {
+          "language_code": "fa_fa",
+          "string": "ناموجود"
+        },
+        {
           "language_code": "es_es",
           "string": "N/A"
         }
@@ -240,6 +292,10 @@
         {
           "language_code": "en_us",
           "string": "Comments"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "یادداشت‌ها"
         },
         {
           "language_code": "es_es",
@@ -280,6 +336,10 @@
           "string": "Status"
         },
         {
+          "language_code": "fa_fa",
+          "string": "وضعیت"
+        },
+        {
           "language_code": "es_es",
           "string": "Estado"
         }
@@ -299,6 +359,10 @@
         {
           "language_code": "en_us",
           "string": "Extra"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "اطلاعات اضافی"
         },
         {
           "language_code": "es_es",
@@ -338,6 +402,10 @@
           "string": "When to run"
         },
         {
+          "language_code": "fa_fa",
+          "string": "زمان اجرا"
+        },
+        {
           "language_code": "es_es",
           "string": "Cuando ejecuta"
         }
@@ -346,6 +414,10 @@
         {
           "language_code": "en_us",
           "string": "Enable sending notifications via a Telegram messanger"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "ارسال اعلان از طریق پیام‌رسان تلگرام را فعال کنید."
         }
       ]
     },
@@ -377,6 +449,10 @@
           "string": "Command"
         },
         {
+          "language_code": "fa_fa",
+          "string": "فرمان"
+        },
+        {
           "language_code": "es_es",
           "string": "Comando"
         }
@@ -385,6 +461,10 @@
         {
           "language_code": "en_us",
           "string": "Command to run"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "فرمان قابل اجرا"
         },
         {
           "language_code": "es_es",
@@ -420,6 +500,10 @@
           "string": "Run timeout"
         },
         {
+          "language_code": "fa_fa",
+          "string": "مهلت اجرا"
+        },
+        {
           "language_code": "es_es",
           "string": "Tiempo de espera de ejecución"
         },
@@ -432,6 +516,10 @@
         {
           "language_code": "en_us",
           "string": "Maximum time in seconds to wait for the script to finish. If this time is exceeded the script is aborted."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "حداکثر زمان انتظار برای پایان اسکریپت بر حسب ثانیه. در صورت عبور از این زمان، اجرای اسکریپت متوقف می‌شود."
         },
         {
           "language_code": "es_es",
@@ -461,12 +549,20 @@
         {
           "language_code": "en_us",
           "string": "Telegram chat id"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "شناسه گفت‌وگوی تلگرام"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "Telegram chat id. If you want to send messages to user, paste user id (Example: <code>1234123412</code>)"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "شناسه گفت‌وگوی تلگرام. برای ارسال پیام به کاربر، شناسه کاربری را وارد کنید (نمونه: <code>1234123412</code>)."
         }
       ]
     },
@@ -492,12 +588,20 @@
         {
           "language_code": "en_us",
           "string": "Telegram bot token"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "توکن ربات تلگرام"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "Telegram bot token. You can get one from <a target=\"_blank\" href=\"https://t.me/BotFather\">BotFather</a>"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "توکن ربات تلگرام. می‌توانید آن را از <a target=\"_blank\" href=\"https://t.me/BotFather\">BotFather</a> دریافت کنید."
         }
       ]
     },
@@ -529,6 +633,10 @@
           "string": "Max payload size"
         },
         {
+          "language_code": "fa_fa",
+          "string": "حداکثر حجم محتوای پیام"
+        },
+        {
           "language_code": "es_es",
           "string": "Tamaño máximo de carga útil"
         }
@@ -537,6 +645,10 @@
         {
           "language_code": "en_us",
           "string": "The maximum size of the payload as number of characters in the passed string. If above limit, it will be truncated and a <code>(text was truncated)</code> message is appended."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "حداکثر حجم محتوا بر حسب تعداد نویسه‌های رشته ارسالی. اگر از حد مجاز بیشتر باشد، کوتاه شده و پیام <code>(text was truncated)</code> به انتهای آن افزوده می‌شود."
         }
       ]
     }
