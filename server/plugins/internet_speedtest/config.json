@@ -12,6 +12,10 @@
       "string": "Internet speedtest"
     },
     {
+      "language_code": "fa_fa",
+      "string": "آزمون سرعت اینترنت"
+    },
+    {
       "language_code": "de_de",
       "string": "Internetgeschwindigkeitstest"
     }
@@ -19,6 +23,10 @@
   "icon": [
     {
       "language_code": "en_us",
+      "string": "<i class=\"fa-solid fa-gauge-high\"></i>"
+    },
+    {
+      "language_code": "fa_fa",
       "string": "<i class=\"fa-solid fa-gauge-high\"></i>"
     },
     {
@@ -30,6 +38,10 @@
     {
       "language_code": "en_us",
       "string": "A plugin to perform a scheduled internet speedtest."
+    },
+    {
+      "language_code": "fa_fa",
+      "string": "افزونه‌ای برای اجرای زمان‌بندی‌شده آزمون سرعت اینترنت."
     },
     {
       "language_code": "de_de",
@@ -50,6 +62,10 @@
         {
           "language_code": "en_us",
           "string": "Index"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "شاخص"
         }
       ]
     },
@@ -65,6 +81,10 @@
         {
           "language_code": "en_us",
           "string": "N/A"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "ناموجود"
         },
         {
           "language_code": "es_es",
@@ -90,6 +110,10 @@
           "string": "N/A"
         },
         {
+          "language_code": "fa_fa",
+          "string": "ناموجود"
+        },
+        {
           "language_code": "de_de",
           "string": "N/A"
         }
@@ -107,6 +131,10 @@
         {
           "language_code": "en_us",
           "string": "N/A"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "ناموجود"
         },
         {
           "language_code": "es_es",
@@ -132,6 +160,10 @@
           "string": "Test run on"
         },
         {
+          "language_code": "fa_fa",
+          "string": "زمان اجرای آزمون"
+        },
+        {
           "language_code": "de_de",
           "string": "Test durchgeführt am"
         }
@@ -149,6 +181,10 @@
         {
           "language_code": "en_us",
           "string": "Changed"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "تغییریافته"
         },
         {
           "language_code": "es_es",
@@ -191,6 +227,10 @@
           "string": "Download"
         },
         {
+          "language_code": "fa_fa",
+          "string": "دانلود"
+        },
+        {
           "language_code": "de_de",
           "string": "Download"
         }
@@ -227,6 +267,10 @@
           "string": "Upload"
         },
         {
+          "language_code": "fa_fa",
+          "string": "آپلود"
+        },
+        {
           "language_code": "de_de",
           "string": "Upload"
         }
@@ -244,6 +288,10 @@
         {
           "language_code": "en_us",
           "string": "Full JSON"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "JSON کامل"
         },
         {
           "language_code": "es_es",
@@ -269,6 +317,10 @@
           "string": "N/A"
         },
         {
+          "language_code": "fa_fa",
+          "string": "ناموجود"
+        },
+        {
           "language_code": "es_es",
           "string": "N/A"
         },
@@ -290,6 +342,10 @@
         {
           "language_code": "en_us",
           "string": "Comments"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "یادداشت‌ها"
         },
         {
           "language_code": "es_es",
@@ -332,6 +388,10 @@
           "string": "Status"
         },
         {
+          "language_code": "fa_fa",
+          "string": "وضعیت"
+        },
+        {
           "language_code": "es_es",
           "string": "Estado"
         },
@@ -353,6 +413,10 @@
         {
           "language_code": "en_us",
           "string": "Extra"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "اطلاعات اضافی"
         },
         {
           "language_code": "es_es",
@@ -384,6 +448,10 @@
           "string": "When to run"
         },
         {
+          "language_code": "fa_fa",
+          "string": "زمان اجرا"
+        },
+        {
           "language_code": "es_es",
           "string": "Cuando ejecuta"
         },
@@ -396,6 +464,10 @@
         {
           "language_code": "en_us",
           "string": "Enable a regular internet speedtest. If you select <code>schedule</code> the scheduling settings from below are applied. If you select <code>once</code> the scan is run only once on start of the application (container) for the time specified in <a href=\"#INTRSPD_RUN_TIMEOUT\"><code>INTRSPD_RUN_TIMEOUT</code> setting</a>."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "آزمون دوره‌ای سرعت اینترنت را فعال کنید. با انتخاب <code>schedule</code> تنظیمات زمان‌بندی زیر اعمال می‌شوند. با انتخاب <code>once</code> پویش تنها یک بار هنگام راه‌اندازی برنامه (کانتینر) به مدت تعیین‌شده در <a href=\"#INTRSPD_RUN_TIMEOUT\">تنظیم <code>INTRSPD_RUN_TIMEOUT</code></a> اجرا می‌شود."
         },
         {
           "language_code": "de_de",
@@ -424,6 +496,10 @@
           "string": "Command"
         },
         {
+          "language_code": "fa_fa",
+          "string": "فرمان"
+        },
+        {
           "language_code": "es_es",
           "string": "Comando"
         },
@@ -436,6 +512,10 @@
         {
           "language_code": "en_us",
           "string": "Command to run"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "فرمان قابل اجرا"
         },
         {
           "language_code": "es_es",
@@ -487,6 +567,10 @@
           "string": "Schedule"
         },
         {
+          "language_code": "fa_fa",
+          "string": "زمان‌بندی"
+        },
+        {
           "language_code": "es_es",
           "string": "Schedule"
         },
@@ -499,6 +583,10 @@
         {
           "language_code": "en_us",
           "string": "Only enabled if you select <code>schedule</code> in the <a href=\"#INTRSPD_RUN\"><code>INTRSPD_RUN</code> setting</a>. Make sure you enter the schedule in the correct cron-like format (e.g. validate at <a href=\"https://crontab.guru/\" target=\"_blank\">crontab.guru</a>). For example entering <code>0 4 * * *</code> will run the scan after 4 am in the <a onclick=\"toggleAllSettings()\" href=\"#TIMEZONE\"><code>TIMEZONE</code> you set above</a>. Will be run NEXT time the time passes."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "تنها در صورت انتخاب <code>schedule</code> در <a href=\"#INTRSPD_RUN\">تنظیم <code>INTRSPD_RUN</code></a> فعال است. زمان‌بندی را در قالب صحیح مشابه cron وارد کنید (برای نمونه در <a href=\"https://crontab.guru/\" target=\"_blank\">crontab.guru</a> اعتبارسنجی کنید). برای نمونه <code>0 4 * * *</code> پویش را پس از ساعت ۴ صبح در <a onclick=\"toggleAllSettings()\" href=\"#TIMEZONE\">منطقه زمانی <code>TIMEZONE</code> تعیین‌شده در بالا</a> اجرا می‌کند. اجرا در نوبت بعدی زمان‌بندی انجام می‌شود."
         },
         {
           "language_code": "es_es",
@@ -531,6 +619,10 @@
           "string": "Run timeout"
         },
         {
+          "language_code": "fa_fa",
+          "string": "مهلت اجرا"
+        },
+        {
           "language_code": "es_es",
           "string": "Tiempo de espera de ejecución"
         },
@@ -543,6 +635,10 @@
         {
           "language_code": "en_us",
           "string": "Maximum time in seconds to wait for the script to finish. If this time is exceeded the script is aborted."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "حداکثر زمان انتظار برای پایان اسکریپت بر حسب ثانیه. در صورت عبور از این زمان، اجرای اسکریپت متوقف می‌شود."
         },
         {
           "language_code": "es_es",
@@ -580,6 +676,10 @@
           "string": "Watched"
         },
         {
+          "language_code": "fa_fa",
+          "string": "تحت نظارت"
+        },
+        {
           "language_code": "es_es",
           "string": "Visto"
         },
@@ -592,6 +692,10 @@
         {
           "language_code": "en_us",
           "string": "Send a notification if selected values change. Use <code>CTRL + Click</code> to select/deselect. <ul> <li><code>watchedValue1</code> is Download speed (not recommended)</li><li><code>watchedValue2</code> is Upload speed (not recommended)</li><li><code>watchedValue3</code> is JSON payload for webhooks (schema varies by engine)</li><li><code>watchedValue4</code> unused </li></ul>"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "در صورت تغییر مقادیر انتخاب‌شده اعلان ارسال کنید. برای انتخاب یا لغو انتخاب از <code>CTRL + Click</code> استفاده کنید. <ul> <li><code>watchedValue1</code> سرعت دانلود است (توصیه نمی‌شود)</li><li><code>watchedValue2</code> سرعت آپلود است (توصیه نمی‌شود)</li><li><code>watchedValue3</code> محتوای JSON برای وب‌هوک‌ها است (ساختار به موتور بستگی دارد)</li><li><code>watchedValue4</code> کاربرد ندارد </li></ul>"
         },
         {
           "language_code": "es_es",
@@ -629,6 +733,10 @@
           "string": "Report on"
         },
         {
+          "language_code": "fa_fa",
+          "string": "گزارش در وضعیت‌های"
+        },
+        {
           "language_code": "es_es",
           "string": "Informar sobre"
         },
@@ -641,6 +749,10 @@
         {
           "language_code": "en_us",
           "string": "Send a notification only on these statuses. <code>new</code> means a new unique (unique combination of PrimaryId and SecondaryId) object was discovered. <code>watched-changed</code> means that selected <code>watchedValueN</code> columns changed."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "فقط در این وضعیت‌ها اعلان ارسال کنید. <code>new</code> یعنی شیء یکتای جدیدی (ترکیب یکتای PrimaryId و SecondaryId) شناسایی شده است. <code>watched-changed</code> یعنی ستون‌های انتخاب‌شده <code>watchedValueN</code> تغییر کرده‌اند."
         },
         {
           "language_code": "es_es",
