@@ -23,6 +23,10 @@
       "string": "DHCP Leases (Device import)"
     },
     {
+      "language_code": "fa_fa",
+      "string": "اجاره‌های DHCP (ورود دستگاه‌ها)"
+    },
+    {
       "language_code": "es_es",
       "string": "DHCP Leases (Importación de dispositivos)"
     },
@@ -37,6 +41,10 @@
       "string": "<i class=\"fa-solid fa-hourglass-half\"></i>"
     },
     {
+      "language_code": "fa_fa",
+      "string": "<i class=\"fa-solid fa-hourglass-half\"></i>"
+    },
+    {
       "language_code": "de_de",
       "string": "<i class=\"fa-solid fa-hourglass-half\"></i>"
     }
@@ -45,6 +53,10 @@
     {
       "language_code": "en_us",
       "string": "This plugin is to import devices from dhcp.leases files."
+    },
+    {
+      "language_code": "fa_fa",
+      "string": "این افزونه دستگاه‌ها را از فایل‌های dhcp.leases وارد می‌کند."
     },
     {
       "language_code": "es_es",
@@ -75,6 +87,10 @@
         {
           "language_code": "en_us",
           "string": "Index"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "شاخص"
         }
       ]
     },
@@ -90,6 +106,10 @@
         {
           "language_code": "en_us",
           "string": "N/A"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "ناموجود"
         },
         {
           "language_code": "es_es",
@@ -116,6 +136,10 @@
           "string": "MAC address"
         },
         {
+          "language_code": "fa_fa",
+          "string": "نشانی MAC"
+        },
+        {
           "language_code": "es_es",
           "string": "Dirección MAC"
         },
@@ -137,6 +161,10 @@
       "name": [
         {
           "language_code": "en_us",
+          "string": "IP"
+        },
+        {
+          "language_code": "fa_fa",
           "string": "IP"
         },
         {
@@ -163,6 +191,10 @@
           "string": "Created"
         },
         {
+          "language_code": "fa_fa",
+          "string": "ایجادشده"
+        },
+        {
           "language_code": "es_es",
           "string": "Creado"
         },
@@ -187,6 +219,10 @@
           "string": "Changed"
         },
         {
+          "language_code": "fa_fa",
+          "string": "تغییریافته"
+        },
+        {
           "language_code": "es_es",
           "string": "Cambiado"
         },
@@ -208,6 +244,10 @@
         {
           "language_code": "en_us",
           "string": "Is active"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "فعال است"
         },
         {
           "language_code": "es_es",
@@ -234,6 +274,10 @@
           "string": "Hostname"
         },
         {
+          "language_code": "fa_fa",
+          "string": "نام میزبان"
+        },
+        {
           "language_code": "es_es",
           "string": "Nombre de host"
         },
@@ -255,6 +299,10 @@
         {
           "language_code": "en_us",
           "string": "Hardware"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "سخت‌افزار"
         },
         {
           "language_code": "es_es",
@@ -280,6 +328,10 @@
           "string": "State"
         },
         {
+          "language_code": "fa_fa",
+          "string": "وضعیت"
+        },
+        {
           "language_code": "es_es",
           "string": "Estado"
         },
@@ -303,6 +355,10 @@
           "string": "Comments"
         },
         {
+          "language_code": "fa_fa",
+          "string": "یادداشت‌ها"
+        },
+        {
           "language_code": "es_es",
           "string": "Comentarios"
         },
@@ -324,6 +380,10 @@
         {
           "language_code": "en_us",
           "string": "DHCP leases file"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "فایل اجاره‌های DHCP"
         },
         {
           "language_code": "es_es",
@@ -351,6 +411,10 @@
         {
           "language_code": "en_us",
           "string": "Scan method"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "روش پویش"
         },
         {
           "language_code": "es_es",
@@ -393,6 +457,10 @@
           "string": "Status"
         },
         {
+          "language_code": "fa_fa",
+          "string": "وضعیت"
+        },
+        {
           "language_code": "es_es",
           "string": "Estado"
         },
@@ -428,6 +496,10 @@
           "string": "When to run"
         },
         {
+          "language_code": "fa_fa",
+          "string": "زمان اجرا"
+        },
+        {
           "language_code": "es_es",
           "string": "Cuándo ejecutar"
         },
@@ -440,6 +512,10 @@
         {
           "language_code": "en_us",
           "string": "Enable import of devices from <code>dhcp.leases</code> files. If you select <code>schedule</code> the scheduling settings from below are applied. If you select <code>once</code> the scan is run only once on start of the application (container) or after you update your settings. ⚠ Use the same schedule if you have multiple <i class=\"fa-solid fa-magnifying-glass-plus\"></i> Device scanners enabled."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "ورود دستگاه‌ها از فایل‌های <code>dhcp.leases</code> را فعال کنید. در صورت انتخاب <code>schedule</code> تنظیمات زمان‌بندی زیر اعمال می‌شوند. در صورت انتخاب <code>once</code> پویش تنها یک بار هنگام راه‌اندازی برنامه (کانتینر) یا پس از به‌روزرسانی تنظیمات اجرا می‌شود. ⚠ اگر چند <i class=\"fa-solid fa-magnifying-glass-plus\"></i> پویشگر دستگاه فعال هستند، از زمان‌بندی یکسان استفاده کنید."
         },
         {
           "language_code": "es_es",
@@ -468,6 +544,10 @@
           "string": "Command"
         },
         {
+          "language_code": "fa_fa",
+          "string": "فرمان"
+        },
+        {
           "language_code": "es_es",
           "string": "Comando"
         },
@@ -480,6 +560,10 @@
         {
           "language_code": "en_us",
           "string": "Command to run"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "فرمان قابل اجرا"
         },
         {
           "language_code": "es_es",
@@ -560,6 +644,10 @@
           "string": "Files"
         },
         {
+          "language_code": "fa_fa",
+          "string": "فایل‌ها"
+        },
+        {
           "language_code": "es_es",
           "string": "Archivos"
         },
@@ -572,6 +660,10 @@
         {
           "language_code": "en_us",
           "string": "Add all dhcp.leases mapped paths to watch. Enter full path within the container, e.g. <code>/mnt/dhcp2.leases</code>. You must map these files accordingly in your <code>docker-compose.yml</code> file. Supports pihole, dnsmasq, and generic formats. <br><br> For dnsmasq or pihole the path in the container must contain <code>pihole</code> or <code>dnsmasq</code>; e.g.: <code>:/etc/pihole/dhcp.leases</code>). See the above docs for details."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "تمام مسیرهای نگاشت‌شده dhcp.leases را برای پایش اضافه کنید. مسیر کامل درون کانتینر را وارد کنید؛ مانند <code>/mnt/dhcp2.leases</code>. این فایل‌ها باید به‌درستی در فایل <code>docker-compose.yml</code> نگاشت شوند. قالب‌های Pi-hole، dnsmasq و عمومی پشتیبانی می‌شوند. <br><br> برای dnsmasq یا Pi-hole مسیر داخل کانتینر باید شامل <code>pihole</code> یا <code>dnsmasq</code> باشد؛ مانند <code>:/etc/pihole/dhcp.leases</code>). برای جزئیات به مستندات بالا مراجعه کنید."
         }
       ]
     },
@@ -615,6 +707,10 @@
           "string": "Schedule"
         },
         {
+          "language_code": "fa_fa",
+          "string": "زمان‌بندی"
+        },
+        {
           "language_code": "es_es",
           "string": "Schedule"
         },
@@ -627,6 +723,10 @@
         {
           "language_code": "en_us",
           "string": "Only enabled if you select <code>schedule</code> in the <a href=\"#DHCPLSS_RUN\"><code>DHCPLSS_RUN</code> setting</a>. Make sure you enter the schedule in the correct cron-like format (e.g. validate at <a href=\"https://crontab.guru/\" target=\"_blank\">crontab.guru</a>). For example entering <code>0 4 * * *</code> will run the scan after 4 am in the <a onclick=\"toggleAllSettings()\" href=\"#TIMEZONE\"><code>TIMEZONE</code> you set above</a>. Will be run NEXT time the time passes. <br/> It's recommended to use the same schedule interval for all plugins responsible for discovering new devices."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "تنها در صورت انتخاب <code>schedule</code> در <a href=\"#DHCPLSS_RUN\">تنظیم <code>DHCPLSS_RUN</code></a> فعال است. زمان‌بندی را در قالب صحیح مشابه cron وارد کنید (برای نمونه در <a href=\"https://crontab.guru/\" target=\"_blank\">crontab.guru</a> اعتبارسنجی کنید). برای نمونه <code>0 4 * * *</code> پویش را پس از ساعت ۴ صبح در <a onclick=\"toggleAllSettings()\" href=\"#TIMEZONE\">منطقه زمانی <code>TIMEZONE</code> تعیین‌شده در بالا</a> اجرا می‌کند. اجرا در نوبت بعدی زمان‌بندی انجام می‌شود. <br/> توصیه می‌شود برای همه افزونه‌های شناسایی دستگاه جدید از فاصله زمانی یکسان استفاده کنید."
         },
         {
           "language_code": "es_es",
@@ -659,6 +759,10 @@
           "string": "Run timeout"
         },
         {
+          "language_code": "fa_fa",
+          "string": "مهلت اجرا"
+        },
+        {
           "language_code": "es_es",
           "string": "Tiempo de espera de ejecución"
         },
@@ -671,6 +775,10 @@
         {
           "language_code": "en_us",
           "string": "Maximum time in seconds to wait for the script to finish. If this time is exceeded the script is aborted."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "حداکثر زمان انتظار برای پایان اسکریپت بر حسب ثانیه. در صورت عبور از این زمان، اجرای اسکریپت متوقف می‌شود."
         },
         {
           "language_code": "es_es",
@@ -704,12 +812,20 @@
         {
           "language_code": "en_us",
           "string": "Set always columns"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "ستون‌های قابل بازنویسی همیشگی"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "These columns are treated as authoritative and will overwrite existing values, including those set by other plugins, unless the current value was explicitly set by the user (<code>Source = USER</code> or <code>Source = LOCKED</code>)."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "این ستون‌ها منبع معتبر محسوب می‌شوند و مقادیر موجود، از جمله مقادیر تعیین‌شده توسط سایر افزونه‌ها را بازنویسی می‌کنند؛ مگر آنکه مقدار فعلی صراحتاً توسط کاربر تعیین شده باشد (<code>Source = USER</code> یا <code>Source = LOCKED</code>)."
         }
       ]
     },
@@ -737,12 +853,20 @@
         {
           "language_code": "en_us",
           "string": "Set empty columns"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "ستون‌های خالی قابل تکمیل"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "These columns are only overwritten if they are empty (<code>NULL</code> / empty string) or if their Source is set to <code>NEWDEV</code>"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "این ستون‌ها فقط هنگامی بازنویسی می‌شوند که خالی باشند (<code>NULL</code> یا رشته خالی) یا منبع آن‌ها روی <code>NEWDEV</code> تنظیم شده باشد."
         }
       ]
     },
@@ -772,6 +896,10 @@
           "string": "Watched"
         },
         {
+          "language_code": "fa_fa",
+          "string": "تحت نظارت"
+        },
+        {
           "language_code": "es_es",
           "string": "Visto"
         },
@@ -784,6 +912,10 @@
         {
           "language_code": "en_us",
           "string": "Send a notification if selected values change. Use <code>CTRL + Click</code> to select/deselect. <ul> <li><code>watchedValue1</code> is Active </li><li><code>watchedValue2</code> is Hostname </li><li><code>watchedValue3</code> is hardware </li><li><code>watchedValue4</code> is State </li></ul>"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "در صورت تغییر مقادیر انتخاب‌شده اعلان ارسال کنید. برای انتخاب یا لغو انتخاب از <code>CTRL + Click</code> استفاده کنید. <ul> <li><code>watchedValue1</code> فعال است</li><li><code>watchedValue2</code> نام میزبان است</li><li><code>watchedValue3</code> سخت‌افزار است</li><li><code>watchedValue4</code> وضعیت است</li></ul>"
         },
         {
           "language_code": "es_es",
@@ -821,6 +953,10 @@
           "string": "Report on"
         },
         {
+          "language_code": "fa_fa",
+          "string": "گزارش در وضعیت‌های"
+        },
+        {
           "language_code": "es_es",
           "string": "Informar sobre"
         },
@@ -833,6 +969,10 @@
         {
           "language_code": "en_us",
           "string": "Send a notification only on these statuses. <code>new</code> means a new unique (unique combination of PrimaryId and SecondaryId) object was discovered. <code>watched-changed</code> means that selected <code>watchedValueN</code> columns changed."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "فقط در این وضعیت‌ها اعلان ارسال کنید. <code>new</code> یعنی شیء یکتای جدیدی (ترکیب یکتای PrimaryId و SecondaryId) شناسایی شده است. <code>watched-changed</code> یعنی ستون‌های انتخاب‌شده <code>watchedValueN</code> تغییر کرده‌اند."
         },
         {
           "language_code": "es_es",
