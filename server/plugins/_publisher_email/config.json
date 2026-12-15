@@ -16,6 +16,10 @@
       "string": "Email publisher (SMTP)"
     },
     {
+      "language_code": "fa_fa",
+      "string": "درگاه ارسال ایمیل (SMTP)"
+    },
+    {
       "language_code": "es_es",
       "string": "Habilitar email (SMTP)"
     }
@@ -24,12 +28,20 @@
     {
       "language_code": "en_us",
       "string": "<i class=\"fa-solid fa-at\"></i>"
+    },
+    {
+      "language_code": "fa_fa",
+      "string": "<i class=\"fa-solid fa-at\"></i>"
     }
   ],
   "description": [
     {
       "language_code": "en_us",
       "string": "A plugin to publish a notification via Email (SMTP) gateway."
+    },
+    {
+      "language_code": "fa_fa",
+      "string": "افزونه‌ای برای ارسال اعلان از طریق درگاه ایمیل (SMTP)."
     }
   ],
   "params": [],
@@ -48,6 +60,10 @@
         {
           "language_code": "en_us",
           "string": "Index"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "شاخص"
         }
       ]
     },
@@ -65,6 +81,10 @@
         {
           "language_code": "en_us",
           "string": "N/A"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "ناموجود"
         },
         {
           "language_code": "es_es",
@@ -86,6 +106,10 @@
         {
           "language_code": "en_us",
           "string": "N/A"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "ناموجود"
         }
       ]
     },
@@ -103,6 +127,10 @@
         {
           "language_code": "en_us",
           "string": "N/A"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "ناموجود"
         },
         {
           "language_code": "es_es",
@@ -124,6 +152,10 @@
         {
           "language_code": "en_us",
           "string": "Sent when"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "زمان ارسال"
         }
       ]
     },
@@ -141,6 +173,10 @@
         {
           "language_code": "en_us",
           "string": "Changed"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "تغییریافته"
         },
         {
           "language_code": "es_es",
@@ -167,6 +203,10 @@
         {
           "language_code": "en_us",
           "string": "Notification GUID"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "شناسه GUID اعلان"
         }
       ]
     },
@@ -184,6 +224,10 @@
         {
           "language_code": "en_us",
           "string": "Result"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "نتیجه"
         }
       ],
       "allow_raw_text": true
@@ -202,6 +246,10 @@
         {
           "language_code": "en_us",
           "string": "N/A"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "ناموجود"
         },
         {
           "language_code": "es_es",
@@ -225,6 +273,10 @@
           "string": "N/A"
         },
         {
+          "language_code": "fa_fa",
+          "string": "ناموجود"
+        },
+        {
           "language_code": "es_es",
           "string": "N/A"
         }
@@ -244,6 +296,10 @@
         {
           "language_code": "en_us",
           "string": "Comments"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "یادداشت‌ها"
         },
         {
           "language_code": "es_es",
@@ -284,6 +340,10 @@
           "string": "Status"
         },
         {
+          "language_code": "fa_fa",
+          "string": "وضعیت"
+        },
+        {
           "language_code": "es_es",
           "string": "Estado"
         }
@@ -303,6 +363,10 @@
         {
           "language_code": "en_us",
           "string": "Extra"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "اطلاعات اضافی"
         },
         {
           "language_code": "es_es",
@@ -342,6 +406,10 @@
           "string": "When to run"
         },
         {
+          "language_code": "fa_fa",
+          "string": "زمان اجرا"
+        },
+        {
           "language_code": "es_es",
           "string": "Cuando ejecuta"
         }
@@ -350,6 +418,10 @@
         {
           "language_code": "en_us",
           "string": "Enable sending notifications via the Email (SMTP) gateway."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "ارسال اعلان‌ها از طریق درگاه ایمیل (SMTP) را فعال کنید."
         },
         {
           "language_code": "es_es",
@@ -385,6 +457,10 @@
           "string": "Command"
         },
         {
+          "language_code": "fa_fa",
+          "string": "فرمان"
+        },
+        {
           "language_code": "es_es",
           "string": "Comando"
         }
@@ -393,6 +469,10 @@
         {
           "language_code": "en_us",
           "string": "Command to run"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "فرمان قابل اجرا"
         },
         {
           "language_code": "es_es",
@@ -428,6 +508,10 @@
           "string": "Run timeout"
         },
         {
+          "language_code": "fa_fa",
+          "string": "مهلت اجرا"
+        },
+        {
           "language_code": "es_es",
           "string": "Tiempo de espera de ejecución"
         },
@@ -440,6 +524,10 @@
         {
           "language_code": "en_us",
           "string": "Maximum time in seconds to wait for the script to finish. If this time is exceeded the script is aborted."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "حداکثر زمان انتظار برای پایان اسکریپت بر حسب ثانیه. در صورت عبور از این زمان، اجرای اسکریپت متوقف می‌شود."
         },
         {
           "language_code": "es_es",
@@ -471,6 +559,10 @@
           "string": "SMTP server URL"
         },
         {
+          "language_code": "fa_fa",
+          "string": "نشانی سرور SMTP"
+        },
+        {
           "language_code": "es_es",
           "string": "URL del servidor SMTP"
         }
@@ -479,6 +571,10 @@
         {
           "language_code": "en_us",
           "string": "The SMTP server host URL. For example <code>smtp-relay.sendinblue.com</code>. To use Gmail as an SMTP server <a target=\"_blank\" href=\"https://docs.netalertx.com/SMTP\">follow this guide</a>"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "نشانی میزبان سرور SMTP؛ مانند <code>smtp-relay.sendinblue.com</code>. برای استفاده از Gmail به‌عنوان سرور SMTP، <a target=\"_blank\" href=\"https://docs.netalertx.com/SMTP\">این راهنما را دنبال کنید</a>."
         },
         {
           "language_code": "es_es",
@@ -514,6 +610,10 @@
           "string": "SMTP server PORT"
         },
         {
+          "language_code": "fa_fa",
+          "string": "پورت سرور SMTP"
+        },
+        {
           "language_code": "es_es",
           "string": "Puerto del servidor SMTP"
         }
@@ -522,6 +622,10 @@
         {
           "language_code": "en_us",
           "string": "Port number used for the SMTP connection. Set to <code>0</code> if you do not want to use a port when connecting to the SMTP server."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "شماره پورت اتصال SMTP. اگر نمی‌خواهید هنگام اتصال به سرور SMTP پورت تعیین کنید، مقدار <code>0</code> را وارد کنید."
         },
         {
           "language_code": "es_es",
@@ -557,6 +661,10 @@
           "string": "Skip authentication"
         },
         {
+          "language_code": "fa_fa",
+          "string": "صرف‌نظر از احراز هویت"
+        },
+        {
           "language_code": "es_es",
           "string": "Omitir autenticación"
         }
@@ -565,6 +673,10 @@
         {
           "language_code": "en_us",
           "string": "Do not use authentication when connecting to the SMTP server."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "هنگام اتصال به سرور SMTP از احراز هویت استفاده نشود."
         },
         {
           "language_code": "es_es",
@@ -596,6 +708,10 @@
           "string": "SMTP user"
         },
         {
+          "language_code": "fa_fa",
+          "string": "کاربر SMTP"
+        },
+        {
           "language_code": "es_es",
           "string": "Nombre de usuario SMTP"
         }
@@ -604,6 +720,10 @@
         {
           "language_code": "en_us",
           "string": "The user name used to login into the SMTP server (sometimes a full email address)."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "نام کاربری ورود به سرور SMTP (گاهی نشانی کامل ایمیل)."
         },
         {
           "language_code": "es_es",
@@ -641,6 +761,10 @@
           "string": "SMTP password"
         },
         {
+          "language_code": "fa_fa",
+          "string": "گذرواژه SMTP"
+        },
+        {
           "language_code": "es_es",
           "string": "Contraseña de SMTP"
         }
@@ -649,6 +773,10 @@
         {
           "language_code": "en_us",
           "string": "The SMTP server password."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "گذرواژه سرور SMTP."
         },
         {
           "language_code": "es_es",
@@ -684,6 +812,10 @@
           "string": "Do not use TLS"
         },
         {
+          "language_code": "fa_fa",
+          "string": "عدم استفاده از TLS"
+        },
+        {
           "language_code": "es_es",
           "string": "No usar TLS"
         }
@@ -692,6 +824,10 @@
         {
           "language_code": "en_us",
           "string": "Disable TLS when connecting to your SMTP server."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "TLS را هنگام اتصال به سرور SMTP غیرفعال کنید."
         },
         {
           "language_code": "es_es",
@@ -727,6 +863,10 @@
           "string": "Force SSL"
         },
         {
+          "language_code": "fa_fa",
+          "string": "الزام SSL"
+        },
+        {
           "language_code": "es_es",
           "string": "Forzar SSL"
         }
@@ -735,6 +875,10 @@
         {
           "language_code": "en_us",
           "string": "Force SSL when connecting to your SMTP server."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "هنگام اتصال به سرور SMTP استفاده از SSL را الزامی کنید."
         },
         {
           "language_code": "es_es",
@@ -766,6 +910,10 @@
           "string": "Send email to"
         },
         {
+          "language_code": "fa_fa",
+          "string": "گیرندگان ایمیل"
+        },
+        {
           "language_code": "es_es",
           "string": "Enviar el email a"
         }
@@ -774,6 +922,10 @@
         {
           "language_code": "en_us",
           "string": "Email address to which the notification will be send to. You can enter multiple emails separated by a comma (<code>,</code>)."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "نشانی ایمیل دریافت‌کننده اعلان. می‌توانید چند نشانی را با ویرگول (<code>,</code>) از هم جدا کنید."
         },
         {
           "language_code": "es_es",
@@ -803,12 +955,20 @@
         {
           "language_code": "en_us",
           "string": "From email"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "ایمیل فرستنده"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "From which email the notification is sent <code>Name &lt;email&gt;</code>. Some SMTP servers need this to be an email only."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "نشانی ایمیلی که اعلان از آن ارسال می‌شود: <code>Name &lt;email&gt;</code>. برخی سرورهای SMTP فقط نشانی ایمیل را می‌پذیرند."
         }
       ]
     },
@@ -836,6 +996,10 @@
           "string": "Email subject"
         },
         {
+          "language_code": "fa_fa",
+          "string": "موضوع ایمیل"
+        },
+        {
           "language_code": "es_es",
           "string": "Asunto del email"
         }
@@ -844,6 +1008,10 @@
         {
           "language_code": "en_us",
           "string": "Notification email subject line."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "عنوان ایمیل اعلان."
         },
         {
           "language_code": "es_es",
