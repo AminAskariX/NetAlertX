@@ -16,6 +16,10 @@
       "string": "Apprise publisher"
     },
     {
+      "language_code": "fa_fa",
+      "string": "درگاه ارسال Apprise"
+    },
+    {
       "language_code": "es_es",
       "string": "Habilitar Apprise"
     }
@@ -24,12 +28,20 @@
     {
       "language_code": "en_us",
       "string": "<i class=\"fa-solid fa-bullhorn\"></i>"
+    },
+    {
+      "language_code": "fa_fa",
+      "string": "<i class=\"fa-solid fa-bullhorn\"></i>"
     }
   ],
   "description": [
     {
       "language_code": "en_us",
       "string": "A plugin to publish a notification via the Apprise gateway."
+    },
+    {
+      "language_code": "fa_fa",
+      "string": "افزونه‌ای برای ارسال اعلان از طریق درگاه Apprise."
     }
   ],
   "params": [],
@@ -48,6 +60,10 @@
         {
           "language_code": "en_us",
           "string": "Index"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "شاخص"
         }
       ]
     },
@@ -65,6 +81,10 @@
         {
           "language_code": "en_us",
           "string": "N/A"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "ناموجود"
         },
         {
           "language_code": "es_es",
@@ -86,6 +106,10 @@
         {
           "language_code": "en_us",
           "string": "N/A"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "ناموجود"
         }
       ]
     },
@@ -103,6 +127,10 @@
         {
           "language_code": "en_us",
           "string": "N/A"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "ناموجود"
         },
         {
           "language_code": "es_es",
@@ -124,6 +152,10 @@
         {
           "language_code": "en_us",
           "string": "Sent when"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "زمان ارسال"
         }
       ]
     },
@@ -141,6 +173,10 @@
         {
           "language_code": "en_us",
           "string": "Changed"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "تغییریافته"
         },
         {
           "language_code": "es_es",
@@ -167,6 +203,10 @@
         {
           "language_code": "en_us",
           "string": "Notification GUID"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "شناسه GUID اعلان"
         }
       ]
     },
@@ -184,6 +224,10 @@
         {
           "language_code": "en_us",
           "string": "Result"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "نتیجه"
         }
       ],
       "allow_raw_text": true
@@ -202,6 +246,10 @@
         {
           "language_code": "en_us",
           "string": "N/A"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "ناموجود"
         },
         {
           "language_code": "es_es",
@@ -225,6 +273,10 @@
           "string": "N/A"
         },
         {
+          "language_code": "fa_fa",
+          "string": "ناموجود"
+        },
+        {
           "language_code": "es_es",
           "string": "N/A"
         }
@@ -244,6 +296,10 @@
         {
           "language_code": "en_us",
           "string": "Comments"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "یادداشت‌ها"
         },
         {
           "language_code": "es_es",
@@ -284,6 +340,10 @@
           "string": "Status"
         },
         {
+          "language_code": "fa_fa",
+          "string": "وضعیت"
+        },
+        {
           "language_code": "es_es",
           "string": "Estado"
         }
@@ -303,6 +363,10 @@
         {
           "language_code": "en_us",
           "string": "Extra"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "اطلاعات اضافی"
         },
         {
           "language_code": "es_es",
@@ -342,6 +406,10 @@
           "string": "When to run"
         },
         {
+          "language_code": "fa_fa",
+          "string": "زمان اجرا"
+        },
+        {
           "language_code": "es_es",
           "string": "Cuando ejecuta"
         }
@@ -350,6 +418,10 @@
         {
           "language_code": "en_us",
           "string": "Enable sending notifications via a self-hosted <a target=\"_blank\" href=\"https://hub.docker.com/r/caronc/apprise\">Apprise</a> instance. Please specify the URL on which you are running your instance in the <code>APPRISE_HOST</code> setting."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "ارسال اعلان از طریق نمونه خودمیزبان <a target=\"_blank\" href=\"https://hub.docker.com/r/caronc/apprise\">Apprise</a> را فعال کنید. نشانی محل اجرای نمونه را در تنظیم <code>APPRISE_HOST</code> تعیین کنید."
         },
         {
           "language_code": "es_es",
@@ -385,6 +457,10 @@
           "string": "Command"
         },
         {
+          "language_code": "fa_fa",
+          "string": "فرمان"
+        },
+        {
           "language_code": "es_es",
           "string": "Comando"
         }
@@ -393,6 +469,10 @@
         {
           "language_code": "en_us",
           "string": "Command to run"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "فرمان قابل اجرا"
         },
         {
           "language_code": "es_es",
@@ -428,6 +508,10 @@
           "string": "Run timeout"
         },
         {
+          "language_code": "fa_fa",
+          "string": "مهلت اجرا"
+        },
+        {
           "language_code": "es_es",
           "string": "Tiempo de espera de ejecución"
         },
@@ -440,6 +524,10 @@
         {
           "language_code": "en_us",
           "string": "Maximum time in seconds to wait for the script to finish. If this time is exceeded the script is aborted."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "حداکثر زمان انتظار برای پایان اسکریپت بر حسب ثانیه. در صورت عبور از این زمان، اجرای اسکریپت متوقف می‌شود."
         },
         {
           "language_code": "es_es",
@@ -471,6 +559,10 @@
           "string": "Apprise host URL"
         },
         {
+          "language_code": "fa_fa",
+          "string": "نشانی میزبان Apprise"
+        },
+        {
           "language_code": "es_es",
           "string": "URL del host de Apprise"
         }
@@ -479,6 +571,10 @@
         {
           "language_code": "en_us",
           "string": "Apprise host URL starting with <code>http://</code> or <code>https://</code>. (do not forget to include <code>/notify</code> at the end)"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "نشانی میزبان Apprise که با <code>http://</code> یا <code>https://</code> آغاز می‌شود. (افزودن <code>/notify</code> در انتها را فراموش نکنید.)"
         },
         {
           "language_code": "es_es",
@@ -513,6 +609,10 @@
           "string": "Target type"
         },
         {
+          "language_code": "fa_fa",
+          "string": "نوع مقصد"
+        },
+        {
           "language_code": "es_es",
           "string": "Tipo de alvo"
         }
@@ -521,6 +621,10 @@
         {
           "language_code": "en_us",
           "string": "Select the target type to send to Apprise. If <code>url</code> is selected, the value of the <code>APPRISE_URL</code> setting will be used. If <code>tag</code> is selected, the <code>APPRISE_TAG</code> setting must be specified and will be used instead."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "نوع مقصد ارسال به Apprise را انتخاب کنید. اگر <code>url</code> انتخاب شود، مقدار تنظیم <code>APPRISE_URL</code> استفاده خواهد شد. اگر <code>tag</code> انتخاب شود، تنظیم <code>APPRISE_TAG</code> باید مشخص شود و به‌جای آن استفاده خواهد شد."
         },
         {
           "language_code": "es_es",
@@ -552,6 +656,10 @@
           "string": "Apprise notification URL"
         },
         {
+          "language_code": "fa_fa",
+          "string": "نشانی اعلان Apprise"
+        },
+        {
           "language_code": "es_es",
           "string": "URL de notificación de Apprise"
         }
@@ -560,6 +668,10 @@
         {
           "language_code": "en_us",
           "string": "Apprise notification target URL. For example for Telegram it would be <code>tgram://{bot_token}/{chat_id}</code>."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "نشانی مقصد اعلان Apprise. برای نمونه، در تلگرام به شکل <code>tgram://{bot_token}/{chat_id}</code> است."
         },
         {
           "language_code": "es_es",
@@ -591,6 +703,10 @@
           "string": "Apprise notification tag"
         },
         {
+          "language_code": "fa_fa",
+          "string": "برچسب اعلان Apprise"
+        },
+        {
           "language_code": "es_es",
           "string": "Tag de notificación de Apprise"
         }
@@ -599,6 +715,10 @@
         {
           "language_code": "en_us",
           "string": "Apprise notification target tag."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "برچسب مقصد اعلان Apprise."
         },
         {
           "language_code": "es_es",
@@ -633,6 +753,10 @@
           "string": "Payload type"
         },
         {
+          "language_code": "fa_fa",
+          "string": "نوع محتوای ارسالی"
+        },
+        {
           "language_code": "es_es",
           "string": "Tipo de carga"
         }
@@ -641,6 +765,10 @@
         {
           "language_code": "en_us",
           "string": "Select the payload type sent to Apprise. For example <code>html</code> works well with emails, <code>text</code> with chat apps, such as Telegram."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "نوع محتوای ارسالی به Apprise را انتخاب کنید. برای نمونه <code>html</code> برای ایمیل‌ها و <code>text</code> برای پیام‌رسان‌هایی مانند تلگرام مناسب است."
         },
         {
           "language_code": "es_es",
@@ -676,6 +804,10 @@
           "string": "Max payload size"
         },
         {
+          "language_code": "fa_fa",
+          "string": "حداکثر حجم محتوای پیام"
+        },
+        {
           "language_code": "es_es",
           "string": "Tamaño máximo de carga útil"
         }
@@ -684,6 +816,10 @@
         {
           "language_code": "en_us",
           "string": "The maximum size of the apprise payload as number of characters in the passed string. If above limit, it will be truncated and a <code>(text was truncated)</code> message is appended."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "حداکثر حجم محتوای Apprise بر حسب تعداد نویسه‌های رشته ارسالی. در صورت عبور از حد مجاز، محتوا کوتاه شده و پیام <code>(text was truncated)</code> به انتهای آن افزوده می‌شود."
         },
         {
           "language_code": "es_es",
