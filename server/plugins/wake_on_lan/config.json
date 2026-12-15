@@ -20,17 +20,29 @@
     {
       "language_code": "en_us",
       "string": "Wake on Lan (WOL)"
+    },
+    {
+      "language_code": "fa_fa",
+      "string": "بیدارسازی از طریق شبکه (WOL)"
     }
   ],
   "description": [
     {
       "language_code": "en_us",
       "string": "Automatically wake your devices when they are down"
+    },
+    {
+      "language_code": "fa_fa",
+      "string": "بیدارسازی خودکار دستگاه‌ها هنگامی که از دسترس خارج می‌شوند."
     }
   ],
   "icon": [
     {
       "language_code": "en_us",
+      "string": "<i class=\"fa fa-satellite-dish\"></i>"
+    },
+    {
+      "language_code": "fa_fa",
       "string": "<i class=\"fa fa-satellite-dish\"></i>"
     }
   ],
@@ -60,12 +72,20 @@
         {
           "language_code": "en_us",
           "string": "When to run"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "زمان اجرا"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "When the plugin should run. Good options are <code>always_after_scan</code>, <code>on_new_device</code>, <code>on_notification</code>"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "زمان اجرای افزونه. گزینه‌های مناسب عبارت‌اند از <code>always_after_scan</code>، <code>on_new_device</code> و <code>on_notification</code>."
         }
       ]
     },
@@ -107,12 +127,20 @@
         {
           "language_code": "en_us",
           "string": "Schedule"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "زمان‌بندی"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "Only enabled if you select <code>schedule</code> in the <a href=\"#WOL_RUN\"><code>WOL_RUN</code> setting</a>. Make sure you enter the schedule in the correct cron-like format (e.g. validate at <a href=\"https://crontab.guru/\" target=\"_blank\">crontab.guru</a>). For example entering <code>0 4 * * *</code> will run the scan after 4 am in the <a onclick=\"toggleAllSettings()\" href=\"#TIMEZONE\"><code>TIMEZONE</code> you set above</a>. Will be run NEXT time the time passes."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "تنها در صورت انتخاب <code>schedule</code> در <a href=\"#WOL_RUN\">تنظیم <code>WOL_RUN</code></a> فعال است. زمان‌بندی را در قالب صحیح مشابه cron وارد کنید (برای نمونه در <a href=\"https://crontab.guru/\" target=\"_blank\">crontab.guru</a> اعتبارسنجی کنید). برای نمونه <code>0 4 * * *</code> پویش را پس از ساعت ۴ صبح در <a onclick=\"toggleAllSettings()\" href=\"#TIMEZONE\">منطقه زمانی <code>TIMEZONE</code> تعیین‌شده در بالا</a> اجرا می‌کند. اجرا در نوبت بعدی زمان‌بندی انجام می‌شود."
         }
       ]
     },
@@ -136,12 +164,20 @@
         {
           "language_code": "en_us",
           "string": "Devices to wake"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "دستگاه‌های قابل بیدارسازی"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "Select devices in what state should be woken up."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "وضعیت دستگاه‌هایی را که باید بیدار شوند انتخاب کنید."
         }
       ]
     },
@@ -212,12 +248,20 @@
         {
           "language_code": "en_us",
           "string": "Broadcast IPs"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "نشانی‌های IP پخشی"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "Which IPs are used to broadcast the wake on lan message."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "نشانی‌های IP مورد استفاده برای پخش پیام Wake-on-LAN."
         }
       ]
     },
@@ -288,12 +332,20 @@
         {
           "language_code": "en_us",
           "string": "Ports"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "پورت‌ها"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "Which Ports are used to broadcast the wake on lan message."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "پورت‌های مورد استفاده برای پخش پیام Wake-on-LAN."
         }
       ]
     },
@@ -316,12 +368,20 @@
         {
           "language_code": "en_us",
           "string": "Command"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "فرمان"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "Command to run. This can not be changed"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "فرمان قابل اجرا؛ قابل تغییر نیست."
         }
       ]
     },
@@ -344,12 +404,20 @@
         {
           "language_code": "en_us",
           "string": "Run timeout"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "مهلت اجرا"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "Maximum time in seconds to wait for the script to finish. If this time is exceeded the script is aborted."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "حداکثر زمان انتظار برای پایان اسکریپت بر حسب ثانیه. در صورت عبور از این زمان، اجرای اسکریپت متوقف می‌شود."
         }
       ]
     }
@@ -367,6 +435,10 @@
         {
           "language_code": "en_us",
           "string": "Index"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "شاخص"
         }
       ]
     },
@@ -382,6 +454,10 @@
         {
           "language_code": "en_us",
           "string": "MAC (name)"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "MAC (نام)"
         }
       ]
     },
@@ -396,6 +472,10 @@
       "name": [
         {
           "language_code": "en_us",
+          "string": "IP"
+        },
+        {
+          "language_code": "fa_fa",
           "string": "IP"
         }
       ]
@@ -412,6 +492,10 @@
         {
           "language_code": "en_us",
           "string": "Name"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "نام"
         }
       ]
     },
@@ -427,6 +511,10 @@
         {
           "language_code": "en_us",
           "string": "Result"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "نتیجه"
         }
       ]
     },
@@ -442,6 +530,10 @@
         {
           "language_code": "en_us",
           "string": "Device Type"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "نوع دستگاه"
         }
       ]
     },
@@ -457,6 +549,10 @@
         {
           "language_code": "en_us",
           "string": "N/A"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "ناموجود"
         }
       ]
     },
@@ -472,6 +568,10 @@
         {
           "language_code": "en_us",
           "string": "Scan method"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "روش پویش"
         }
       ]
     },
@@ -487,6 +587,10 @@
         {
           "language_code": "en_us",
           "string": "Created"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "ایجادشده"
         }
       ]
     },
@@ -502,6 +606,10 @@
         {
           "language_code": "en_us",
           "string": "Changed"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "تغییریافته"
         }
       ]
     },
@@ -534,6 +642,10 @@
         {
           "language_code": "en_us",
           "string": "Status"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "وضعیت"
         }
       ]
     }
