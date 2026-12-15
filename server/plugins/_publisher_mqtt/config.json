@@ -21,6 +21,10 @@
       "string": "MQTT publisher"
     },
     {
+      "language_code": "fa_fa",
+      "string": "درگاه ارسال MQTT"
+    },
+    {
       "language_code": "es_es",
       "string": "Habilitar MQTT"
     }
@@ -29,12 +33,20 @@
     {
       "language_code": "en_us",
       "string": "<i class=\"fa-solid fa-square-rss\"></i>"
+    },
+    {
+      "language_code": "fa_fa",
+      "string": "<i class=\"fa-solid fa-square-rss\"></i>"
     }
   ],
   "description": [
     {
       "language_code": "en_us",
       "string": "A plugin to publish a notification via MQTT to Home Assistant."
+    },
+    {
+      "language_code": "fa_fa",
+      "string": "افزونه‌ای برای ارسال اعلان از طریق MQTT به Home Assistant."
     }
   ],
   "params": [
@@ -58,6 +70,10 @@
         {
           "language_code": "en_us",
           "string": "Index"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "شاخص"
         }
       ]
     },
@@ -73,6 +89,10 @@
         {
           "language_code": "en_us",
           "string": "N/A"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "ناموجود"
         },
         {
           "language_code": "es_es",
@@ -92,6 +112,10 @@
         {
           "language_code": "en_us",
           "string": "MQTT Device ID"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "شناسه دستگاه MQTT"
         }
       ]
     },
@@ -107,6 +131,10 @@
         {
           "language_code": "en_us",
           "string": "Sensor Name"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "نام حسگر"
         }
       ]
     },
@@ -122,6 +150,10 @@
         {
           "language_code": "en_us",
           "string": "Sent when"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "زمان ارسال"
         }
       ]
     },
@@ -137,6 +169,10 @@
         {
           "language_code": "en_us",
           "string": "Changed"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "تغییریافته"
         },
         {
           "language_code": "es_es",
@@ -156,6 +192,10 @@
         {
           "language_code": "en_us",
           "string": "Device name"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "نام دستگاه"
         }
       ]
     },
@@ -171,6 +211,10 @@
         {
           "language_code": "en_us",
           "string": "Sensor type"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "نوع حسگر"
         }
       ]
     },
@@ -186,6 +230,10 @@
         {
           "language_code": "en_us",
           "string": "Hash"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "هش"
         }
       ]
     },
@@ -201,6 +249,10 @@
         {
           "language_code": "en_us",
           "string": "Device"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "دستگاه"
         }
       ]
     },
@@ -216,6 +268,10 @@
         {
           "language_code": "en_us",
           "string": "Comments"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "یادداشت‌ها"
         },
         {
           "language_code": "es_es",
@@ -254,6 +310,10 @@
           "string": "Status"
         },
         {
+          "language_code": "fa_fa",
+          "string": "وضعیت"
+        },
+        {
           "language_code": "es_es",
           "string": "Estado"
         }
@@ -271,6 +331,10 @@
         {
           "language_code": "en_us",
           "string": "Extra"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "اطلاعات اضافی"
         },
         {
           "language_code": "es_es",
@@ -305,6 +369,10 @@
           "string": "When to run"
         },
         {
+          "language_code": "fa_fa",
+          "string": "زمان اجرا"
+        },
+        {
           "language_code": "es_es",
           "string": "Cuando ejecuta"
         }
@@ -313,6 +381,10 @@
         {
           "language_code": "en_us",
           "string": "Enable sending notifications via <a target=\"_blank\" href=\"https://www.home-assistant.io/integrations/mqtt/\">MQTT</a> to your Home Assistance instance. Usually, <code>on_notification</code> is recommended. See the <a target=\"_blank\" href=\"https://docs.netalertx.com/HOME_ASSISTANT\">NetAlertX Home Assistant guide</a> for details."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "ارسال اعلان از طریق <a target=\"_blank\" href=\"https://www.home-assistant.io/integrations/mqtt/\">MQTT</a> به نمونه Home Assistant خود را فعال کنید. معمولاً <code>on_notification</code> توصیه می‌شود. برای جزئیات به <a target=\"_blank\" href=\"https://docs.netalertx.com/HOME_ASSISTANT\">راهنمای Home Assistant در NetAlertX</a> مراجعه کنید."
         },
         {
           "language_code": "es_es",
@@ -341,6 +413,10 @@
           "string": "Command"
         },
         {
+          "language_code": "fa_fa",
+          "string": "فرمان"
+        },
+        {
           "language_code": "es_es",
           "string": "Comando"
         }
@@ -349,6 +425,10 @@
         {
           "language_code": "en_us",
           "string": "Command to run"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "فرمان قابل اجرا"
         },
         {
           "language_code": "es_es",
@@ -396,6 +476,10 @@
           "string": "Schedule"
         },
         {
+          "language_code": "fa_fa",
+          "string": "زمان‌بندی"
+        },
+        {
           "language_code": "es_es",
           "string": "Schedule"
         },
@@ -408,6 +492,10 @@
         {
           "language_code": "en_us",
           "string": "Only enabled if you select <code>schedule</code> in the <a href=\"#MQTT_RUN\"><code>MQTT_RUN</code> setting</a>. Make sure you enter the schedule in the correct cron-like format (e.g. validate at <a href=\"https://crontab.guru/\" target=\"_blank\">crontab.guru</a>). For example entering <code>0 4 * * *</code> will run the scan after 4 am in the <a onclick=\"toggleAllSettings()\" href=\"#TIMEZONE\"><code>TIMEZONE</code> you set above</a>. Will be run NEXT time the time passes."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "تنها در صورت انتخاب <code>schedule</code> در <a href=\"#MQTT_RUN\">تنظیم <code>MQTT_RUN</code></a> فعال است. زمان‌بندی را در قالب صحیح مشابه cron وارد کنید (برای نمونه در <a href=\"https://crontab.guru/\" target=\"_blank\">crontab.guru</a> اعتبارسنجی کنید). برای نمونه <code>0 4 * * *</code> پویش را پس از ساعت ۴ صبح در <a onclick=\"toggleAllSettings()\" href=\"#TIMEZONE\">منطقه زمانی <code>TIMEZONE</code> تعیین‌شده در بالا</a> اجرا می‌کند. اجرا در نوبت بعدی زمان‌بندی انجام می‌شود."
         },
         {
           "language_code": "es_es",
@@ -440,6 +528,10 @@
           "string": "Run timeout"
         },
         {
+          "language_code": "fa_fa",
+          "string": "مهلت اجرا"
+        },
+        {
           "language_code": "es_es",
           "string": "Tiempo de espera de ejecución"
         },
@@ -452,6 +544,10 @@
         {
           "language_code": "en_us",
           "string": "Maximum time in seconds to wait for the script to finish. If this time is exceeded the script is aborted."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "حداکثر زمان انتظار برای پایان اسکریپت بر حسب ثانیه. در صورت عبور از این زمان، اجرای اسکریپت متوقف می‌شود."
         },
         {
           "language_code": "es_es",
@@ -476,6 +572,10 @@
           "string": "MQTT broker URL"
         },
         {
+          "language_code": "fa_fa",
+          "string": "نشانی کارگزار MQTT"
+        },
+        {
           "language_code": "es_es",
           "string": "URL del broker MQTT"
         }
@@ -484,6 +584,10 @@
         {
           "language_code": "en_us",
           "string": "MQTT host URL (do not include <code>http://</code> or <code>https://</code>)."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "نشانی میزبان MQTT (پیشوند <code>http://</code> یا <code>https://</code> را وارد نکنید)."
         },
         {
           "language_code": "es_es",
@@ -512,6 +616,10 @@
           "string": "MQTT broker port"
         },
         {
+          "language_code": "fa_fa",
+          "string": "پورت کارگزار MQTT"
+        },
+        {
           "language_code": "es_es",
           "string": "Puerto del broker MQTT"
         }
@@ -520,6 +628,10 @@
         {
           "language_code": "en_us",
           "string": "Port number where the broker is listening. Usually <code>1883</code>."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "شماره پورت شنود کارگزار؛ معمولاً <code>1883</code>."
         },
         {
           "language_code": "es_es",
@@ -546,12 +658,20 @@
         {
           "language_code": "en_us",
           "string": "MQTT TLS"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "TLS در MQTT"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "Enable TLS support."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "پشتیبانی TLS را فعال کنید."
         },
         {
           "language_code": "es_es",
@@ -576,6 +696,10 @@
           "string": "MQTT user"
         },
         {
+          "language_code": "fa_fa",
+          "string": "کاربر MQTT"
+        },
+        {
           "language_code": "es_es",
           "string": "Usuario de MQTT"
         }
@@ -584,6 +708,10 @@
         {
           "language_code": "en_us",
           "string": "User name used to login into your MQTT broker instance."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "نام کاربری ورود به کارگزار MQTT."
         },
         {
           "language_code": "es_es",
@@ -612,6 +740,10 @@
           "string": "MQTT password"
         },
         {
+          "language_code": "fa_fa",
+          "string": "گذرواژه MQTT"
+        },
+        {
           "language_code": "es_es",
           "string": "Contraseña de MQTT"
         }
@@ -620,6 +752,10 @@
         {
           "language_code": "en_us",
           "string": "Password used to login into your MQTT broker instance."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "گذرواژه ورود به کارگزار MQTT."
         },
         {
           "language_code": "es_es",
@@ -646,12 +782,20 @@
         {
           "language_code": "en_us",
           "string": "Send stats"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "ارسال آمار"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "Check to send overal device stats, such as number of Online and Offline devices."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "برای ارسال آمار کلی دستگاه‌ها، مانند تعداد دستگاه‌های آنلاین و آفلاین، فعال کنید."
         }
       ]
     },
@@ -670,12 +814,20 @@
         {
           "language_code": "en_us",
           "string": "Device ID"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "شناسه دستگاه"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "The root path of the stats overview sensor. Inserted into the <code>{MQTT_topic_root}/sensor/{MQTT_DEVICE_ID}/state</code> topic."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "مسیر ریشه حسگر نمای کلی آمار. در موضوع <code>{MQTT_topic_root}/sensor/{MQTT_DEVICE_ID}/state</code> درج می‌شود."
         }
       ]
     },
@@ -694,12 +846,20 @@
         {
           "language_code": "en_us",
           "string": "Device name"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "نام دستگاه"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "The name used for the stats overview device."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "نام دستگاه نمای کلی آمار."
         }
       ]
     },
@@ -722,12 +882,20 @@
         {
           "language_code": "en_us",
           "string": "Send devices"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "ارسال دستگاه‌ها"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "Check to send individual devices to the broker with details, such as <code>is_new</code>, <code>is_present</code>, or <code>mac_address</code> of the devices."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "برای ارسال جداگانه دستگاه‌ها به کارگزار همراه با جزئیاتی مانند <code>is_new</code>، <code>is_present</code> یا <code>mac_address</code> فعال کنید."
         }
       ]
     },
@@ -750,12 +918,20 @@
         {
           "language_code": "en_us",
           "string": "Send notifications"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "ارسال اعلان‌ها"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "Check to send notifications to the broker with json containing events, new_devices, down_devices and more."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "برای ارسال اعلان‌ها به کارگزار در قالب JSON شامل events، new_devices، down_devices و سایر داده‌ها فعال کنید."
         }
       ]
     },
@@ -774,12 +950,20 @@
         {
           "language_code": "en_us",
           "string": "MQTT topic root"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "ریشه موضوع MQTT"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "The topic root of the devices sensors. Inserted into the <code>{MQTT_topic_root}/sensor/{MQTT_DEVICE_ID}/state</code> topic."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "ریشه موضوع حسگرهای دستگاه‌ها. در موضوع <code>{MQTT_topic_root}/sensor/{MQTT_DEVICE_ID}/state</code> درج می‌شود."
         }
       ]
     },
@@ -798,12 +982,20 @@
         {
           "language_code": "en_us",
           "string": "Devices SQL"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "SQL دستگاه‌ها"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "The SQL condition used to select which Devices are sent via MQTT. Please note that you need to use <code>{s-quote}</code> for single quotes replacement and double-quotes are not supported."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "شرط SQL برای انتخاب دستگاه‌های ارسالی از طریق MQTT. برای جایگزینی نقل‌قول تکی باید از <code>{s-quote}</code> استفاده کنید؛ نقل‌قول دوتایی پشتیبانی نمی‌شود."
         }
       ]
     },
@@ -824,6 +1016,10 @@
           "string": "MQTT Quality of Service"
         },
         {
+          "language_code": "fa_fa",
+          "string": "کیفیت سرویس MQTT"
+        },
+        {
           "language_code": "es_es",
           "string": "Calidad de servicio MQTT"
         }
@@ -832,6 +1028,10 @@
         {
           "language_code": "en_us",
           "string": "Quality of service setting for MQTT message sending. The higher the quality the longer the delay. <br/> <code>0</code> - Low quality to <code>2</code> - High quality."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "تنظیم کیفیت سرویس ارسال پیام MQTT. کیفیت بالاتر با تأخیر بیشتر همراه است. <br/> از <code>0</code> (کیفیت پایین) تا <code>2</code> (کیفیت بالا)."
         },
         {
           "language_code": "es_es",
@@ -854,12 +1054,20 @@
         {
           "language_code": "en_us",
           "string": "Version"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "نسخه"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "MQTT Protocol version. Depends on the MQTT broker</a>. Usually set to <code>5</code>, or <code>3</code> for backwards compatibility."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "نسخه پروتکل MQTT؛ به کارگزار MQTT بستگی دارد</a>. معمولاً روی <code>5</code> یا برای سازگاری با نسخه‌های قدیمی روی <code>3</code> تنظیم می‌شود."
         }
       ]
     },
@@ -884,6 +1092,10 @@
           "string": "MQTT delay per device"
         },
         {
+          "language_code": "fa_fa",
+          "string": "تأخیر MQTT برای هر دستگاه"
+        },
+        {
           "language_code": "es_es",
           "string": "Retraso de MQTT por dispositivo"
         }
@@ -892,6 +1104,10 @@
         {
           "language_code": "en_us",
           "string": "A little hack - delay adding to the queue in case the process is restarted and previous publish processes aborted (it takes ~<code>2</code>s to update a sensor config on the broker). Tested with <code>2</code>-<code>3</code> seconds of delay. This delay is only applied when devices are created (during the first notification loop). It does not affect subsequent scans or notifications."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "تأخیر در افزودن به صف برای حالتی که فرایند مجدداً راه‌اندازی شده و فرایندهای انتشار قبلی متوقف شده‌اند (به‌روزرسانی پیکربندی حسگر روی کارگزار حدود <code>2</code> ثانیه طول می‌کشد). با تأخیر <code>2</code> تا <code>3</code> ثانیه آزمایش شده است. این تأخیر فقط هنگام ایجاد دستگاه‌ها (در نخستین چرخه اعلان) اعمال می‌شود و بر پویش‌ها یا اعلان‌های بعدی اثر ندارد."
         },
         {
           "language_code": "es_es",
