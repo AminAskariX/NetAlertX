@@ -15,17 +15,29 @@
     {
       "language_code": "en_us",
       "string": "LDAP Authentication"
+    },
+    {
+      "language_code": "fa_fa",
+      "string": "احراز هویت LDAP"
     }
   ],
   "description": [
     {
       "language_code": "en_us",
       "string": "Authenticate users against an LDAP or Active Directory server."
+    },
+    {
+      "language_code": "fa_fa",
+      "string": "احراز هویت کاربران از طریق سرور LDAP یا Active Directory."
     }
   ],
   "icon": [
     {
       "language_code": "en_us",
+      "string": "<i class=\"fa fa-address-book\"></i>"
+    },
+    {
+      "language_code": "fa_fa",
       "string": "<i class=\"fa fa-address-book\"></i>"
     }
   ],
@@ -57,12 +69,20 @@
         {
           "language_code": "en_us",
           "string": "Enable LDAP login"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "فعال‌سازی ورود LDAP"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "Validate user credentials against the configured LDAP server."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "اعتبارسنجی اطلاعات ورود کاربر با سرور LDAP پیکربندی‌شده."
         }
       ]
     },
@@ -89,12 +109,20 @@
         {
           "language_code": "en_us",
           "string": "LDAP server"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "سرور LDAP"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "Hostname or IP address of LDAP server. Example: <code>ldap.example.com</code>"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "نام میزبان یا نشانی IP سرور LDAP؛ مانند <code>ldap.example.com</code>."
         }
       ]
     },
@@ -124,12 +152,20 @@
         {
           "language_code": "en_us",
           "string": "LDAP port"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "پورت LDAP"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "TCP port for LDAP connections (default <code>389</code>, or <code>636</code> for LDAPS)."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "پورت TCP برای اتصال LDAP (پیش‌فرض <code>389</code> یا <code>636</code> برای LDAPS)."
         }
       ]
     },
@@ -159,12 +195,20 @@
         {
           "language_code": "en_us",
           "string": "Use LDAPS (SSL)"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "استفاده از LDAPS (SSL)"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "Enable LDAPS (implicit TLS on port 636). Mutually exclusive with StartTLS."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "LDAPS (TLS ضمنی روی پورت ۶۳۶) را فعال کنید. هم‌زمان با StartTLS قابل استفاده نیست."
         }
       ]
     },
@@ -194,12 +238,20 @@
         {
           "language_code": "en_us",
           "string": "Use StartTLS"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "استفاده از StartTLS"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "Upgrade connection to TLS via STARTTLS (port 389). Mutually exclusive with LDAPS."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "اتصال را از طریق STARTTLS (پورت ۳۸۹) به TLS ارتقا دهید. هم‌زمان با LDAPS قابل استفاده نیست."
         }
       ]
     },
@@ -229,12 +281,20 @@
         {
           "language_code": "en_us",
           "string": "Verify TLS Certificate"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "اعتبارسنجی گواهی TLS"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "Verify the LDAP server TLS certificate against trusted CAs."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "گواهی TLS سرور LDAP را با مراجع صدور گواهی مورد اعتماد اعتبارسنجی کنید."
         }
       ]
     },
@@ -261,12 +321,20 @@
         {
           "language_code": "en_us",
           "string": "CA Certificate Bundle Path"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "مسیر بسته گواهی CA"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "Path to custom CA certificate bundle (e.g. <code>/config/my-ca.pem</code>)."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "مسیر بسته سفارشی گواهی CA (مانند <code>/config/my-ca.pem</code>)."
         }
       ]
     },
@@ -296,12 +364,20 @@
         {
           "language_code": "en_us",
           "string": "Disable local admin account (Recommended)"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "غیرفعال کردن حساب مدیر محلی (توصیه‌شده)"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "Disable local admin login to enforce LDAP-only authentication."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "ورود مدیر محلی را غیرفعال کنید تا احراز هویت فقط از طریق LDAP انجام شود."
         }
       ]
     },
@@ -328,12 +404,20 @@
         {
           "language_code": "en_us",
           "string": "Direct Bind Format (Optional)"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "قالب اتصال مستقیم (اختیاری)"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "Direct bind template (e.g. <code>{username}@example.com</code>). Bypasses user search if set."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "الگوی اتصال مستقیم (مانند <code>{username}@example.com</code>). در صورت تعیین، مرحله جست‌وجوی کاربر انجام نمی‌شود."
         }
       ]
     },
@@ -360,12 +444,20 @@
         {
           "language_code": "en_us",
           "string": "Bind DN (service account)"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "Bind DN (حساب سرویس)"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "Service account DN for user search (e.g. <code>cn=readonly,dc=example,dc=com</code>). Blank for anonymous."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "DN حساب سرویس برای جست‌وجوی کاربر (مانند <code>cn=readonly,dc=example,dc=com</code>). برای اتصال ناشناس خالی بگذارید."
         }
       ]
     },
@@ -396,12 +488,20 @@
         {
           "language_code": "en_us",
           "string": "Bind password"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "گذرواژه اتصال"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "Password for the service account above."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "گذرواژه حساب سرویس بالا."
         }
       ]
     },
@@ -428,12 +528,20 @@
         {
           "language_code": "en_us",
           "string": "Base DN"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "DN پایه"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "Base search DN. Example: <code>ou=users,dc=example,dc=com</code>"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "DN پایه جست‌وجو؛ مانند <code>ou=users,dc=example,dc=com</code>."
         }
       ]
     },
@@ -460,12 +568,20 @@
         {
           "language_code": "en_us",
           "string": "User search filter"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "فیلتر جست‌وجوی کاربر"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "Search filter for user lookup. Example: <code>(uid={username})</code> or <code>(sAMAccountName={username})</code>."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "فیلتر جست‌وجوی کاربر؛ مانند <code>(uid={username})</code> یا <code>(sAMAccountName={username})</code>."
         }
       ]
     },
@@ -492,12 +608,20 @@
         {
           "language_code": "en_us",
           "string": "Username attribute"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "ویژگی نام کاربری"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "LDAP attribute for login name (typically <code>uid</code> or <code>sAMAccountName</code>)."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "ویژگی LDAP برای نام ورود (معمولاً <code>uid</code> یا <code>sAMAccountName</code>)."
         }
       ]
     }
