@@ -25,17 +25,29 @@
     {
       "language_code": "en_us",
       "string": "Freebox"
+    },
+    {
+      "language_code": "fa_fa",
+      "string": "Freebox"
     }
   ],
   "description": [
     {
       "language_code": "en_us",
       "string": "Plugin to discover devices and names via Freebox routers"
+    },
+    {
+      "language_code": "fa_fa",
+      "string": "افزونه شناسایی دستگاه‌ها و نام آن‌ها از طریق روترهای Freebox"
     }
   ],
   "icon": [
     {
       "language_code": "en_us",
+      "string": "<i class=\"fa fa-search\"></i>"
+    },
+    {
+      "language_code": "fa_fa",
       "string": "<i class=\"fa fa-search\"></i>"
     }
   ],
@@ -73,12 +85,20 @@
         {
           "language_code": "en_us",
           "string": "When to run"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "زمان اجرا"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "When the plugin should run."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "زمان اجرای افزونه."
         }
       ]
     },
@@ -123,12 +143,20 @@
         {
           "language_code": "en_us",
           "string": "Schedule"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "زمان‌بندی"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "Only enabled if you select <code>schedule</code> in the <a href=\"#SYNC_RUN\"><code>SYNC_RUN</code> setting</a>. Make sure you enter the schedule in the correct cron-like format (e.g. validate at <a href=\"https://crontab.guru/\" target=\"_blank\">crontab.guru</a>). For example entering <code>0 4 * * *</code> will run the scan after 4 am in the <a onclick=\"toggleAllSettings()\" href=\"#TIMEZONE\"><code>TIMEZONE</code> you set above</a>. Will be run NEXT time the time passes."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "تنها در صورت انتخاب <code>schedule</code> در <a href=\"#SYNC_RUN\">تنظیم <code>SYNC_RUN</code></a> فعال است. زمان‌بندی را در قالب صحیح مشابه cron وارد کنید (برای نمونه در <a href=\"https://crontab.guru/\" target=\"_blank\">crontab.guru</a> اعتبارسنجی کنید). برای نمونه <code>0 4 * * *</code> پویش را پس از ساعت ۴ صبح در <a onclick=\"toggleAllSettings()\" href=\"#TIMEZONE\">منطقه زمانی <code>TIMEZONE</code> تعیین‌شده در بالا</a> اجرا می‌کند. اجرا در نوبت بعدی زمان‌بندی انجام می‌شود."
         }
       ]
     },
@@ -155,12 +183,20 @@
         {
           "language_code": "en_us",
           "string": "Address"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "نشانی"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "Address of the Freebox router. You will need to pair the device as explained in the docs"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "نشانی روتر Freebox. باید دستگاه را طبق راهنمای مستندات جفت‌سازی کنید."
         }
       ]
     },
@@ -190,12 +226,20 @@
         {
           "language_code": "en_us",
           "string": "API version"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "نسخه API"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "Which version of the API o use"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "نسخه API مورد استفاده."
         }
       ]
     },
@@ -225,12 +269,20 @@
         {
           "language_code": "en_us",
           "string": "HTTP(S) port"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "پورت HTTP(S)"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "Port for HTTP(S) access. This might be different for your device, more info in the plugin documentation."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "پورت دسترسی HTTP(S). این مقدار ممکن است برای دستگاه شما متفاوت باشد؛ برای اطلاعات بیشتر به مستندات افزونه مراجعه کنید."
         }
       ]
     },
@@ -260,12 +312,20 @@
         {
           "language_code": "en_us",
           "string": "Command"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "فرمان"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "Command to run. This can not be changed"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "فرمان قابل اجرا؛ قابل تغییر نیست."
         }
       ]
     },
@@ -295,12 +355,20 @@
         {
           "language_code": "en_us",
           "string": "Run timeout"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "مهلت اجرا"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "Maximum time in seconds to wait for the script to finish. If this time is exceeded the script is aborted."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "حداکثر زمان انتظار برای پایان اسکریپت بر حسب ثانیه. در صورت عبور از این زمان، اجرای اسکریپت متوقف می‌شود."
         }
       ]
     },
@@ -311,12 +379,20 @@
         "elements": [
           {
             "elementType": "select",
-            "elementOptions": [{ "multiple": "true", "orderable": "true" }],
+            "elementOptions": [
+              {
+                "multiple": "true",
+                "orderable": "true"
+              }
+            ],
             "transformers": []
           }
         ]
       },
-      "default_value": ["devMac", "devLastIP"],
+      "default_value": [
+        "devMac",
+        "devLastIP"
+      ],
       "options": [
         "devMac",
         "devLastIP",
@@ -324,17 +400,28 @@
         "devVendor",
         "devType"
       ],
-      "localized": ["name", "description"],
+      "localized": [
+        "name",
+        "description"
+      ],
       "name": [
         {
           "language_code": "en_us",
           "string": "Set always columns"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "ستون‌های قابل بازنویسی همیشگی"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "These columns are treated as authoritative and will overwrite existing values, including those set by other plugins, unless the current value was explicitly set by the user (<code>Source = USER</code> or <code>Source = LOCKED</code>)."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "این ستون‌ها منبع معتبر محسوب می‌شوند و مقادیر موجود، از جمله مقادیر تعیین‌شده توسط سایر افزونه‌ها را بازنویسی می‌کنند؛ مگر آنکه مقدار فعلی صراحتاً توسط کاربر تعیین شده باشد (<code>Source = USER</code> یا <code>Source = LOCKED</code>)."
         }
       ]
     },
@@ -345,7 +432,12 @@
         "elements": [
           {
             "elementType": "select",
-            "elementOptions": [{ "multiple": "true", "orderable": "true" }],
+            "elementOptions": [
+              {
+                "multiple": "true",
+                "orderable": "true"
+              }
+            ],
             "transformers": []
           }
         ]
@@ -359,17 +451,28 @@
         "devType",
         "devSourcePlugin"
       ],
-      "localized": ["name", "description"],
+      "localized": [
+        "name",
+        "description"
+      ],
       "name": [
         {
           "language_code": "en_us",
           "string": "Set empty columns"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "ستون‌های خالی قابل تکمیل"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "These columns are only overwritten if they are empty (<code>NULL</code> / empty string) or if their Source is set to <code>NEWDEV</code>"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "این ستون‌ها فقط هنگامی بازنویسی می‌شوند که خالی باشند (<code>NULL</code> یا رشته خالی) یا منبع آن‌ها روی <code>NEWDEV</code> تنظیم شده باشد."
         }
       ]
     }
@@ -389,6 +492,10 @@
         {
           "language_code": "en_us",
           "string": "Index"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "شاخص"
         }
       ]
     },
@@ -407,6 +514,10 @@
         {
           "language_code": "en_us",
           "string": "MAC (name)"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "MAC (نام)"
         }
       ]
     },
@@ -424,6 +535,10 @@
       "name": [
         {
           "language_code": "en_us",
+          "string": "IP"
+        },
+        {
+          "language_code": "fa_fa",
           "string": "IP"
         }
       ]
@@ -443,6 +558,10 @@
         {
           "language_code": "en_us",
           "string": "Name"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "نام"
         }
       ]
     },
@@ -461,6 +580,10 @@
         {
           "language_code": "en_us",
           "string": "Vendor"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "سازنده"
         }
       ]
     },
@@ -479,6 +602,10 @@
         {
           "language_code": "en_us",
           "string": "Device Type"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "نوع دستگاه"
         }
       ]
     },
@@ -497,6 +624,10 @@
         {
           "language_code": "en_us",
           "string": "Last Connection"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "آخرین اتصال"
         }
       ]
     },
@@ -518,6 +649,10 @@
         {
           "language_code": "en_us",
           "string": "Scan method"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "روش پویش"
         }
       ]
     },
@@ -535,6 +670,10 @@
         {
           "language_code": "en_us",
           "string": "Created"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "ایجادشده"
         }
       ]
     },
@@ -552,6 +691,10 @@
         {
           "language_code": "en_us",
           "string": "Changed"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "تغییریافته"
         }
       ]
     },
@@ -586,6 +729,10 @@
         {
           "language_code": "en_us",
           "string": "Status"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "وضعیت"
         }
       ]
     }
