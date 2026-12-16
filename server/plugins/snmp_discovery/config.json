@@ -23,6 +23,10 @@
       "string": "SNMP discovery"
     },
     {
+      "language_code": "fa_fa",
+      "string": "شناسایی SNMP"
+    },
+    {
       "language_code": "es_es",
       "string": "Descubrimiento SNMP"
     },
@@ -34,6 +38,10 @@
   "icon": [
     {
       "language_code": "en_us",
+      "string": "<i class=\"fa-solid fa-s\"></i>"
+    },
+    {
+      "language_code": "fa_fa",
       "string": "<i class=\"fa-solid fa-s\"></i>"
     },
     {
@@ -49,6 +57,10 @@
     {
       "language_code": "en_us",
       "string": "This plugin is used to discover devices via the arp table(s) of a RFC1213 compliant router or switch."
+    },
+    {
+      "language_code": "fa_fa",
+      "string": "این افزونه برای شناسایی دستگاه‌ها از طریق جدول‌های ARP روتر یا سوئیچ سازگار با RFC1213 استفاده می‌شود."
     },
     {
       "language_code": "es_es",
@@ -76,6 +88,10 @@
         {
           "language_code": "en_us",
           "string": "Index"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "شاخص"
         }
       ]
     },
@@ -91,6 +107,10 @@
         {
           "language_code": "en_us",
           "string": "N/A"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "ناموجود"
         },
         {
           "language_code": "es_es",
@@ -113,6 +133,10 @@
           "string": "MAC address"
         },
         {
+          "language_code": "fa_fa",
+          "string": "نشانی MAC"
+        },
+        {
           "language_code": "es_es",
           "string": "Dirección MAC"
         }
@@ -130,6 +154,10 @@
       "name": [
         {
           "language_code": "en_us",
+          "string": "IP"
+        },
+        {
+          "language_code": "fa_fa",
           "string": "IP"
         },
         {
@@ -153,6 +181,10 @@
           "string": "Created"
         },
         {
+          "language_code": "fa_fa",
+          "string": "ایجادشده"
+        },
+        {
           "language_code": "es_es",
           "string": "Creado"
         }
@@ -171,6 +203,10 @@
         {
           "language_code": "en_us",
           "string": "Hostname"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "نام میزبان"
         },
         {
           "language_code": "es_es",
@@ -192,6 +228,10 @@
           "string": "Router IP"
         },
         {
+          "language_code": "fa_fa",
+          "string": "IP روتر"
+        },
+        {
           "language_code": "es_es",
           "string": "Router IP"
         }
@@ -209,6 +249,10 @@
         {
           "language_code": "en_us",
           "string": "Type"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "نوع"
         },
         {
           "language_code": "es_es",
@@ -230,6 +274,10 @@
           "string": "Network"
         },
         {
+          "language_code": "fa_fa",
+          "string": "شبکه"
+        },
+        {
           "language_code": "es_es",
           "string": "Red"
         }
@@ -249,6 +297,10 @@
           "string": "Comments"
         },
         {
+          "language_code": "fa_fa",
+          "string": "یادداشت‌ها"
+        },
+        {
           "language_code": "es_es",
           "string": "Comentarios"
         }
@@ -266,6 +318,10 @@
         {
           "language_code": "en_us",
           "string": "RAW output"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "خروجی خام"
         },
         {
           "language_code": "es_es",
@@ -289,6 +345,10 @@
         {
           "language_code": "en_us",
           "string": "Scan method"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "روش پویش"
         },
         {
           "language_code": "es_es",
@@ -327,6 +387,10 @@
           "string": "Status"
         },
         {
+          "language_code": "fa_fa",
+          "string": "وضعیت"
+        },
+        {
           "language_code": "es_es",
           "string": "Estado"
         }
@@ -358,6 +422,10 @@
           "string": "When to run"
         },
         {
+          "language_code": "fa_fa",
+          "string": "زمان اجرا"
+        },
+        {
           "language_code": "es_es",
           "string": "Cuándo ejecutar"
         }
@@ -366,6 +434,10 @@
         {
           "language_code": "en_us",
           "string": "Enable import of devices from a SNMP enabled device. If you select <code>schedule</code> the scheduling settings from below are applied. If you select <code>once</code> the scan is run only once on start of the application (container) or after you update your settings. ⚠ Use the same schedule if you have multiple <i class=\"fa-solid fa-magnifying-glass-plus\"></i> Device scanners enabled."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "ورود دستگاه‌ها از تجهیزات دارای SNMP را فعال کنید. در صورت انتخاب <code>schedule</code> تنظیمات زمان‌بندی زیر اعمال می‌شوند. در صورت انتخاب <code>once</code> پویش فقط یک بار هنگام راه‌اندازی برنامه (کانتینر) یا پس از به‌روزرسانی تنظیمات اجرا می‌شود. ⚠ اگر چند <i class=\"fa-solid fa-magnifying-glass-plus\"></i> پویشگر دستگاه فعال هستند، از زمان‌بندی یکسان استفاده کنید."
         },
         {
           "language_code": "es_es",
@@ -390,6 +462,10 @@
           "string": "Command"
         },
         {
+          "language_code": "fa_fa",
+          "string": "فرمان"
+        },
+        {
           "language_code": "es_es",
           "string": "Comando"
         }
@@ -398,6 +474,10 @@
         {
           "language_code": "en_us",
           "string": "Command to run. Not recommended to change."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "فرمان قابل اجرا؛ تغییر آن توصیه نمی‌شود."
         },
         {
           "language_code": "es_es",
@@ -476,6 +556,10 @@
           "string": "Routers"
         },
         {
+          "language_code": "fa_fa",
+          "string": "روترها"
+        },
+        {
           "language_code": "es_es",
           "string": "Routers"
         }
@@ -484,6 +568,10 @@
         {
           "language_code": "en_us",
           "string": "A list of <code>snmpwalk</code> commands to execute against IP addresses of routers/switches with SNMP turned on. <br/> <br/> Example with the router on the IP <code>192.168.1.1</code> (the <code>-OXsq</code> is a required parameter): <br/> <code>snmpwalk -v 2c -c public -OXsq 192.168.1.1 .1.3.6.1.2.1.3.1.1.2</code> <br/><br/> Only IPv4 supported. Authentication is not supported. More info on the plugin <a href='https://github.com/netalertx/NetAlertX/tree/main/server/plugins/snmp_discovery' target='_blank'>here</a>."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "فهرست فرمان‌های <code>snmpwalk</code> برای اجرا روی نشانی‌های IP روترها یا سوئیچ‌هایی که SNMP در آن‌ها فعال است. <br/> <br/> نمونه برای روتر با IP <code>192.168.1.1</code> (پارامتر <code>-OXsq</code> الزامی است): <br/> <code>snmpwalk -v 2c -c public -OXsq 192.168.1.1 .1.3.6.1.2.1.3.1.1.2</code> <br/><br/> فقط IPv4 پشتیبانی می‌شود. احراز هویت پشتیبانی نمی‌شود. اطلاعات بیشتر درباره افزونه را <a href='https://github.com/netalertx/NetAlertX/tree/main/server/plugins/snmp_discovery' target='_blank'>اینجا</a> بخوانید."
         },
         {
           "language_code": "es_es",
@@ -531,6 +619,10 @@
           "string": "Schedule"
         },
         {
+          "language_code": "fa_fa",
+          "string": "زمان‌بندی"
+        },
+        {
           "language_code": "es_es",
           "string": "Schedule"
         }
@@ -539,6 +631,10 @@
         {
           "language_code": "en_us",
           "string": "Only enabled if you select <code>schedule</code> in the <a href=\"#SNMPDSC_RUN\"><code>SNMPDSC_RUN</code> setting</a>. Make sure you enter the schedule in the correct cron-like format (e.g. validate at <a href=\"https://crontab.guru/\" target=\"_blank\">crontab.guru</a>). For example entering <code>0 4 * * *</code> will run the scan after 4 am in the <a onclick=\"toggleAllSettings()\" href=\"#TIMEZONE\"><code>TIMEZONE</code> you set above</a>. Will be run NEXT time the time passes. <br/> It's recommended to use the same schedule interval for all plugins responsible for discovering new devices. "
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "تنها در صورت انتخاب <code>schedule</code> در <a href=\"#SNMPDSC_RUN\">تنظیم <code>SNMPDSC_RUN</code></a> فعال است. زمان‌بندی را در قالب صحیح مشابه cron وارد کنید (برای نمونه در <a href=\"https://crontab.guru/\" target=\"_blank\">crontab.guru</a> اعتبارسنجی کنید). برای نمونه <code>0 4 * * *</code> پویش را پس از ساعت ۴ صبح در <a onclick=\"toggleAllSettings()\" href=\"#TIMEZONE\">منطقه زمانی <code>TIMEZONE</code> تعیین‌شده در بالا</a> اجرا می‌کند. اجرا در نوبت بعدی زمان‌بندی انجام می‌شود. <br/> توصیه می‌شود برای همه افزونه‌های شناسایی دستگاه جدید از فاصله زمانی یکسان استفاده کنید."
         },
         {
           "language_code": "es_es",
@@ -567,6 +663,10 @@
           "string": "Run timeout"
         },
         {
+          "language_code": "fa_fa",
+          "string": "مهلت اجرا"
+        },
+        {
           "language_code": "es_es",
           "string": "Tiempo de espera de ejecución"
         },
@@ -579,6 +679,10 @@
         {
           "language_code": "en_us",
           "string": "Maximum time in seconds to wait for the script to finish. If this time is exceeded the script is aborted."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "حداکثر زمان انتظار برای پایان اسکریپت بر حسب ثانیه. در صورت عبور از این زمان، اجرای اسکریپت متوقف می‌شود."
         },
         {
           "language_code": "es_es",
@@ -609,12 +713,20 @@
         {
           "language_code": "en_us",
           "string": "Set always columns"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "ستون‌های قابل بازنویسی همیشگی"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "These columns are treated as authoritative and will overwrite existing values, including those set by other plugins, unless the current value was explicitly set by the user (<code>Source = USER</code> or <code>Source = LOCKED</code>)."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "این ستون‌ها منبع معتبر محسوب می‌شوند و مقادیر موجود، از جمله مقادیر تعیین‌شده توسط سایر افزونه‌ها را بازنویسی می‌کنند؛ مگر آنکه مقدار فعلی صراحتاً توسط کاربر تعیین شده باشد (<code>Source = USER</code> یا <code>Source = LOCKED</code>)."
         }
       ]
     },
@@ -642,12 +754,20 @@
         {
           "language_code": "en_us",
           "string": "Set empty columns"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "ستون‌های خالی قابل تکمیل"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "These columns are only overwritten if they are empty (<code>NULL</code> / empty string) or if their Source is set to <code>NEWDEV</code>"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "این ستون‌ها فقط هنگامی بازنویسی می‌شوند که خالی باشند (<code>NULL</code> یا رشته خالی) یا منبع آن‌ها روی <code>NEWDEV</code> تنظیم شده باشد."
         }
       ]
     },
@@ -677,6 +797,10 @@
           "string": "Watched"
         },
         {
+          "language_code": "fa_fa",
+          "string": "تحت نظارت"
+        },
+        {
           "language_code": "es_es",
           "string": "Visto"
         }
@@ -685,6 +809,10 @@
         {
           "language_code": "en_us",
           "string": "Send a notification if selected values change. Use <code>CTRL + Click</code> to select/deselect. <ul> <li><code>watchedValue1</code> is Hostname (not discoverable) </li><li><code>watchedValue2</code> is Router IP </li><li><code>watchedValue3</code> is not used </li><li><code>watchedValue4</code> is not used </li></ul>"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "در صورت تغییر مقادیر انتخاب‌شده اعلان ارسال کنید. برای انتخاب یا لغو انتخاب از <code>CTRL + Click</code> استفاده کنید. <ul> <li><code>watchedValue1</code> نام میزبان است (قابل شناسایی نیست) </li><li><code>watchedValue2</code> IP روتر است </li><li><code>watchedValue3</code> کاربرد ندارد </li><li><code>watchedValue4</code> کاربرد ندارد </li></ul>"
         },
         {
           "language_code": "es_es",
@@ -718,6 +846,10 @@
           "string": "Report on"
         },
         {
+          "language_code": "fa_fa",
+          "string": "گزارش در وضعیت‌های"
+        },
+        {
           "language_code": "es_es",
           "string": "Informar sobre"
         }
@@ -726,6 +858,10 @@
         {
           "language_code": "en_us",
           "string": "Send a notification only on these statuses. <code>new</code> means a new unique (unique combination of PrimaryId and SecondaryId) object was discovered. <code>watched-changed</code> means that selected <code>watchedValueN</code> columns changed."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "فقط در این وضعیت‌ها اعلان ارسال کنید. <code>new</code> یعنی شیء یکتای جدیدی (ترکیب یکتای PrimaryId و SecondaryId) شناسایی شده است. <code>watched-changed</code> یعنی ستون‌های انتخاب‌شده <code>watchedValueN</code> تغییر کرده‌اند."
         },
         {
           "language_code": "es_es",
