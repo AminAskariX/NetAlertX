@@ -21,6 +21,10 @@
     {
       "language_code": "en_us",
       "string": "FRITZ!Box"
+    },
+    {
+      "language_code": "fa_fa",
+      "string": "FRITZ!Box"
     }
   ],
   "description": [
@@ -112,6 +116,10 @@
   "icon": [
     {
       "language_code": "en_us",
+      "string": "<i class=\"fa fa-search\"></i>"
+    },
+    {
+      "language_code": "fa_fa",
       "string": "<i class=\"fa fa-search\"></i>"
     }
   ],
@@ -530,6 +538,10 @@
         {
           "language_code": "en_us",
           "string": "Fritz!Box Host"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "میزبان FRITZ!Box"
         }
       ],
       "description": [
@@ -638,6 +650,10 @@
         {
           "language_code": "en_us",
           "string": "TR-064 Port"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "پورت TR-064"
         }
       ],
       "description": [
@@ -2625,6 +2641,10 @@
         {
           "language_code": "en_us",
           "string": "Index"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "شاخص"
         }
       ]
     },
@@ -2641,6 +2661,10 @@
         {
           "language_code": "en_us",
           "string": "MAC (name)"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "MAC (نام)"
         }
       ]
     },
@@ -2656,6 +2680,10 @@
       "name": [
         {
           "language_code": "en_us",
+          "string": "IP"
+        },
+        {
+          "language_code": "fa_fa",
           "string": "IP"
         }
       ]
@@ -2673,6 +2701,10 @@
         {
           "language_code": "en_us",
           "string": "Name"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "نام"
         }
       ]
     },
@@ -2688,6 +2720,10 @@
         {
           "language_code": "en_us",
           "string": "Connection Status"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "وضعیت اتصال"
         }
       ]
     },
@@ -2704,6 +2740,10 @@
         {
           "language_code": "en_us",
           "string": "Interface Type"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "نوع رابط"
         }
       ]
     },
@@ -2719,6 +2759,10 @@
         {
           "language_code": "en_us",
           "string": "N/A"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "ناموجود"
         }
       ]
     },
@@ -2738,6 +2782,10 @@
         {
           "language_code": "en_us",
           "string": "Scan method"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "روش پویش"
         }
       ]
     },
@@ -2753,6 +2801,10 @@
         {
           "language_code": "en_us",
           "string": "Created"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "ایجادشده"
         }
       ]
     },
@@ -2768,6 +2820,10 @@
         {
           "language_code": "en_us",
           "string": "Changed"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "تغییریافته"
         }
       ]
     },
@@ -2800,6 +2856,10 @@
         {
           "language_code": "en_us",
           "string": "Status"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "وضعیت"
         }
       ]
     }
