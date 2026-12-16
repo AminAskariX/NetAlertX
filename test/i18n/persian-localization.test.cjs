@@ -13,7 +13,8 @@ const plugins = [
   '_publisher_ntfy', '_publisher_email', 'internet_speedtest',
   'wake_on_lan', '_publisher_telegram', '_publisher_webhook', '_publisher_apprise', 'vendor_update',
   'icmp_scan', 'dig_scan', 'ipneigh', '_publisher_mqtt', 'db_cleanup',
-  '_publisher_pushover', '_publisher_pushsafer', 'nbtscan_scan', 'nmap_dev_scan', 'dockerdisc'
+  '_publisher_pushover', '_publisher_pushsafer', 'nbtscan_scan', 'nmap_dev_scan', 'dockerdisc',
+  'asuswrt_import', 'fritzbox', 'mikrotik_scan', 'auth_ldap', 'snmp_discovery'
 ];
 
 const tokens = value => (value.match(/<[^>]*>|&(?:#\d+|[a-zA-Z]+);|_[A-Z]+_|%(?:\d+\$)?[sdif]|\{\{[^}]+\}\}/g) || [])
