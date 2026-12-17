@@ -11,11 +11,19 @@
     {
       "language_code": "en_us",
       "string": "Workflows"
+    },
+    {
+      "language_code": "fa_fa",
+      "string": "گردش‌های کاری"
     }
   ],
   "icon": [
     {
       "language_code": "en_us",
+      "string": "<i class=\"fa-solid fa-shuffle\"></i>"
+    },
+    {
+      "language_code": "fa_fa",
       "string": "<i class=\"fa-solid fa-shuffle\"></i>"
     }
   ],
@@ -23,6 +31,10 @@
     {
       "language_code": "en_us",
       "string": "A plugin to adjust behavior of workflows."
+    },
+    {
+      "language_code": "fa_fa",
+      "string": "افزونه‌ای برای تنظیم رفتار گردش‌های کاری."
     }
   ],
   "params": [],
@@ -47,12 +59,20 @@
         {
           "language_code": "en_us",
           "string": "App Events History"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "تاریخچه رویدادهای برنامه"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "How many historical entries of Application Events should be kept. This influences how many entries are also available in the Workflows section in the UI."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "تعداد رویدادهای پیشین برنامه که باید نگه داشته شوند. این مقدار تعداد رویدادهای در دسترس در بخش گردش‌های کاری رابط کاربری را نیز تعیین می‌کند."
         }
       ]
     }
