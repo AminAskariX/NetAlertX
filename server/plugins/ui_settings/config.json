@@ -260,12 +260,20 @@
         {
           "language_code": "en_us",
           "string": "Scan pause duration"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "مدت توقف اسکن"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "How long (in minutes) should scans be paused when the user clicks the Pause button. Accepts values from <code>1</code> to <code>1440</code>."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "مدت توقف اسکن‌ها (بر حسب دقیقه) هنگامی که کاربر روی دکمه توقف موقت کلیک می‌کند. مقادیر <code>1</code> تا <code>1440</code> پذیرفته می‌شوند."
         }
       ]
     },
@@ -316,12 +324,20 @@
         {
           "language_code": "en_us",
           "string": "Default page size"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "اندازه پیش‌فرض صفحه"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "Default number of items shown in tables per page, for example in the Devices lists."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "تعداد پیش‌فرض موارد نمایش‌داده‌شده در هر صفحه جدول، برای مثال در فهرست دستگاه‌ها."
         }
       ]
     },
