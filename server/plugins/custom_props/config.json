@@ -10,17 +10,29 @@
     {
       "language_code": "en_us",
       "string": "Custom properties"
+    },
+    {
+      "language_code": "fa_fa",
+      "string": "ویژگی‌های سفارشی"
     }
   ],
   "description": [
     {
       "language_code": "en_us",
       "string": "Settings related to the custom properties functionality on a device."
+    },
+    {
+      "language_code": "fa_fa",
+      "string": "تنظیمات مربوط به ویژگی‌های سفارشی دستگاه."
     }
   ],
   "icon": [
     {
       "language_code": "en_us",
+      "string": "<i class=\"fa fa-list\"></i>"
+    },
+    {
+      "language_code": "fa_fa",
       "string": "<i class=\"fa fa-list\"></i>"
     }
   ],
@@ -106,12 +118,20 @@
         {
           "language_code": "en_us",
           "string": "Icon"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "آیکون"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "List of icons that can be used on a custom property."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "فهرست آیکون‌های قابل استفاده برای ویژگی سفارشی."
         }
       ]
     },
@@ -191,12 +211,20 @@
         {
           "language_code": "en_us",
           "string": "Type"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "نوع"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "List of property types. The default ones have specific functionality associated with it."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "فهرست انواع ویژگی‌ها. انواع پیش‌فرض هرکدام عملکرد مشخصی دارند."
         }
       ]
     },
@@ -220,12 +248,20 @@
         {
           "language_code": "en_us",
           "string": "Arguments"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "آرگومان‌ها"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "Arguments for the property type."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "آرگومان‌های نوع ویژگی."
         }
       ]
     },
@@ -249,12 +285,20 @@
         {
           "language_code": "en_us",
           "string": "Name"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "نام"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "Name of the property displayed on hover."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "نام ویژگی که هنگام قرار گرفتن نشانگر ماوس روی آن نمایش داده می‌شود."
         }
       ]
     },
@@ -278,12 +322,20 @@
         {
           "language_code": "en_us",
           "string": "Notes"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "یادداشت‌ها"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "Additional notes."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "یادداشت‌های تکمیلی."
         }
       ]
     },
@@ -306,12 +358,20 @@
         {
           "language_code": "en_us",
           "string": "Show"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "نمایش"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "Show in device list."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "نمایش در فهرست دستگاه‌ها."
         }
       ]
     },
@@ -361,12 +421,20 @@
         {
           "language_code": "en_us",
           "string": "Action"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "عملیات"
         }
       ],
       "description": [
         {
           "language_code": "en_us",
           "string": "Actions on the property."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "عملیات قابل انجام روی ویژگی."
         }
       ]
     }
