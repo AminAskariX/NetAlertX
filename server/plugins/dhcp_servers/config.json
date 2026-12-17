@@ -13,6 +13,10 @@
       "string": "Rogue DHCP"
     },
     {
+      "language_code": "fa_fa",
+      "string": "DHCP غیرمجاز"
+    },
+    {
       "language_code": "es_es",
       "string": "Rogue DHCP (DHCP no autorizado)"
     }
@@ -20,6 +24,10 @@
   "icon": [
     {
       "language_code": "en_us",
+      "string": "<i class=\"fa-solid fa-skull-crossbones\"></i>"
+    },
+    {
+      "language_code": "fa_fa",
       "string": "<i class=\"fa-solid fa-skull-crossbones\"></i>"
     },
     {
@@ -31,6 +39,10 @@
     {
       "language_code": "en_us",
       "string": "This plugin is to use NMAP to monitor for rogue DHCP servers."
+    },
+    {
+      "language_code": "fa_fa",
+      "string": "این افزونه با استفاده از NMAP سرورهای DHCP غیرمجاز را پایش می‌کند."
     },
     {
       "language_code": "es_es",
@@ -51,6 +63,10 @@
         {
           "language_code": "en_us",
           "string": "Index"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "شاخص"
         }
       ]
     },
@@ -66,6 +82,10 @@
         {
           "language_code": "en_us",
           "string": "N/A"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "ناموجود"
         },
         {
           "language_code": "es_es",
@@ -87,6 +107,10 @@
           "string": "Server Identifier"
         },
         {
+          "language_code": "fa_fa",
+          "string": "شناسه سرور"
+        },
+        {
           "language_code": "es_es",
           "string": "Identificador de servidor"
         }
@@ -104,6 +128,10 @@
         {
           "language_code": "en_us",
           "string": "Domain Name"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "نام دامنه"
         },
         {
           "language_code": "es_es",
@@ -125,6 +153,10 @@
           "string": "Created"
         },
         {
+          "language_code": "fa_fa",
+          "string": "ایجادشده"
+        },
+        {
           "language_code": "es_es",
           "string": "Creado"
         }
@@ -142,6 +174,10 @@
         {
           "language_code": "en_us",
           "string": "Changed"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "تغییریافته"
         },
         {
           "language_code": "es_es",
@@ -163,6 +199,10 @@
           "string": "Domain Name Server"
         },
         {
+          "language_code": "fa_fa",
+          "string": "سرور نام دامنه (DNS)"
+        },
+        {
           "language_code": "es_es",
           "string": "Servidor de nombres de dominio"
         }
@@ -180,6 +220,10 @@
         {
           "language_code": "en_us",
           "string": "IP Offered"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "آدرس IP پیشنهادی"
         },
         {
           "language_code": "es_es",
@@ -201,6 +245,10 @@
           "string": "Interface"
         },
         {
+          "language_code": "fa_fa",
+          "string": "رابط شبکه"
+        },
+        {
           "language_code": "es_es",
           "string": "Interfaz"
         }
@@ -220,6 +268,10 @@
           "string": "Router"
         },
         {
+          "language_code": "fa_fa",
+          "string": "مسیریاب"
+        },
+        {
           "language_code": "es_es",
           "string": "Router"
         }
@@ -237,6 +289,10 @@
         {
           "language_code": "en_us",
           "string": "Comments"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "یادداشت‌ها"
         },
         {
           "language_code": "es_es",
@@ -275,6 +331,10 @@
           "string": "Status"
         },
         {
+          "language_code": "fa_fa",
+          "string": "وضعیت"
+        },
+        {
           "language_code": "es_es",
           "string": "Estado"
         }
@@ -292,6 +352,10 @@
         {
           "language_code": "en_us",
           "string": "Extra info"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "اطلاعات تکمیلی"
         },
         {
           "language_code": "es_es",
@@ -325,6 +389,10 @@
           "string": "When to run"
         },
         {
+          "language_code": "fa_fa",
+          "string": "زمان اجرا"
+        },
+        {
           "language_code": "es_es",
           "string": "Cuando ejecutar"
         }
@@ -333,6 +401,10 @@
         {
           "language_code": "en_us",
           "string": "Enable a regular scan of rogue DHCP servers. If you select <code>schedule</code> the scheduling settings from below are applied. If you select <code>once</code> the scan is run only once on start of the application (container) or after you update your settings. ⚠ Use the same schedule if you have multiple <i class=\"fa-solid fa-magnifying-glass-plus\"></i> Device scanners enabled."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "اسکن دوره‌ای سرورهای DHCP غیرمجاز را فعال کنید. در صورت انتخاب <code>schedule</code>، تنظیمات زمان‌بندی زیر اعمال می‌شود. در صورت انتخاب <code>once</code>، اسکن فقط یک‌بار در زمان راه‌اندازی برنامه (کانتینر) یا پس از به‌روزرسانی تنظیمات اجرا می‌شود. ⚠ اگر چند <i class=\"fa-solid fa-magnifying-glass-plus\"></i> اسکنر دستگاه فعال دارید، از زمان‌بندی یکسان استفاده کنید."
         },
         {
           "language_code": "es_es",
@@ -361,6 +433,10 @@
           "string": "Command"
         },
         {
+          "language_code": "fa_fa",
+          "string": "فرمان"
+        },
+        {
           "language_code": "es_es",
           "string": "Comando"
         }
@@ -369,6 +445,10 @@
         {
           "language_code": "en_us",
           "string": "Command to run"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "فرمان قابل اجرا"
         },
         {
           "language_code": "es_es",
@@ -416,6 +496,10 @@
           "string": "Schedule"
         },
         {
+          "language_code": "fa_fa",
+          "string": "زمان‌بندی"
+        },
+        {
           "language_code": "es_es",
           "string": "Programar"
         }
@@ -424,6 +508,10 @@
         {
           "language_code": "en_us",
           "string": "Only enabled if you select <code>schedule</code> in the <a href=\"#DHCPSRVS_RUN\"><code>DHCPSRVS_RUN</code> setting</a>. Make sure you enter the schedule in the correct cron-like format (e.g. validate at <a href=\"https://crontab.guru/\" target=\"_blank\">crontab.guru</a>). For example entering <code>0 4 * * *</code> will run the scan after 4 am in the <a onclick=\"toggleAllSettings()\" href=\"#TIMEZONE\"><code>TIMEZONE</code> you set above</a>. Will be run NEXT time the time passes."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "فقط در صورتی فعال می‌شود که گزینه <code>schedule</code> را در <a href=\"#DHCPSRVS_RUN\">تنظیم <code>DHCPSRVS_RUN</code></a> انتخاب کنید. زمان‌بندی را با قالب صحیح مشابه cron وارد کنید (برای نمونه، در <a href=\"https://crontab.guru/\" target=\"_blank\">crontab.guru</a> اعتبارسنجی کنید). برای مثال، <code>0 4 * * *</code> اسکن را پس از ساعت ۴ صبح بر اساس <a onclick=\"toggleAllSettings()\" href=\"#TIMEZONE\"><code>TIMEZONE</code> تعیین‌شده در بالا</a> اجرا می‌کند. نخستین اجرا در نوبت بعدی فرا رسیدن زمان تعیین‌شده خواهد بود."
         },
         {
           "language_code": "es_es",
@@ -452,6 +540,10 @@
           "string": "Run timeout"
         },
         {
+          "language_code": "fa_fa",
+          "string": "مهلت اجرا"
+        },
+        {
           "language_code": "es_es",
           "string": "Tiempo de espera de ejecución"
         },
@@ -464,6 +556,10 @@
         {
           "language_code": "en_us",
           "string": "Maximum time in seconds to wait for the script to finish. If this time is exceeded the script is aborted."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "حداکثر زمان انتظار بر حسب ثانیه برای پایان اجرای اسکریپت. در صورت عبور از این زمان، اجرای اسکریپت متوقف می‌شود."
         },
         {
           "language_code": "es_es",
@@ -497,6 +593,10 @@
           "string": "Watched"
         },
         {
+          "language_code": "fa_fa",
+          "string": "مقادیر تحت پایش"
+        },
+        {
           "language_code": "es_es",
           "string": "Visto"
         }
@@ -505,6 +605,10 @@
         {
           "language_code": "en_us",
           "string": "Send a notification if selected values change. Use <code>CTRL + Click</code> to select/deselect. <ul> <li><code>watchedValue1</code> is Domain Name Server</li><li><code>watchedValue2</code> is IP Offered</li><li><code>watchedValue3</code> is Interface </li><li><code>watchedValue4</code> is Router </li></ul>"
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "اگر مقادیر انتخاب‌شده تغییر کنند، اعلان ارسال شود. برای انتخاب یا لغو انتخاب از <code>CTRL + Click</code> استفاده کنید. <ul> <li><code>watchedValue1</code> سرور نام دامنه (DNS) است</li><li><code>watchedValue2</code> آدرس IP پیشنهادی است</li><li><code>watchedValue3</code> رابط شبکه است </li><li><code>watchedValue4</code> مسیریاب است </li></ul>"
         },
         {
           "language_code": "es_es",
@@ -533,6 +637,10 @@
           "string": "Report on"
         },
         {
+          "language_code": "fa_fa",
+          "string": "گزارش هنگام"
+        },
+        {
           "language_code": "es_es",
           "string": "Informar sobre"
         }
@@ -541,6 +649,10 @@
         {
           "language_code": "en_us",
           "string": "Send a notification only on these statuses. <code>new</code> means a new unique (unique combination of PrimaryId and SecondaryId) object was discovered. <code>watched-changed</code> means that selected <code>watchedValueN</code> columns changed."
+        },
+        {
+          "language_code": "fa_fa",
+          "string": "فقط برای این وضعیت‌ها اعلان ارسال شود. <code>new</code> یعنی یک شیء یکتا (ترکیب یکتای PrimaryId و SecondaryId) شناسایی شده است. <code>watched-changed</code> یعنی ستون‌های <code>watchedValueN</code> انتخاب‌شده تغییر کرده‌اند."
         },
         {
           "language_code": "es_es",
